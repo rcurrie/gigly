@@ -1,0 +1,12 @@
+{
+  "metro": "miami",
+  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "sources": [
+    { "id": "churchills-pub", "name": "Churchill's Pub", "url": "https://www.churchillspub.com", "kind": "venue", "neighborhood": "Little Haiti", "method": "extract-advanced", "notes": "Clean dates, times and genres in extracted text." },
+    { "id": "ball-and-chain", "name": "Ball & Chain", "url": "https://ballandchainmiami.com/upcoming-events", "kind": "venue", "neighborhood": "Little Havana", "method": "extract-advanced", "notes": "Text extracts but no dates found on first test; may need map-then-extract." },
+    { "id": "zeyzey", "name": "ZeyZey", "url": "https://www.zeyzeymiami.com", "kind": "venue", "neighborhood": "Little Haiti", "method": "map-then-extract", "notes": "Homepage has no dates; find the calendar subpage." },
+    { "id": "miami-new-times", "name": "Miami New Times concert calendar", "url": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+7+days", "kind": "listing", "neighborhood": null, "method": "extract-basic", "notes": "Real dated events but few per page." },
+    { "id": "stayhappening", "name": "Stay Happening", "url": "https://stayhappening.com/miami--live-music", "kind": "listing", "neighborhood": null, "method": "extract-basic", "notes": "Many names; skews to big clubs and touring acts." },
+    { "id": "revolution-live", "name": "Revolution Live", "url": "https://www.revolutionlive.com/events", "kind": "venue", "neighborhood": "Fort Lauderdale", "method": "broken", "notes": "Extract failed; cover through search." }
+  ]
+}

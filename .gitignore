@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# deps / build
+node_modules/
+dist/
+
+# private pipeline cache (raw Tavily page content is not republished)
+.cache/
+.tavily/
+
+.DS_Store
+*.log

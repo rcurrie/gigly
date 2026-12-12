@@ -1,0 +1,30 @@
+{
+  "name": "miami-live",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "pipeline": "tsx pipeline/run.ts",
+    "pipeline:sources": "tsx pipeline/sources.ts",
+    "pipeline:events": "tsx pipeline/events.ts",
+    "pipeline:artists": "tsx pipeline/artists.ts",
+    "smoke": "tsx pipeline/smoke.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@tavily/core": "^1.1.0",
+    "dotenv": "^18.0.10",
+    "p-limit": "^7.3.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

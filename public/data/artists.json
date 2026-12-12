@@ -1,0 +1,34 @@
+{
+  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "artists": {
+    "los-amigos-invisibles": {
+      "id": "los-amigos-invisibles",
+      "name": "Los Amigos Invisibles",
+      "hometown": "Caracas, Venezuela",
+      "isLocal": false,
+      "genres": ["latin", "electronic"],
+      "soundsLike": "Venezuelan disco-funk with acid jazz and Latin grooves",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=nGqfLQgtMWs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/nGqfLQgtMWs",
+        "platform": "youtube",
+        "title": "Los Amigos Invisibles: Millennium Park Summer Music Series"
+      },
+      "identity": "confirmed",
+      "sourceUrls": ["https://www.youtube.com/watch?v=nGqfLQgtMWs"],
+      "checkedAt": "2026-12-12T00:00:00.000Z"
+    },
+    "ax-and-the-hatchetmen": {
+      "id": "ax-and-the-hatchetmen",
+      "name": "Ax and the Hatchetmen",
+      "hometown": null,
+      "isLocal": false,
+      "genres": ["indie", "rock"],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T00:00:00.000Z"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "metro": "miami",
+  "generatedAt": "2026-12-12T00:00:00.000Z",
+  "events": [
+    {
+      "id": "asylum-booking-churchills-pub-2026-12-12",
+      "artist": "Asylum Booking showcase",
+      "artistId": "asylum-booking",
+      "title": "Asylum Booking at Churchill's Pub",
+      "venue": "Churchill's Pub",
+      "neighborhood": "Little Haiti",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "genres": [
+        "hardcore",
+        "punk"
+      ],
+      "moods": [
+        "loud",
+        "late-night"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.churchillspub.com",
+      "sourceName": "Churchill's Pub",
+      "buzz": 0
+    },
+    {
+      "id": "riot-sessions-churchills-pub-2026-12-13",
+      "artist": "Riot Sessions",
+      "artistId": "riot-sessions",
+      "title": null,
+      "venue": "Churchill's Pub",
+      "neighborhood": "Little Haiti",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "genres": [
+        "rock"
+      ],
+      "moods": [
+        "loud"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.churchillspub.com",
+      "sourceName": "Churchill's Pub",
+      "buzz": 0
+    },
+    {
+      "id": "ax-and-the-hatchetmen-zeyzey-2026-12-13",
+      "artist": "Ax and the Hatchetmen",
+      "artistId": "ax-and-the-hatchetmen",
+      "title": "The Late Checkout Tour 2026",
+      "venue": "ZeyZey",
+      "neighborhood": "Little Haiti",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "genres": [
+        "indie",
+        "rock"
+      ],
+      "moods": [
+        "dance"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://app.opendate.io/e/ax-and-the-hatchetmen-the-late-checkout-tour-2026-december-13-2026-708393",
+      "sourceUrl": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+7+days",
+      "sourceName": "Miami New Times",
+      "buzz": 1
+    },
+    {
+      "id": "los-amigos-invisibles-zeyzey-2026-12-11",
+      "artist": "Los Amigos Invisibles",
+      "artistId": "los-amigos-invisibles",
+      "title": null,
+      "venue": "ZeyZey",
+      "neighborhood": "Little Haiti",
+      "date": "2026-12-11",
+      "time": null,
+      "genres": [
+        "latin",
+        "electronic"
+      ],
+      "moods": [
+        "dance",
+        "date-night"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://escalasonora.com/events/los-amigos-invisibles-miami-zeyzey-december-11-2026",
+      "sourceName": "Escala Sonora",
+      "buzz": 1
+    }
+  ]
+}
