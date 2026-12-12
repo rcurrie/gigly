@@ -4,6 +4,20 @@ Every live show in Miami & Fort Lauderdale this week, with a one-click video of 
 
 **Live:** https://rcurrie.github.io/gigly/
 
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/images/qr-gigly.png" alt="QR code for https://rcurrie.github.io/gigly/" width="200"><br>
+      <sub>Scan to open Gigly on your phone, then use <b>Add to Home Screen</b> to install it.</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/images/screenshot-mobile.jpg" alt="Gigly on a phone: all upcoming shows in Miami and Fort Lauderdale, with video thumbnails" width="260">
+    </td>
+  </tr>
+</table>
+
+![Gigly on desktop: a grid of upcoming shows with click-to-play videos](docs/images/screenshot-desktop.jpg)
+
 ## How it works
 
 There is no backend. A daily pipeline (Node + TypeScript) reads hand-picked venue and listing pages with [Tavily](https://tavily.com), uses Claude to pull out the shows (artist, venue, date, genre) and to find and check a video for each act, then writes static JSON into `public/data/`. Vite builds the page, GitHub Actions runs the pipeline every morning and publishes the site to GitHub Pages, and the browser does all filtering and ranking.
