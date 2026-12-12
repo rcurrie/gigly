@@ -12,6 +12,13 @@ There is no server.
 The pipeline calls deploy directly because a push made with the built-in
 `GITHUB_TOKEN` does not trigger other workflows.
 
+## Status (Dec 12, 2026)
+
+Repo: https://github.com/rcurrie/gigly (public). Pages (source: GitHub Actions)
+is live at https://rcurrie.github.io/gigly/. Steps 1, 2 and 4 below are done.
+Steps 3 (secrets) and 5 (first pipeline run) are still open; until the secrets
+are set, the scheduled `pipeline` run fails.
+
 ## One-time setup
 
 1. Create the repo on GitHub (public, so Actions minutes are free), e.g. `gigly`:
