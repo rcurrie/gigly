@@ -16,6 +16,11 @@ import { testContexts } from "./lib/artists-testlist.ts";
 
 const STALE_DAYS = 60;
 const CONCURRENCY = 4;
+/** Cost guard: at most this many lookups per run (ARTISTS_MAX_LOOKUPS). The rest wait for tomorrow. */
+const maxLookups = () => Number(process.env.ARTISTS_MAX_LOOKUPS || "60");
+
+/** Outcome of the last enrichArtists call, for the run summary. */
+export const artistsRun = { inScope: 0, fresh: 0, due: 0, lookedUp: 0, deferred: 0, errors: 0 };
 
 /** Look up one act. Exported so other stages/tests can reuse it. */
 export async function lookupArtist(ctx: ArtistContext, stats: SearchStats, now = new Date()): Promise<Artist> {
@@ -91,8 +96,17 @@ export async function enrichArtists(
 
   const todo: (ArtistContext & { namesake?: boolean })[] = contextsFromEvents(events);
   if (opts.testList) todo.push(...testContexts(now.toISOString().slice(0, 10)));
-  const toLookUp = todo.filter((c) => c.namesake || opts.refresh || !isFresh(file.artists[c.id], now));
-  console.log(`artists: ${todo.length} in scope, ${todo.length - toLookUp.length} fresh, ${toLookUp.length} to look up`);
+  const due = todo.filter((c) => c.namesake || opts.refresh || !isFresh(file.artists[c.id], now));
+  // Never-seen acts first, then stale ones; within each, soonest show first (todo is date-ordered).
+  const ordered = [...due.filter((c) => !file.artists[c.id]), ...due.filter((c) => file.artists[c.id])];
+  const cap = maxLookups();
+  const toLookUp = ordered.slice(0, cap);
+  const deferred = ordered.length - toLookUp.length;
+  console.log(
+    `artists: ${todo.length} in scope, ${todo.length - due.length} fresh, ${due.length} due, looking up ${toLookUp.length}` +
+      (deferred ? ` (cap ${cap}; ${deferred} deferred to the next run)` : ""),
+  );
+  Object.assign(artistsRun, { inScope: todo.length, fresh: todo.length - due.length, due: due.length, lookedUp: toLookUp.length, deferred, errors: 0 });
 
   const stats: SearchStats = { calls: 0, credits: 0 };
   const limit = pLimit(CONCURRENCY);
@@ -117,6 +131,7 @@ export async function enrichArtists(
   await writeJson(paths.artists(), ArtistsFile, file);
 
   const done = results.filter((r): r is NonNullable<typeof r> => r != null);
+  artistsRun.errors = results.length - done.length;
   const count = (k: Artist["identity"]) => done.filter((r) => r.a.identity === k).length;
   console.log(
     `looked up ${done.length}: confirmed ${count("confirmed")}, likely ${count("likely")}, unverified ${count("unverified")}, none ${count("none")}`,

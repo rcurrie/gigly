@@ -68,6 +68,7 @@ ${list || "(no results)"}`;
 export async function checkIdentity(ctx: ArtistContext, candidates: Candidate[]): Promise<IdentityResult> {
   const r = await structured({
     name: "artist-identity",
+    stage: "artists",
     schema: IdentityResult,
     system: SYSTEM,
     user: render(ctx, candidates),

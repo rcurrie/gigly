@@ -4,7 +4,7 @@
 import { z } from "zod";
 import { Genre, Mood, type Event } from "../../shared/schema.ts";
 import { METROS, slugify } from "../../shared/metros.ts";
-import { structured } from "./claude.ts";
+import { structured, type StructuredRequest } from "./claude.ts";
 import { resolveDate } from "./events-dates.ts";
 import type { Page } from "./events-fetch.ts";
 
@@ -78,19 +78,39 @@ function chunk(text: string): string[] {
   return out;
 }
 
-/** One Claude call over one or more pages. Pages are labelled so each show maps back to its real URL. */
-async function extractBatch(pages: Page[], today: string, metro: string): Promise<{ show: Show; page: Page }[]> {
+/** One Claude call over one or more pages. `origin` is set when the pages are chunks of one source page. */
+export interface ExtractJob {
+  pages: Page[];
+  origin: Page | null;
+}
+
+/** Plan every extraction call: each source page alone (chunked), search results `perCall` per call. */
+export function extractionJobs(sourcePages: Page[], searchPages: Page[], perCall = 4): ExtractJob[] {
+  const jobs: ExtractJob[] = [];
+  for (const page of sourcePages) for (const text of chunk(page.text)) jobs.push({ pages: [{ ...page, text }], origin: page });
+  for (let i = 0; i < searchPages.length; i += perCall) jobs.push({ pages: searchPages.slice(i, i + perCall), origin: null });
+  return jobs;
+}
+
+/** The Claude request for one job. Pages are labelled so each show maps back to its real URL. */
+export function jobRequest(job: ExtractJob, today: string, metro: string): StructuredRequest<typeof Extracted> {
   const m = METROS[metro]!;
-  const user = pages
+  const user = job.pages
     .map(
       (p, i) =>
         `[PAGE ${i}] source: ${p.sourceName}${p.venue ? ` (venue page for ${p.venue}${p.neighborhood ? `, ${p.neighborhood}` : ""})` : ""}\nurl: ${p.url}\n---\n${p.text}\n[END PAGE ${i}]`,
     )
     .join("\n\n");
-  const res = await structured({ name: "events", schema: Extracted, system: systemPrompt(m.name, today), user });
+  return { name: "events", stage: "events", schema: Extracted, system: systemPrompt(m.name, today), user };
+}
+
+/** Turn one job's model output into events (validated, in-metro, dated). */
+export function jobEvents(job: ExtractJob, res: z.infer<typeof Extracted>, today: string, metro: string): Event[] {
   return res.shows.flatMap((show) => {
-    const page = pages[show.pageIndex];
-    return page ? [{ show, page }] : [];
+    const page = job.pages[show.pageIndex];
+    if (!page) return [];
+    // A chunk's ticket links are checked against the whole source page.
+    return toEvent(show, job.origin ?? page, today, metro) ?? [];
   });
 }
 
@@ -146,16 +166,16 @@ function toEvent(show: Show, page: Page, today: string, metro: string): Event | 
   };
 }
 
-/** Extract events from one source's pages (each page chunked). */
+/** Extract events from one source's pages (each page chunked), direct calls. */
 export async function extractFromPage(page: Page, today: string, metro: string): Promise<Event[]> {
-  const parts = chunk(page.text);
-  const results = await Promise.all(parts.map((text) => extractBatch([{ ...page, text }], today, metro)));
-  return results.flat().flatMap(({ show }) => toEvent(show, page, today, metro) ?? []);
+  const jobs = extractionJobs([page], []);
+  const results = await Promise.all(jobs.map((j) => structured(jobRequest(j, today, metro))));
+  return results.flatMap((r, i) => jobEvents(jobs[i]!, r, today, metro));
 }
 
 /** Extract from several short search-result pages in one call. */
 export async function extractFromPages(pages: Page[], today: string, metro: string): Promise<Event[]> {
   if (!pages.length) return [];
-  const results = await extractBatch(pages, today, metro);
-  return results.flatMap(({ show, page }) => toEvent(show, page, today, metro) ?? []);
+  const job: ExtractJob = { pages, origin: null };
+  return jobEvents(job, await structured(jobRequest(job, today, metro)), today, metro);
 }
