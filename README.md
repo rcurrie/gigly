@@ -13,7 +13,7 @@ Every live show in Miami & Fort Lauderdale this week, with a one-click video of 
 
 ## How it works
 
-There is no backend. A daily pipeline (Node + TypeScript) reads hand-picked venue and listing pages with [Tavily](https://tavily.com), uses Claude to pull out the shows (artist, venue, date, genre) and to find and check a video for each act, then writes static JSON into `public/data/`. Vite builds the page, GitHub Actions runs the pipeline every Wednesday morning (fresh listings for the weekend) and publishes the site to GitHub Pages, and the browser does all filtering and ranking.
+There is no backend. A weekly pipeline (Node + TypeScript) reads hand-picked venue and listing pages with [Tavily](https://tavily.com), uses Claude to pull out the shows (artist, venue, date, genre) and to find and check a video for each act, then writes static JSON into `public/data/`. Vite builds the page, GitHub Actions runs the pipeline every Wednesday morning (fresh listings for the weekend) and publishes the site to GitHub Pages, and the browser does all filtering and ranking.
 
 Every show and video links back to the page it came from. Spot a wrong video? Use the "wrong video?" link on its card.
 
