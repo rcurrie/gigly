@@ -1,17 +1,16 @@
-// Date helpers. Event dates are local Miami dates ("YYYY-MM-DD", "HH:MM"); we
-// compare them against "now" expressed in the same timezone, never the viewer's.
-import { TIMEZONE } from "./config.ts";
+// Date helpers. Event dates are local to the city ("YYYY-MM-DD", "HH:MM"); we
+// compare them against "now" in the city's timezone, never the viewer's.
 
 export interface LocalNow {
-  date: string; // YYYY-MM-DD in TIMEZONE
+  date: string; // YYYY-MM-DD in the city's timezone
   minutes: number; // minutes since local midnight
   weekday: number; // 0 = Sunday
 }
 
-export function localNow(now = new Date()): LocalNow {
+export function localNow(timeZone: string, now = new Date()): LocalNow {
   const parts = Object.fromEntries(
     new Intl.DateTimeFormat("en-CA", {
-      timeZone: TIMEZONE,
+      timeZone,
       year: "numeric",
       month: "2-digit",
       day: "2-digit",
@@ -93,12 +92,12 @@ export function timeLabel(time: string | null): string | null {
   return `${h12}${min ? ":" + String(min).padStart(2, "0") : ""}${h < 12 ? "am" : "pm"}`;
 }
 
-export function updatedLabel(iso: string, now = new Date()): string {
+export function updatedLabel(iso: string, timeZone: string, now = new Date()): string {
   const then = new Date(iso);
   if (Number.isNaN(then.getTime())) return "recently";
   const mins = Math.round((now.getTime() - then.getTime()) / 60_000);
   if (mins < 2) return "just now";
   if (mins < 60) return `${mins} min ago`;
   if (mins < 48 * 60) return `${Math.round(mins / 60)}h ago`;
-  return then.toLocaleDateString("en-US", { timeZone: TIMEZONE, month: "short", day: "numeric" });
+  return then.toLocaleDateString("en-US", { timeZone, month: "short", day: "numeric" });
 }

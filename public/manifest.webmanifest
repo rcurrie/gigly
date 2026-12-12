@@ -1,7 +1,7 @@
 {
-  "name": "Gigly · Live music in Miami",
+  "name": "Gigly · Live music this week",
   "short_name": "Gigly",
-  "description": "Every live show in Miami & Fort Lauderdale this week, with a one-click video of each act.",
+  "description": "Every live show in town this week, with a one-click video of each act.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
