@@ -1,0 +1,151 @@
+// One event card as an HTML string. Every value from the data is escaped, and
+// only http(s) URLs become links.
+import type { Artist, Video } from "../shared/schema.ts";
+import { REPO_URL } from "./config.ts";
+import type { Show } from "./rank.ts";
+import { dayLabel, fullDate, timeLabel, type LocalNow } from "./time.ts";
+
+export function esc(s: string): string {
+  return s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+export function safeUrl(u: string | null | undefined): string | null {
+  if (!u) return null;
+  try {
+    const url = new URL(u);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function hostOf(u: string): string {
+  try {
+    return new URL(u).hostname.replace(/^www\./, "");
+  } catch {
+    return u;
+  }
+}
+
+export function youtubeId(v: Video): string | null {
+  for (const u of [v.url, v.embedUrl]) {
+    if (!u) continue;
+    const m = /(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([\w-]{11})/.exec(u);
+    if (m) return m[1]!;
+  }
+  return null;
+}
+
+// The iframe src loaded on click (null = can't embed, link out instead).
+export function embedSrc(v: Video): string | null {
+  const id = v.platform === "youtube" ? youtubeId(v) : null;
+  if (id) return `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+  return safeUrl(v.embedUrl);
+}
+
+function initials(name: string): string {
+  return name
+    .split(/\s+/)
+    .filter((w) => /^[\p{L}\p{N}]/u.test(w) && !/^(and|the|of|&)$/i.test(w))
+    .slice(0, 2)
+    .map((w) => w[0]!.toUpperCase())
+    .join("");
+}
+
+// Stable hue per artist so placeholders don't all look the same.
+function hueOf(s: string): number {
+  let h = 0;
+  for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360;
+  return h;
+}
+
+function media(show: Show): string {
+  const { event, artist } = show;
+  const video = artist && artist.identity !== "none" ? artist.video : null;
+  const hue = hueOf(event.artistId);
+  if (!video) {
+    return `<div class="media media--empty" style="--h:${hue}">
+      <span class="media__initials">${esc(initials(event.artist) || "♪")}</span>
+      <span class="media__note">No video yet</span>
+    </div>`;
+  }
+  const id = video.platform === "youtube" ? youtubeId(video) : null;
+  const src = embedSrc(video);
+  const watch = safeUrl(video.url);
+  const thumb = id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" />` : "";
+  const badge =
+    artist!.identity === "unverified"
+      ? `<span class="badge badge--warn" title="We found this video but aren't sure it's the same act">Possible match</span>`
+      : "";
+  if (!src) {
+    return `<a class="media media--link" style="--h:${hue}" href="${esc(watch ?? "#")}" target="_blank" rel="noopener">
+      ${thumb}<span class="media__play" aria-hidden="true">↗</span>
+      <span class="media__label">Watch on ${esc(video.platform)}</span>${badge}
+    </a>`;
+  }
+  return `<button class="media media--video" style="--h:${hue}" data-embed="${esc(src)}"
+      aria-label="Play video: ${esc(video.title)}">
+      ${thumb}<span class="media__play" aria-hidden="true"></span>
+      <span class="media__label">${esc(video.title)}</span>${badge}
+    </button>`;
+}
+
+function price(show: Show): string | null {
+  const e = show.event;
+  if (e.isFree) return "Free";
+  if (e.priceText) return e.priceText;
+  if (e.priceMin !== null) return `From $${e.priceMin}`;
+  return null;
+}
+
+function wrongVideoUrl(show: Show, artist: Artist): string {
+  const title = `Wrong video: ${artist.name}`;
+  const body = [
+    `**Artist:** ${artist.name} (\`${artist.id}\`)`,
+    `**Show:** ${show.event.venue}, ${show.event.date}`,
+    `**Video shown:** ${artist.video?.url ?? "none"}`,
+    "",
+    "The right video (if you know it):",
+    "",
+  ].join("\n");
+  return `${REPO_URL}/issues/new?${new URLSearchParams({ title, body, labels: "wrong-video" })}`;
+}
+
+export function renderCard(show: Show, now: LocalNow): string {
+  const { event: e, artist: a } = show;
+  const day = dayLabel(e.date, now);
+  const time = timeLabel(e.time);
+  const p = price(show);
+  const ticket = safeUrl(e.ticketUrl);
+  const source = safeUrl(e.sourceUrl);
+  const tags = [...e.genres.map((g) => `<li class="tag tag--genre">${esc(g)}</li>`), ...e.moods.map((m) => `<li class="tag">${esc(m)}</li>`)];
+  const about = [a?.soundsLike ? `<p class="sounds">${esc(a.soundsLike)}</p>` : ""];
+  const from: string[] = [];
+  if (a?.isLocal) from.push(`<span class="badge badge--local">Local act</span>`);
+  if (a?.hometown) from.push(`<span class="hometown">from ${esc(a.hometown)}</span>`);
+
+  return `<article class="card${day === "Tonight" ? " card--tonight" : ""}">
+    ${media(show)}
+    <div class="card__body">
+      <div class="when">
+        <span class="when__day">${esc(day)}</span>
+        ${time ? `<span class="when__time">${esc(time)}</span>` : `<span class="when__time when__time--tba">time TBA</span>`}
+        <span class="when__date">${esc(fullDate(e.date))}</span>
+      </div>
+      <h2 class="artist">${esc(e.artist)}</h2>
+      ${e.title && e.title !== e.artist ? `<p class="title">${esc(e.title)}</p>` : ""}
+      <p class="venue">${esc(e.venue)}${e.neighborhood ? ` <span class="hood">· ${esc(e.neighborhood)}</span>` : ""}</p>
+      ${from.length ? `<p class="from">${from.join(" ")}</p>` : ""}
+      ${about.join("")}
+      ${tags.length ? `<ul class="tags">${tags.join("")}</ul>` : ""}
+      <div class="card__foot">
+        <span class="price">${p ? esc(p) : `<span class="muted">Price not listed</span>`}</span>
+        ${ticket ? `<a class="btn" href="${esc(ticket)}" target="_blank" rel="noopener">Tickets</a>` : ""}
+      </div>
+      <p class="provenance">
+        <span>${source ? `Source: <a href="${esc(source)}" target="_blank" rel="noopener">${esc(e.sourceName || hostOf(source))}</a>` : `Source: ${esc(e.sourceName)}`}</span>
+        ${a?.video && a.identity !== "none" ? `<a class="wrong" href="${esc(wrongVideoUrl(show, a))}" target="_blank" rel="noopener">wrong video?</a>` : ""}
+      </p>
+    </div>
+  </article>`;
+}

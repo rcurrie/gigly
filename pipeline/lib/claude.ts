@@ -11,7 +11,10 @@ export const claude = new Anthropic({
   baseURL: process.env.PIPELINE_ANTHROPIC_BASE_URL ?? "https://api.anthropic.com",
 });
 
-export const MODEL = process.env.PIPELINE_MODEL ?? "claude-opus-5-5";
+export const MODEL = process.env.PIPELINE_MODEL || "claude-haiku-5-5";
+
+// Server-side refusal fallback exists for the Opus/Sonnet/Fable lines, not Haiku.
+const SUPPORTS_FALLBACKS = !MODEL.startsWith("claude-haiku");
 
 type Effort = "low" | "medium" | "high";
 
@@ -33,9 +36,10 @@ export async function structured<S extends z.ZodType>(opts: {
       model: MODEL,
       max_tokens: 16000,
       // Server-side fallback: if a safety classifier declines, the API retries on
-      // a fallback model inside the same call.
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
+      // a fallback model inside the same call (only on models that support it).
+      ...(SUPPORTS_FALLBACKS
+        ? { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" as const }
+        : {}),
       output_config: { effort, format: betaZodOutputFormat(schema) },
       system,
       messages: [{ role: "user", content: user }],

@@ -1,4 +1,4 @@
-# Miami Live
+# Gigly
 
 Hackathon prototype (Main Street track): every live show in Miami & Fort Lauderdale this week, with a one-click video of each act. Small venues and local artists get the reach big promoters buy.
 
@@ -25,7 +25,7 @@ public/data/artists.json           performer cache, shared across metros (only n
 - **The data contract is `shared/schema.ts`.** Owned by main. In a stream you may add optional fields; any other change (renames, removals, new required fields) must be called out in your final report so main can coordinate.
 - **Stay in your stream's files** (table below). Do not edit another stream's files. If you need a dependency, `npm install` it and say so in your report; `package.json` conflicts are resolved on merge.
 - **Use the shared clients** in `pipeline/lib/`: `search`/`extract`/`map` (Tavily, cached) and `structured` (Claude structured output, cached). Don't create other clients.
-- **Model:** `claude-opus-5-5` via `pipeline/lib/claude.ts` (override with `PIPELINE_MODEL`). Don't hardcode another model.
+- **Model:** `claude-haiku-5-5` by default via `pipeline/lib/claude.ts` (override with `PIPELINE_MODEL`, e.g. `claude-opus-5-5`). Don't hardcode another model.
 - **Never publish raw page text** in `public/data/`: only facts (artist, venue, date) plus a link to the source.
 - **Never invent data.** Every event and video needs a `sourceUrl` from a real Tavily result. Leave unknown fields null.
 - **Keys** come from `.env` at the main checkout (a worktree finds it automatically via `pipeline/lib/env.ts`). Never print or commit them.

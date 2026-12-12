@@ -1,34 +1,496 @@
 {
-  "updatedAt": "2026-12-12T00:00:00.000Z",
+  "updatedAt": "2026-12-12T18:53:34.258Z",
   "artists": {
     "los-amigos-invisibles": {
       "id": "los-amigos-invisibles",
       "name": "Los Amigos Invisibles",
-      "hometown": "Caracas, Venezuela",
+      "hometown": "Venezuela",
       "isLocal": false,
-      "genres": ["latin", "electronic"],
-      "soundsLike": "Venezuelan disco-funk with acid jazz and Latin grooves",
+      "genres": [
+        "latin",
+        "electronic",
+        "pop"
+      ],
+      "soundsLike": "Tropical Latin pop laced with funk, disco and acid jazz grooves",
       "video": {
-        "url": "https://www.youtube.com/watch?v=nGqfLQgtMWs",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/nGqfLQgtMWs",
+        "url": "https://www.youtube.com/watch?v=yv2tzG1NbK0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/yv2tzG1NbK0",
         "platform": "youtube",
-        "title": "Los Amigos Invisibles: Millennium Park Summer Music Series"
+        "title": "Los Amigos Invisibles - Vivire Para Ti (Live on KEXP)"
       },
       "identity": "confirmed",
-      "sourceUrls": ["https://www.youtube.com/watch?v=nGqfLQgtMWs"],
-      "checkedAt": "2026-12-12T00:00:00.000Z"
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=yv2tzG1NbK0",
+        "https://www.miaminewtimes.com/music/things-to-do-miami-los-amigos-invisibles-and-aterciopelados-at-the-fillmore-miami-beach-may-1-11149747",
+        "https://www.axs.com/artists/104447/los-amigos-invisibles-tickets",
+        "https://open.spotify.com/artist/5x3mrCTZmkoTXURN7pWdGN",
+        "https://music.apple.com/pl/artist/los-amigos-invisibles/4511792"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
     },
     "ax-and-the-hatchetmen": {
       "id": "ax-and-the-hatchetmen",
       "name": "Ax and the Hatchetmen",
-      "hometown": null,
+      "hometown": "Chicago, IL",
       "isLocal": false,
-      "genres": ["indie", "rock"],
+      "genres": [
+        "indie",
+        "rock"
+      ],
+      "soundsLike": "Party-ready indie rock with three guitars and blasting horns",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=elEqvKWNdTU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/elEqvKWNdTU",
+        "platform": "youtube",
+        "title": "Ax and the Hatchetmen on Audiotree Live (Full Session)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=elEqvKWNdTU",
+        "https://nightout.com/events/v/ax-and-the-hatchetmen-zeyzey-miami-miami-2026-12-13/tickets",
+        "https://www.broadwayworld.com/bwwmusic/article/AX-AND-THE-HATCHETMEN-Announce-STICK-POKE-EP-Share-Title-Track-20260828",
+        "https://music.apple.com/jo/concerts/ce.d667373c-1370-4905-a254-70e299b67e83",
+        "https://open.spotify.com/artist/5WJCUSIw2Td5IEfa3LXCo9"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "asylum-booking": {
+      "id": "asylum-booking",
+      "name": "Asylum Booking showcase",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "hardcore",
+        "punk"
+      ],
       "soundsLike": null,
       "video": null,
       "identity": "none",
       "sourceUrls": [],
-      "checkedAt": "2026-12-12T00:00:00.000Z"
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "riot-sessions": {
+      "id": "riot-sessions",
+      "name": "Riot Sessions",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "jacuzzi-boys": {
+      "id": "jacuzzi-boys",
+      "name": "Jacuzzi Boys",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "punk",
+        "indie"
+      ],
+      "soundsLike": "Fuzzy, lo-fi garage rock with surf and psych touches",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-vq3by81nL0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/-vq3by81nL0",
+        "platform": "youtube",
+        "title": "Jacuzzi Boys - \"Domino Moon\" [OFFICIAL VIDEO]"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=-vq3by81nL0",
+        "https://en.wikipedia.org/wiki/Jacuzzi_Boys",
+        "https://www.allmusic.com/artist/jacuzzi-boys-mn0002508598",
+        "https://www.youtube.com/watch?v=OfpqfWM29pg",
+        "https://www.youtube.com/watch?v=I2acu0BRugg"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "afrobeta": {
+      "id": "afrobeta",
+      "name": "Afrobeta",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "pop"
+      ],
+      "soundsLike": "Danceable synth-pop and electro-funk with bilingual vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mFBT0CzHzvI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/mFBT0CzHzvI",
+        "platform": "youtube",
+        "title": "Afrobeta - “Warrior” Live at the Miami Beach Bandshell"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=mFBT0CzHzvI",
+        "https://wsvn.com/entertainment/deco-drive/local-band-afrobeta-turns-up-the-heat-at-zeyzey-miami-with-their-new-single-head-games",
+        "https://afrobeta.bandcamp.com/music",
+        "https://www.norton.org/events/pop-music-session-afrobeta-11-29-2019",
+        "https://www.cbsnews.com/miami/news/best-local-songwriters-in-miami"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "spam-allstars": {
+      "id": "spam-allstars",
+      "name": "Spam Allstars",
+      "hometown": "Miami, Florida, USA",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "electronic",
+        "cuban",
+        "hip-hop",
+        "reggae"
+      ],
+      "soundsLike": "Turntable-driven Afro-Cuban funk jams with dub and hip-hop grooves",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=pzz7a849VBc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/pzz7a849VBc",
+        "platform": "youtube",
+        "title": "DJ Le Spam & the Spam Allstars - 11.14.26 - Lummus Park - Miami Beach, FL"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=pzz7a849VBc",
+        "https://en.wikipedia.org/wiki/Spam_Allstars",
+        "https://www.womex.com/virtual/spam_allstars/spam_allstars",
+        "https://www.cltampa.com/music/local/article/20724382/fifteen-year-old-miami-fusion-band-spam-allstars-returns-to-tampa",
+        "https://www.npr.org/2007/10/08/15092775/spam-allstars-groove-to-diverse-rhythms"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "suenalo": {
+      "id": "suenalo",
+      "name": "Suénalo",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "hip-hop",
+        "r&b",
+        "electronic"
+      ],
+      "soundsLike": "High-energy Afro-Latin funk big band with hip-hop and electro touches",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=srM4RPyPVOw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/srM4RPyPVOw",
+        "platform": "youtube",
+        "title": "Suénalo - Live at the Miami Beach Bandshell"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=srM4RPyPVOw",
+        "https://www.soulofmiami.org/category/what/music-performance/page/2",
+        "https://artsgarage.org/event/suenalo",
+        "https://www.facebook.com/SUENALO",
+        "https://www.discogs.com/artist/6523175-Su%C3%A9nalo"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "locos-por-juana": {
+      "id": "locos-por-juana",
+      "name": "Locos por Juana",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "reggae",
+        "salsa",
+        "hip-hop",
+        "world"
+      ],
+      "soundsLike": "Bilingual Latin-Caribbean fusion of reggae, cumbia, salsa and hip-hop",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=poal6ltif0g",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/poal6ltif0g",
+        "platform": "youtube",
+        "title": "Locos Por Juana - Pal' Caribe (Live Music) | Sugarshack Sessions"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=poal6ltif0g",
+        "https://www.allmusic.com/artist/locos-por-juana-mn0000279417",
+        "https://schedule.sxsw.com/2016/2016/events/event_MS34363",
+        "https://a4d.fandom.com/wiki/Locos_Por_Juana",
+        "https://www.youtube.com/watch?v=jWOv8YgMMGM"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "las-nubes": {
+      "id": "las-nubes",
+      "name": "Las Nubes",
+      "hometown": "Miami, Florida, US",
+      "isLocal": true,
+      "genres": [
+        "indie",
+        "rock",
+        "punk"
+      ],
+      "soundsLike": "Fuzzy lo-fi garage rock with dream-pop haze, sung in English and Spanish",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=BSvmQQbE5DE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/BSvmQQbE5DE",
+        "platform": "youtube",
+        "title": "Las Nubes - Full Performance (Live on KEXP)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=BSvmQQbE5DE",
+        "https://en.wikipedia.org/wiki/Las_Nubes",
+        "https://www.miaminewtimes.com/uncategorized/things-to-do-in-miami-las-nubes-set-to-celebrate-new-album-smut-at-the-bridge-june-13-11186975",
+        "https://bocamag.com/noise-makers-las-nubes",
+        "https://www.npr.org/sections/altlatino/2019/04/18/713987219/seize-today-by-shining-in-the-dark-our-favorite-latin-songs-this-week"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "deaf-poets": {
+      "id": "deaf-poets",
+      "name": "Deaf Poets",
+      "hometown": "Miami Beach, FL",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "blues",
+        "indie"
+      ],
+      "soundsLike": "Hard-hitting garage rock duo with buzzing guitars and pounding drums",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=6tcObGiTbsg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/6tcObGiTbsg",
+        "platform": "youtube",
+        "title": "Deaf Poets - Celestine (Live Music) | Sugarshack Sessions"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=6tcObGiTbsg",
+        "https://www.miaminewtimes.com/best-of-miami/2014/arts-and-entertainment/best-band-6403834",
+        "https://music-taste-atlas.vercel.app/artist/Deaf%20Poets",
+        "https://www.facebook.com/deafpoets",
+        "https://highlark.com/deaf-poets-interview"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "millionyoung": {
+      "id": "millionyoung",
+      "name": "Millionyoung",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "indie",
+        "electronic",
+        "pop"
+      ],
+      "soundsLike": "Sunny chillwave with analog synths, layered guitars and dreamy vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=foOouZda2So",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/foOouZda2So",
+        "platform": "youtube",
+        "title": "Millionyoung - Allure (Live at HOC Fest 2016)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=foOouZda2So",
+        "https://open.spotify.com/artist/3OqimSn68hatcBU1Eq4Ujc",
+        "https://www.miaminewtimes.com/music/millionyoung-at-raw-pop-up-may-11-and-may-12-10337452",
+        "https://weallwantsomeone.org/2023/06/12/millionyoung-lost",
+        "https://millionyoung.bandcamp.com/album/ocean-view"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "palo": {
+      "id": "palo",
+      "name": "PALO!",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "cuban",
+        "salsa",
+        "latin",
+        "jazz",
+        "world"
+      ],
+      "soundsLike": "Afro-Cuban salsa grooves fused with funk beats and Latin jazz",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=R49KS_29gXc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/R49KS_29gXc",
+        "platform": "youtube",
+        "title": "PALO! live shows at gopalo.com - Cuban Salsa, Latin ..."
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=R49KS_29gXc",
+        "https://en.wikipedia.org/wiki/PALO!",
+        "https://gopalo.com/hispz15",
+        "https://www.wlrn.org/podcast/sundial/2023-02-13/sundial-how-steve-roitstein-went-from-working-with-willy-chirino-to-founding-afro-cuban-funk-band-palo",
+        "https://gopalo.com/about"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "elastic-bond": {
+      "id": "elastic-bond",
+      "name": "Elastic Bond",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "r&b",
+        "electronic"
+      ],
+      "soundsLike": "Psychedelic tropical soul mixing Latin grooves, soulful vocals and electronic beats",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Xe5G2I7P9VU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Xe5G2I7P9VU",
+        "platform": "youtube",
+        "title": "Elastic Bond - Full Performance (Live on KEXP)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=Xe5G2I7P9VU",
+        "https://soundcloud.com/elastic-bond/tracks",
+        "https://www.elasticbond.com",
+        "https://www.elasticbond.com/biography",
+        "https://recentmusic.com/artist/16L3eTvVPpYYsgCK6TZlWq"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "ketchy-shuby": {
+      "id": "ketchy-shuby",
+      "name": "Ketchy Shuby",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "reggae",
+        "r&b"
+      ],
+      "soundsLike": "Six-piece 'downtown soul' blending Jamaican rhythms with psychedelic soul and funk",
+      "video": {
+        "url": "https://ketchyshuby.bandcamp.com/album/downtown-soul-record-singles-club",
+        "embedUrl": null,
+        "platform": "bandcamp",
+        "title": "Downtown Soul Record Singles Club | Ketchy Shuby"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://ketchyshuby.bandcamp.com/album/downtown-soul-record-singles-club",
+        "https://www.browardpalmbeach.com/uncategorized/miamis-ketchy-shuby-brings-the-downtown-soul-6333413",
+        "https://www.browardpalmbeach.com/music/ketchy-shuby-6332915",
+        "https://ketchyshuby.bandcamp.com",
+        "https://www.wlrn.org/culture/2013-03-11/miami-downtown-soul-act-ketchy-shuby-aims-to-conquer-sxsw"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "danny-daze": {
+      "id": "danny-daze",
+      "name": "Danny Daze",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "techno",
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Psychedelic electro and techno with Miami bass roots",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wYi5b4P916E",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/wYi5b4P916E",
+        "platform": "youtube",
+        "title": "Danny Daze @ Club Space Miami"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=wYi5b4P916E",
+        "https://www.klsbookings.com/danny-daze",
+        "https://edmdancedirectory.com/djs/danny-daze",
+        "https://rts.fm/artists/danny-daze",
+        "https://wintermusicconference.com/speaker/danny-daze-2"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "nick-leon": {
+      "id": "nick-leon",
+      "name": "Nick León",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "experimental"
+      ],
+      "soundsLike": "Experimental Latin club music with tropical textures and heavy bass",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=34pN-sdKttU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/34pN-sdKttU",
+        "platform": "youtube",
+        "title": "Nick León | Boiler Room Medellín: TraTraTrax"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=34pN-sdKttU",
+        "https://www.youtube.com/channel/UCjlgMKG9PbsvwDLlbsB4oZg",
+        "https://www.pi.fyi/p/nick-le%C3%B3n",
+        "https://nickleon.net/about",
+        "https://montreal.mutek.org/en/artists/nick-leon"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "rat-bastard": {
+      "id": "rat-bastard",
+      "name": "Rat Bastard",
+      "hometown": "Miami Beach, FL",
+      "isLocal": true,
+      "genres": [
+        "experimental",
+        "punk"
+      ],
+      "soundsLike": "Harsh improvised noise and drone with mangled guitar and electronics",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mpTBR1GAphk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/mpTBR1GAphk",
+        "platform": "youtube",
+        "title": "Rat Bastard live at Ende Tymes 2014"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=mpTBR1GAphk",
+        "https://www.miaminewtimes.com/music/miami-music-legend-rat-bastard-hospitalized-after-car-crash-40499855",
+        "https://indieethos.wordpress.com/2024/08/10/rat-bastard-talks-boring-music",
+        "https://www.vice.com/en/article/rat-bastard-king-of-noise-103-v15n5",
+        "https://rvamag.com/music/international-noise-conference-tour-brings-rat-bastard-friends-to-gallery-5.html"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "plastic-pinks": {
+      "id": "plastic-pinks",
+      "name": "Plastic Pinks",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "indie",
+        "punk",
+        "latin"
+      ],
+      "soundsLike": "Fuzzy Miami garage rock with surf twang and Spanish-language hooks",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=HjmwcBAEAnw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/HjmwcBAEAnw",
+        "platform": "youtube",
+        "title": "Plastic Pinks - Full Performance (Live on KEXP)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=HjmwcBAEAnw",
+        "https://shoutcastwidgets.com/ArtistLibrary?artist=Plastic+Pinks",
+        "https://kutx.org/song-of-the-day/plastic-pinks-my-frenzy-state",
+        "https://x.com/PlasticPinks",
+        "https://www.miaminewtimes.com/music/the-15-best-miami-songs-of-2015-8127615"
+      ],
+      "checkedAt": "2026-12-12T18:53:34.258Z"
     }
   }
 }

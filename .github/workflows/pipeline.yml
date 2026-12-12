@@ -1,0 +1,113 @@
+# Daily data refresh: run the Tavily + Claude pipeline, commit the new JSON
+# under public/data/ back to the default branch, then deploy the site.
+#
+# A push made with GITHUB_TOKEN does not trigger other workflows, so the bot
+# commit would never reach deploy.yml's push trigger. Instead this workflow
+# calls deploy.yml directly (workflow_call) after a commit.
+name: pipeline
+
+on:
+  schedule:
+    # 10:17 UTC = 5:17 am EST / 6:17 am EDT. Off the hour to dodge the
+    # top-of-hour queue on GitHub's shared runners.
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+    inputs:
+      metro:
+        description: "Metro to refresh (a folder under public/data/)"
+        type: choice
+        options: [miami]
+        default: miami
+
+# Nothing by default; each job asks for what it needs.
+permissions: {}
+
+# Never run two pipelines at once (they would race on the cache and on main).
+# A second run queues behind the first instead of cancelling it.
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    # Commits go to main only; a dispatch from another branch is skipped
+    # rather than pushing data somewhere unexpected. (Schedules always run
+    # on the default branch.)
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # push the data commit
+    env:
+      METRO: ${{ inputs.metro || 'miami' }}
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # .cache/ holds raw Tavily/Claude responses (artist lookups, site maps)
+      # with their own TTLs. Caches are immutable per key, so each run saves
+      # a fresh key and the next run restores the newest by prefix.
+      - name: Restore pipeline cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: pipeline-cache-${{ env.METRO }}-${{ github.run_id }}
+          restore-keys: |
+            pipeline-cache-${{ env.METRO }}-
+            pipeline-cache-
+
+      - name: Run pipeline
+        run: npm run pipeline -- "$METRO"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          # Optional repo variable; empty means the code default (claude-haiku-5-5).
+          PIPELINE_MODEL: ${{ vars.PIPELINE_MODEL }}
+
+      # Save even if the pipeline failed partway: whatever it did fetch
+      # was paid for and should not be fetched again.
+      - name: Save pipeline cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: pipeline-cache-${{ env.METRO }}-${{ github.run_id }}
+
+      - name: Commit data
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "data: refresh $METRO ($(TZ=America/New_York date +%F))"
+          # main may have moved while the pipeline ran; only public/data/
+          # is touched here, so a rebase is safe.
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: pipeline
+    if: needs.pipeline.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.pipeline.outputs.sha }}
