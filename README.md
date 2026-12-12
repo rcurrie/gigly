@@ -36,3 +36,26 @@ npm run pipeline -- miami
 `npm run dev` serves the page at http://localhost:5173. `npm run pipeline -- miami` refreshes `public/data/` (or run `pipeline:events` / `pipeline:artists` separately). `npm run smoke` checks both API keys; `npm run typecheck` and `npm run build` must pass before merging.
 
 See [DEPLOY.md](DEPLOY.md) for the GitHub Actions and Pages setup.
+
+## Costs
+
+One run a week (Wednesdays, about 4.3 a month). Haiku 5.5 numbers are measured. Sonnet and Opus are estimated from a 10-call sample on the same pages. Method and raw numbers are in [docs/costs.md](docs/costs.md).
+
+| Item | Per run | Per month | With `EVENTS_BATCH=1` |
+|---|--:|--:|--:|
+| Claude, events stage: Haiku 5.5 (measured) | $0.11 | $0.47 | $0.23 |
+| Claude, events stage: Sonnet 5.5 (est.) | $1.38 | $5.99 | $2.99 |
+| Claude, events stage: Opus 5.5 (est.) | $3.10 | $13.44 | $6.72 |
+| Claude, artists stage, ~32 new acts a week: Haiku (measured per act) | $0.03 | $0.15 | n/a |
+| Claude, artists stage, ~32 new acts a week: Opus (est.) | $1.38 | $5.97 | n/a |
+| Tavily: 20 credits for events + ~83 for new artists (est.) | ~103 credits | ~446 credits: $0, under the free 1,000 ([$0.008/credit above that](https://docs.tavily.com/documentation/api-credits)) | |
+| GitHub Actions and Pages (public repo) | $0 | $0 | |
+
+| Option | Headliners | Shows found (in window, same pages) | Local tags and videos | Claude per month | Risk |
+|---|---|---|---|--:|---|
+| **Haiku for both stages, events in batch** | 1 title used as an act in 26 shows; 12 of 12 spot checks correct | 26 of 26 | Same wrong local tags as Opus; videos for 60% of acts | **~$0.38** | Fewer videos, and a few promo clips; no server-side refusal fallback |
+| Sonnet events (batch) + Haiku artists | 2 titles used as acts | 26 of 26 | As Haiku | ~$3.14 | Kept a Key West show before the county fix |
+| Opus events (batch) + Haiku artists | 0 titles used as acts | 26 of 26 | As Haiku | ~$6.87 | 18× the cost for about the same list |
+| Opus for both stages, no batch (current data) | 0 titles used as acts | 26 of 26 | Videos for 63% of acts; Zandú and Sullivan King still tagged local | ~$19.41 | Cost |
+
+**Recommendation:** run Haiku for both stages with `EVENTS_BATCH=1`. It costs under $0.50 a month and fits inside Tavily's free credits, and on the same pages it found the same shows as Opus. The wrong local tags happen on every model, so they need a prompt fix, not a bigger model.
