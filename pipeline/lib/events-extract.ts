@@ -1,0 +1,141 @@
+// Page text -> Event objects, via Claude structured output (shared client).
+// Claude reports the date as listed (month/day/year?) and code resolves the
+// year, so "Sat, Dec 12" always means the next upcoming Dec 12.
+import { z } from "zod";
+import { Genre, Mood, type Event } from "../../shared/schema.ts";
+import { METROS, slugify } from "../../shared/metros.ts";
+import { structured } from "./claude.ts";
+import { resolveDate } from "./events-dates.ts";
+import type { Page } from "./events-fetch.ts";
+
+const Extracted = z.object({
+  shows: z.array(
+    z.object({
+      pageIndex: z.number().int().describe("Index of the [PAGE n] block this show was found in"),
+      headliner: z.string().describe("Main performing act, exactly as listed (no 'presents', no tour name)"),
+      supportingActs: z.array(z.string()).describe("Other acts on the bill, in listed order"),
+      title: z.string().nullable().describe("Event/series/tour title if different from the headliner, else null"),
+      venue: z.string().describe("Venue name as listed"),
+      neighborhood: z.enum(METROS.miami!.neighborhoods as [string, ...string[]]).nullable(),
+      dateAsListed: z.string().describe("The date text exactly as it appears on the page"),
+      month: z.number().int().min(1).max(12),
+      day: z.number().int().min(1).max(31),
+      year: z.number().int().nullable().describe("Only if the page states the year (in the date or its month header); else null"),
+      time: z.string().nullable().describe("Start (or doors) time, HH:MM 24h, only if listed"),
+      genres: z.array(Genre),
+      moods: z.array(Mood),
+      priceText: z.string().nullable().describe("Price exactly as listed, else null"),
+      priceMin: z.number().nullable().describe("Lowest listed USD price, else null"),
+      isFree: z.boolean().describe("True only if the page says free / no cover"),
+      ticketUrl: z.string().nullable().describe("Ticket link URL copied verbatim from the page, else null"),
+    }),
+  ),
+});
+type Show = z.infer<typeof Extracted>["shows"][number];
+
+function systemPrompt(metroName: string, today: string): string {
+  return `You extract live music shows from event listing pages for ${metroName}, Florida.
+Today is ${today} (America/New_York).
+
+Rules:
+- Only live music performances: bands, singers, musicians, DJs at clubs, concerts, jazz/salsa nights, music festivals. Skip trivia, karaoke, comedy, theater, ballet, film, markets, runs, classes, art fairs, private events and venue hours/happy hours with no performer.
+- Only shows in the Miami / Miami Beach / Fort Lauderdale area. Skip other cities (West Palm, Orlando, Tampa, Boca Raton, Delray, Key West, etc.).
+- Never invent anything. Every field must come from the page text. If a show's date cannot be read from the page, skip the show. Unknown fields are null.
+- A recurring series ("every Monday") counts only for dates the page lists explicitly.
+- dateAsListed: copy the date text verbatim. month/day: the calendar date of the show. year: only when the page states it (e.g. "December 12, 2026", or under a "january 2027" header); otherwise null.
+- headliner: the first-billed / main act. If the listing is a party or series with named DJs/acts ("Mood Child: Manda Moor & Sirus Hood"), headliner is the first named act and title is the series name. If no act is named at all ("Salsero Sunday", "Live Jazz"), use the series name as headliner. Strip "presents", "live", "(DJ set)", "at <venue>", tour names and "+ guests" from headliner. Put others on the bill in supportingActs.
+- venue: the venue name as listed (a city or street address is not a venue; check image captions like "[img: FTL War Memorial Auditorium]" next to the show). For a single-venue page the venue is that venue unless a show says otherwise (e.g. Club Space lists rooms "Terrace", "Floyd", "The Ground": use "Club Space" for Terrace, "Floyd" for Floyd, "The Ground" for The Ground).
+- neighborhood: pick from the list only if you know where the venue is (Little Havana = Calle Ocho; Little Haiti includes Churchill's; Wynwood includes Midtown/Edgewater/Allapattah-adjacent Wynwood; Downtown includes Park West/Omni; Fort Lauderdale includes all of Broward). Otherwise "Other" if clearly in the metro, or null.
+- genres: 1–3 from the enum that fit the act/listing. moods: 0–3 from the enum that clearly fit (e.g. "late-night" for shows starting 10pm or later, "dance" for clubs/salsa, "loud" for punk/metal, "outdoor" for bandshells/open-air, "intimate" for small jazz rooms, "family-friendly" only if stated or all-ages daytime).
+- time: 24h "HH:MM" from the listed start or doors time, else null.
+- ticketUrl: only a URL that appears in the page text for that show.
+- Each show once per page.`;
+}
+
+const CHUNK = 14000;
+
+/** Split long text on line boundaries so one call never needs a huge output. */
+function chunk(text: string): string[] {
+  if (text.length <= CHUNK) return [text];
+  const out: string[] = [];
+  let cur = "";
+  for (const line of text.split("\n")) {
+    if (cur.length + line.length > CHUNK && cur) {
+      out.push(cur);
+      cur = "";
+    }
+    cur += line.slice(0, CHUNK) + "\n";
+  }
+  if (cur.trim()) out.push(cur);
+  return out;
+}
+
+/** One Claude call over one or more pages. Pages are labelled so each show maps back to its real URL. */
+async function extractBatch(pages: Page[], today: string, metro: string): Promise<{ show: Show; page: Page }[]> {
+  const m = METROS[metro]!;
+  const user = pages
+    .map(
+      (p, i) =>
+        `[PAGE ${i}] source: ${p.sourceName}${p.venue ? ` (venue page for ${p.venue}${p.neighborhood ? `, ${p.neighborhood}` : ""})` : ""}\nurl: ${p.url}\n---\n${p.text}\n[END PAGE ${i}]`,
+    )
+    .join("\n\n");
+  const res = await structured({ name: "events", schema: Extracted, system: systemPrompt(m.name, today), user });
+  return res.shows.flatMap((show) => {
+    const page = pages[show.pageIndex];
+    return page ? [{ show, page }] : [];
+  });
+}
+
+const TIME_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
+
+function toEvent(show: Show, page: Page, today: string): Event | null {
+  const date = resolveDate(show.month, show.day, show.year, today);
+  if (!date) return null;
+  const artist = show.headliner.trim();
+  const artistId = slugify(artist);
+  if (!artistId) return null;
+  const venue = show.venue.trim() || page.venue;
+  if (!venue) return null;
+  // A ticket link must literally be on the page; otherwise it may be made up.
+  const ticketUrl = show.ticketUrl && page.text.includes(show.ticketUrl) ? show.ticketUrl : null;
+  const support = show.supportingActs.map((s) => s.trim()).filter(Boolean);
+  let title = show.title?.trim() || null;
+  if (!title && support.length) title = `${artist} with ${support.join(", ")}`;
+  else if (title && support.length && !support.some((s) => title!.includes(s))) title = `${title}: ${artist}, ${support.join(", ")}`;
+  if (title === artist) title = null;
+  const isFree = show.isFree || show.priceMin === 0;
+  return {
+    id: slugify(`${artistId} ${venue} ${date}`),
+    artist,
+    artistId,
+    title,
+    venue,
+    // Single-venue pages know their neighborhood; trust that over the model for that venue.
+    neighborhood: page.venue && venue === page.venue && page.neighborhood ? page.neighborhood : show.neighborhood,
+    date,
+    time: show.time && TIME_RE.test(show.time) ? show.time : null,
+    genres: [...new Set(show.genres)],
+    moods: [...new Set(show.moods)],
+    priceText: show.priceText,
+    priceMin: isFree ? 0 : show.priceMin,
+    isFree,
+    ticketUrl,
+    sourceUrl: page.url,
+    sourceName: page.sourceName,
+    buzz: 0,
+  };
+}
+
+/** Extract events from one source's pages (each page chunked). */
+export async function extractFromPage(page: Page, today: string, metro: string): Promise<Event[]> {
+  const parts = chunk(page.text);
+  const results = await Promise.all(parts.map((text) => extractBatch([{ ...page, text }], today, metro)));
+  return results.flat().flatMap(({ show }) => toEvent(show, page, today) ?? []);
+}
+
+/** Extract from several short search-result pages in one call. */
+export async function extractFromPages(pages: Page[], today: string, metro: string): Promise<Event[]> {
+  if (!pages.length) return [];
+  const results = await extractBatch(pages, today, metro);
+  return results.flatMap(({ show, page }) => toEvent(show, page, today) ?? []);
+}
