@@ -3,7 +3,7 @@
 import type { Artist, Video } from "../shared/schema.ts";
 import { REPO_URL } from "./config.ts";
 import type { Show } from "./rank.ts";
-import { dayLabel, fullDate, timeLabel, type LocalNow } from "./time.ts";
+import { dayLabel, fullDate, hoursUntil, timeLabel, type LocalNow } from "./time.ts";
 
 export function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -111,36 +111,57 @@ function wrongVideoUrl(show: Show, artist: Artist): string {
   return `${REPO_URL}/issues/new?${new URLSearchParams({ title, body, labels: "wrong-video" })}`;
 }
 
+// Google Maps search for the venue (we have no street addresses, so search by name).
+function mapUrl(e: Show["event"]): string {
+  const q = [e.venue, e.neighborhood, "FL"].filter(Boolean).join(", ");
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+}
+
+// Tonight only: "in 40 min", "on now", "started 1h ago".
+function relativeStart(e: Show["event"], now: LocalNow): string | null {
+  if (!e.time) return null;
+  const mins = Math.round(hoursUntil(e.date, e.time, now) * 60);
+  if (mins > 0) return mins < 60 ? `in ${mins} min` : mins < 180 ? `in ${Math.floor(mins / 60)}h${mins % 60 ? ` ${mins % 60}m` : ""}` : null;
+  return mins > -15 ? "starting now" : "on now";
+}
+
 export function renderCard(show: Show, now: LocalNow): string {
   const { event: e, artist: a } = show;
   const day = dayLabel(e.date, now);
+  const tonight = day === "Tonight";
   const time = timeLabel(e.time);
+  const rel = tonight ? relativeStart(e, now) : null;
   const p = price(show);
   const ticket = safeUrl(e.ticketUrl);
   const source = safeUrl(e.sourceUrl);
-  const tags = [...e.genres.map((g) => `<li class="tag tag--genre">${esc(g)}</li>`), ...e.moods.map((m) => `<li class="tag">${esc(m)}</li>`)];
-  const about = [a?.soundsLike ? `<p class="sounds">${esc(a.soundsLike)}</p>` : ""];
+  const tags = [...e.genres.filter((g) => g !== "other").map((g) => `<li class="tag tag--genre">${esc(g)}</li>`), ...e.moods.map((m) => `<li class="tag">${esc(m)}</li>`)];
   const from: string[] = [];
   if (a?.isLocal) from.push(`<span class="badge badge--local">Local act</span>`);
   if (a?.hometown) from.push(`<span class="hometown">from ${esc(a.hometown)}</span>`);
 
-  return `<article class="card${day === "Tonight" ? " card--tonight" : ""}">
+  return `<article class="card${tonight ? " card--tonight" : ""}">
     ${media(show)}
-    <div class="card__body">
+    <div class="card__head">
       <div class="when">
         <span class="when__day">${esc(day)}</span>
         ${time ? `<span class="when__time">${esc(time)}</span>` : `<span class="when__time when__time--tba">time TBA</span>`}
-        <span class="when__date">${esc(fullDate(e.date))}</span>
+        ${rel ? `<span class="when__rel${rel.startsWith("in") ? "" : " when__rel--live"}">${esc(rel)}</span>` : ""}
+        ${tonight ? "" : `<span class="when__date">${esc(fullDate(e.date))}</span>`}
       </div>
-      <h2 class="artist">${esc(e.artist)}</h2>
+      <h3 class="artist">${esc(e.artist)}</h3>
       ${e.title && e.title !== e.artist ? `<p class="title">${esc(e.title)}</p>` : ""}
       <p class="venue">${esc(e.venue)}${e.neighborhood ? ` <span class="hood">· ${esc(e.neighborhood)}</span>` : ""}</p>
+    </div>
+    <div class="card__more">
       ${from.length ? `<p class="from">${from.join(" ")}</p>` : ""}
-      ${about.join("")}
+      ${a?.soundsLike ? `<p class="sounds">${esc(a.soundsLike)}</p>` : ""}
       ${tags.length ? `<ul class="tags">${tags.join("")}</ul>` : ""}
       <div class="card__foot">
         <span class="price">${p ? esc(p) : `<span class="muted">Price not listed</span>`}</span>
-        ${ticket ? `<a class="btn" href="${esc(ticket)}" target="_blank" rel="noopener">Tickets</a>` : ""}
+        <span class="actions">
+          <a class="btn btn--ghost" href="${esc(mapUrl(e))}" target="_blank" rel="noopener" aria-label="Map: ${esc(e.venue)}">Map</a>
+          ${ticket ? `<a class="btn" href="${esc(ticket)}" target="_blank" rel="noopener">Tickets</a>` : ""}
+        </span>
       </div>
       <p class="provenance">
         <span>${source ? `Source: <a href="${esc(source)}" target="_blank" rel="noopener">${esc(e.sourceName || hostOf(source))}</a>` : `Source: ${esc(e.sourceName)}`}</span>
