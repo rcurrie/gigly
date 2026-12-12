@@ -1,4 +1,5 @@
-# Daily data refresh: run the Tavily + Claude pipeline, commit the new JSON
+# Weekly data refresh (Wednesday morning, US Eastern, so listings are fresh
+# for the weekend): run the Tavily + Claude pipeline, commit the new JSON
 # under public/data/ back to the default branch, then deploy the site.
 #
 # A push made with GITHUB_TOKEN does not trigger other workflows, so the bot
@@ -8,9 +9,11 @@ name: pipeline
 
 on:
   schedule:
-    # 10:17 UTC = 5:17 am EST / 6:17 am EDT. Off the hour to dodge the
-    # top-of-hour queue on GitHub's shared runners.
-    - cron: "17 10 * * *"
+    # Wednesdays 10:17 UTC = 5:17 am EST / 6:17 am EDT, so early Wednesday
+    # morning Eastern all year. Off the hour to dodge the top-of-hour queue
+    # on GitHub's shared runners. The events window is 14 days, so a missed
+    # or late run still leaves the coming weekend covered.
+    - cron: "17 10 * * 3"
   workflow_dispatch:
     inputs:
       metro:
@@ -81,6 +84,10 @@ jobs:
       # a fresh key and the next run restores the newest by prefix. The
       # pipeline prunes entries older than any TTL, and the last step deletes
       # superseded keys, so storage stays at one small entry per metro.
+      # GitHub evicts entries unused for 7 days, so a weekly run often starts
+      # cold. That is accepted: listings (12h TTL) and the dated event prompts
+      # are re-bought every run anyway, and known artists come from the
+      # committed artists.json. The cache mainly saves same-day re-runs.
       - name: Restore pipeline cache
         uses: actions/cache/restore@v4
         with:
@@ -118,7 +125,7 @@ jobs:
           key: pipeline-cache-${{ env.METRO }}-${{ github.run_id }}
 
       # Keep only this run's cache for the metro. GitHub would evict the old
-      # ones after 7 unused days anyway; this keeps storage flat from day one.
+      # ones after 7 unused days anyway; this keeps storage flat meanwhile.
       - name: Delete superseded caches
         if: always()
         env:

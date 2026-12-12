@@ -23,7 +23,8 @@ async function counted<T extends { usage?: { credits?: number } }>(
   return r;
 }
 
-// Cached wrappers. Default TTLs: listings change daily, so 12h; override per call.
+// Cached wrappers. Default TTLs: listings change daily, so 12h (each weekly run
+// re-fetches them; a same-day re-run reuses them); override per call.
 export function search(query: string, options: TavilySearchOptions = {}, ttlHours = 12) {
   return cached("tavily-search", { query, options }, ttlHours, () =>
     counted("search", () => tvly.search(query, { ...options, includeUsage: true })),
