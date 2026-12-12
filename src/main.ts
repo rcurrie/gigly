@@ -6,7 +6,7 @@ const app = document.querySelector<HTMLDivElement>("#app")!;
 const [{ events, generatedAt }, { artists }] = await Promise.all([loadEvents("miami"), loadArtists()]);
 
 app.innerHTML = `
-  <h1>Miami Live</h1>
+  <h1>Gigly</h1>
   <p class="meta">${events.length} shows · updated ${new Date(generatedAt).toLocaleString()}</p>
   <ul>
     ${events

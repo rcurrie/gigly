@@ -1,4 +1,4 @@
-# Miami Live
+# Gigly
 
 Hackathon prototype (Main Street track): every live show in Miami & Fort Lauderdale this week, with a one-click video of each act. Small venues and local artists get the reach big promoters buy.
 
