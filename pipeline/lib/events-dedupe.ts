@@ -12,7 +12,16 @@ function venueTokens(venue: string): Set<string> {
   return new Set(toks.length ? toks : slugify(venue).split("-"));
 }
 
+const PLACE_WORDS = new Set(["miami", "beach", "fort", "lauderdale", "ftl", "fl", "florida", "north", "south", "downtown", "hollywood"]);
+
+/** A city name or street address rather than a venue ("Fort Lauderdale", "353 61st street"). */
+function isGenericVenue(v: string): boolean {
+  const toks = slugify(v).split("-").filter(Boolean);
+  return /\d/.test(v) || toks.every((t) => PLACE_WORDS.has(t));
+}
+
 function sameVenue(a: string, b: string): boolean {
+  if (isGenericVenue(a) || isGenericVenue(b)) return true;
   const ta = venueTokens(a);
   for (const t of venueTokens(b)) if (ta.has(t)) return true;
   return false;
@@ -40,6 +49,7 @@ export function dedupe(events: Event[], venuePages: Set<string>): Event[] {
       grp.sort((a, b) => RANK(a, venuePages) - RANK(b, venuePages));
       const best = { ...grp[0]! };
       for (const o of grp.slice(1)) {
+        if (isGenericVenue(best.venue) && !isGenericVenue(o.venue)) (best.venue = o.venue), (best.neighborhood = o.neighborhood ?? best.neighborhood);
         best.time ??= o.time;
         best.title ??= o.title;
         best.neighborhood ??= o.neighborhood;
@@ -50,6 +60,7 @@ export function dedupe(events: Event[], venuePages: Set<string>): Event[] {
         best.genres = [...new Set([...best.genres, ...o.genres])].slice(0, 4);
         best.moods = [...new Set([...best.moods, ...o.moods])].slice(0, 4);
       }
+      best.id = slugify(`${best.artistId} ${best.venue} ${best.date}`);
       const hosts = new Set(grp.map((e) => hostLabel(e.sourceUrl)));
       best.buzz = hosts.size - 1;
       out.push(best);

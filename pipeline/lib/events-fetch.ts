@@ -20,7 +20,8 @@ export const tavilyCalls = { extract: 0, map: 0, search: 0 };
 /** Drop images and data URIs: they cost tokens and carry no facts. Keep normal links (ticket URLs). */
 export function cleanText(t: string): string {
   return t
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    // Keep meaningful alt text (listings often name the venue only in an image), drop the image URL.
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, (_, alt: string) => (/^(Image \d+:?\s*)?$/i.test(alt.trim()) ? "" : `[img: ${alt.replace(/^Image \d+:\s*/i, "")}]`))
     .replace(/\(data:[^)]*\)/g, "")
     .replace(/&lt;iframe[\s\S]*?&lt;\/iframe&gt;/g, "")
     .replace(/[ \t]+\n/g, "\n")
