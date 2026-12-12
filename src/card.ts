@@ -37,9 +37,11 @@ export function youtubeId(v: Video): string | null {
 }
 
 // The iframe src loaded on click (null = can't embed, link out instead).
+// youtube.com (not youtube-nocookie.com) so a signed-in YouTube Premium viewer
+// gets no ads; the player only loads after a tap, so nothing loads before that.
 export function embedSrc(v: Video): string | null {
   const id = v.platform === "youtube" ? youtubeId(v) : null;
-  if (id) return `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+  if (id) return `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
   return safeUrl(v.embedUrl);
 }
 
