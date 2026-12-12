@@ -152,21 +152,20 @@ Trade-offs:
 
 Weekly is about 4.3 runs a month. Per run, the Miami events stage makes about
 45 Claude extraction calls and about 27 Tavily calls; artists are looked up
-only for new acts. Figures below are the earlier daily measurements scaled to
-4.3 runs, rounded. Claude prices are Anthropic first-party list rates; batch is
-half. The detailed table is in `docs/costs.md`.
+only for new acts. Figures are per month at 4.3 runs, measured on 2026-12-12 (Haiku) or
+estimated from a same-page sample (Sonnet, Opus). Claude prices are Anthropic first-party
+list rates; batch is half. Method and raw numbers are in `docs/costs.md`.
 
 | Events model | Events: direct | Events: batch | Artists (Haiku) |
 |---|---|---|---|
-| `claude-opus-5-5` | ~$7–12 | ~$4–6 | ~$0.25 |
-| `claude-sonnet-5-5` (current) | ~$4–6 | ~$2–3 | ~$0.25 |
-| `claude-haiku-5-5` | ~$0.30 | ~$0.15 | ~$0.25 |
+| `claude-opus-5-5` | ~$13.40 | ~$6.70 | ~$0.15 |
+| `claude-sonnet-5-5` | ~$6.00 | ~$3.00 | ~$0.15 |
+| `claude-haiku-5-5` (current) | ~$0.47 | ~$0.23 | ~$0.15 |
 
 Artist cost follows the number of new acts, not the number of runs, so it
-barely changes. Model quality notes: Opus picks the best headliners; Sonnet
-found more shows but needed the prompt fix in commit 0ea1a7d (not yet
-re-measured); Haiku turns series names into "headliners", which breaks video
-lookup.
+barely changes. Quality, with the prompt fix in commit 0ea1a7d: on the same
+pages all three models found the same 26 in-window shows; Opus used no event
+titles as headliners, Haiku 1 and Sonnet 2. See `docs/costs.md`.
 
 **Tavily:** roughly 250–400 credits a month, inside the 1,000 free. A run's
 events fetch is about 60–70 credits; artist searches add about 3 credits per

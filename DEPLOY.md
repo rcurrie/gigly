@@ -90,10 +90,10 @@ About 4.3 runs a month. Details and the per-model table are in
 
 - **GitHub Actions and Pages:** free for a public repo. A run takes a few
   minutes (up to about 30 with a slow batch).
-- **Claude:** with the current settings (`EVENTS_MODEL=claude-sonnet-5-5`,
-  `EVENTS_BATCH=1`, artists on Haiku) roughly **$2–3 a month** for Miami. All
-  Haiku is under $1; Opus direct is roughly $7–12.
-- **Tavily:** roughly 250–400 credits a month, inside the 1,000 free.
+- **Claude:** with the current settings (`EVENTS_MODEL` and `ARTISTS_MODEL`
+  set to `claude-haiku-5-5`, `EVENTS_BATCH=1`), about **$0.40 a month** for Miami.
+  Sonnet events (batch) would be about $3; Opus direct for both stages about $19.
+- **Tavily:** about 450 credits a month (about 100 per run), inside the 1,000 free.
 
 Real figures depend on how many sources each metro has; each run's summary
 page shows its Tavily credits and Claude tokens.
