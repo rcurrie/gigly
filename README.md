@@ -39,23 +39,33 @@ See [DEPLOY.md](DEPLOY.md) for the GitHub Actions and Pages setup.
 
 ## Costs
 
-One run a week (Wednesdays, about 4.3 a month). Haiku 5.5 numbers are measured. Sonnet and Opus are estimated from a 10-call sample on the same pages. Method and raw numbers are in [docs/costs.md](docs/costs.md).
+**Gigly runs on Claude Haiku 5.5** for both stages: finding shows (in batch mode, at half price) and checking each act's video. The pipeline runs once a week, every Wednesday morning (about 4.3 runs a month). GitHub Actions and Pages are free for a public repo.
 
-| Item | Per run | Per month | With `EVENTS_BATCH=1` |
-|---|--:|--:|--:|
-| Claude, events stage: Haiku 5.5 (measured) | $0.11 | $0.47 | $0.23 |
-| Claude, events stage: Sonnet 5.5 (est.) | $1.38 | $5.99 | $2.99 |
-| Claude, events stage: Opus 5.5 (est.) | $3.10 | $13.44 | $6.72 |
-| Claude, artists stage, ~32 new acts a week: Haiku (measured per act) | $0.03 | $0.15 | n/a |
-| Claude, artists stage, ~32 new acts a week: Opus (est.) | $1.38 | $5.97 | n/a |
-| Tavily: 20 credits for events + ~83 for new artists (est.) | ~103 credits | ~446 credits: $0, under the free 1,000 ([$0.008/credit above that](https://docs.tavily.com/documentation/api-credits)) | |
-| GitHub Actions and Pages (public repo) | $0 | $0 | |
+| Cities | Tavily credits a month | Tavily cost | Claude Haiku cost | Total a month |
+|---|--:|--:|--:|--:|
+| 1 (Miami) | ~450 | $0 (free tier) | $0.38 | **$0.38** |
+| 10 | ~4,460 | $27.68 | $3.80 | **$31.48** |
+| 25 | ~11,150 | $81.20 | $9.50 | **$90.70** |
 
-| Option | Headliners | Shows found (in window, same pages) | Local tags and videos | Claude per month | Risk |
-|---|---|---|---|--:|---|
-| **Haiku for both stages, events in batch** | 1 title used as an act in 26 shows; 12 of 12 spot checks correct | 26 of 26 | Same wrong local tags as Opus; videos for 60% of acts | **~$0.38** | Fewer videos, and a few promo clips; no server-side refusal fallback |
-| Sonnet events (batch) + Haiku artists | 2 titles used as acts | 26 of 26 | As Haiku | ~$3.14 | Kept a Key West show before the county fix |
-| Opus events (batch) + Haiku artists | 0 titles used as acts | 26 of 26 | As Haiku | ~$6.87 | 18× the cost for about the same list |
-| Opus for both stages, no batch (current data) | 0 titles used as acts | 26 of 26 | Videos for 63% of acts; Zandú and Sullivan King still tagged local | ~$19.41 | Cost |
+How these are worked out:
 
-**Recommendation:** run Haiku for both stages with `EVENTS_BATCH=1`. It costs under $0.50 a month and fits inside Tavily's free credits, and on the same pages it found the same shows as Opus. The wrong local tags happen on every model, so they need a prompt fix, not a bigger model.
+- **Per city, per weekly run:** about 103 Tavily credits (20 to read the listing pages, about 83 to look up some 32 new acts) and about $0.09 of Haiku ($0.054 for events in batch, $0.035 for artists). The Miami numbers are measured; other cities are assumed to be the same size.
+- **Tavily:** the first 1,000 credits a month are free, and the account is shared by all cities. Above that, pay-as-you-go is [$0.008 a credit](https://docs.tavily.com/documentation/api-credits). A monthly Tavily plan may bring the 10- and 25-city cost down.
+- **Adding a city** costs about 256 credits (~$2) and $0.15 once, to look up every act the first time.
+- Touring acts already in `artists.json` from another city aren't looked up again, so more cities should cost a little less than shown.
+
+<details>
+<summary>Why Haiku and not Sonnet or Opus</summary>
+
+On the same pages, all three models found the same 26 shows in the two-week window. Haiku costs about 1/18 as much as Opus.
+
+| Model | Event titles wrongly used as acts | Acts with a video | Claude a month, 1 city |
+|---|---|---|--:|
+| **Haiku 5.5, both stages (current)** | 1 | 60% | **$0.38** |
+| Sonnet 5.5 events + Haiku artists | 2 | 60% | $3.14 |
+| Opus 5.5 events + Haiku artists | 0 | 60% | $6.87 |
+| Opus 5.5, both stages | 0 | 63% | $19.41 |
+
+All models wrongly tag some touring acts as local, so that needs a prompt fix, not a bigger model. To switch the events model, set the `EVENTS_MODEL` repository variable. Method and raw numbers: [docs/costs.md](docs/costs.md).
+
+</details>
