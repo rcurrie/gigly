@@ -18,6 +18,15 @@ on:
         type: choice
         options: [miami]
         default: miami
+      events_model:
+        description: "Events model for this run only (blank = repo variable EVENTS_MODEL)"
+        type: string
+        default: ""
+      events_batch:
+        description: "Events via the Message Batches API (half price, slower)"
+        type: choice
+        options: [repo default, "on", "off"]
+        default: repo default
 
 # Nothing by default; each job asks for what it needs.
 permissions: {}
@@ -35,15 +44,29 @@ jobs:
     # on the default branch.)
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Batch wait (EVENTS_BATCH_TIMEOUT_MIN, default 25) + direct fallback +
+    # artists fits well inside this; hosted runners allow up to 360.
+    timeout-minutes: 60
     permissions:
       contents: write # push the data commit
+      actions: write # delete superseded pipeline caches
     env:
       METRO: ${{ inputs.metro || 'miami' }}
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       sha: ${{ steps.commit.outputs.sha }}
     steps:
+      # Fail in seconds, with a clear message, instead of after npm ci.
+      - name: Check secrets
+        env:
+          HAS_ANTHROPIC: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          HAS_TAVILY: ${{ secrets.TAVILY_API_KEY != '' }}
+        run: |
+          ok=true
+          if [ "$HAS_ANTHROPIC" != "true" ]; then echo "::error::Repo secret ANTHROPIC_API_KEY is not set (gh secret set ANTHROPIC_API_KEY)"; ok=false; fi
+          if [ "$HAS_TAVILY" != "true" ]; then echo "::error::Repo secret TAVILY_API_KEY is not set (gh secret set TAVILY_API_KEY)"; ok=false; fi
+          $ok
+
       - uses: actions/checkout@v5
 
       - uses: actions/setup-node@v5
@@ -55,7 +78,9 @@ jobs:
 
       # .cache/ holds raw Tavily/Claude responses (artist lookups, site maps)
       # with their own TTLs. Caches are immutable per key, so each run saves
-      # a fresh key and the next run restores the newest by prefix.
+      # a fresh key and the next run restores the newest by prefix. The
+      # pipeline prunes entries older than any TTL, and the last step deletes
+      # superseded keys, so storage stays at one small entry per metro.
       - name: Restore pipeline cache
         uses: actions/cache/restore@v4
         with:
@@ -70,8 +95,18 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
-          # Optional repo variable; empty means the code default (claude-haiku-5-5).
+          # Optional repo variables (Settings > Secrets and variables > Actions >
+          # Variables). Empty means: EVENTS_MODEL / ARTISTS_MODEL fall back to
+          # PIPELINE_MODEL, which falls back to claude-haiku-5-5.
+          EVENTS_MODEL: ${{ inputs.events_model || vars.EVENTS_MODEL }}
+          ARTISTS_MODEL: ${{ vars.ARTISTS_MODEL }}
           PIPELINE_MODEL: ${{ vars.PIPELINE_MODEL }}
+          # "1" sends the events stage's Claude calls as one Message Batch.
+          EVENTS_BATCH: ${{ inputs.events_batch == 'on' && '1' || inputs.events_batch == 'off' && '0' || vars.EVENTS_BATCH }}
+          EVENTS_BATCH_TIMEOUT_MIN: ${{ vars.EVENTS_BATCH_TIMEOUT_MIN }}
+          # Cost guards (defaults in code: 60 lookups, 0.3).
+          ARTISTS_MAX_LOOKUPS: ${{ vars.ARTISTS_MAX_LOOKUPS }}
+          MIN_EVENTS_RATIO: ${{ vars.MIN_EVENTS_RATIO }}
 
       # Save even if the pipeline failed partway: whatever it did fetch
       # was paid for and should not be fetched again.
@@ -81,6 +116,23 @@ jobs:
         with:
           path: .cache
           key: pipeline-cache-${{ env.METRO }}-${{ github.run_id }}
+
+      # Keep only this run's cache for the metro. GitHub would evict the old
+      # ones after 7 unused days anyway; this keeps storage flat from day one.
+      - name: Delete superseded caches
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEEP: pipeline-cache-${{ env.METRO }}-${{ github.run_id }}
+        run: |
+          caches=$(gh cache list --repo "$GITHUB_REPOSITORY" --key "pipeline-cache-$METRO-" --limit 100 --json id,key)
+          # Only delete the old ones once this run's cache is really there.
+          if ! jq -e --arg k "$KEEP" 'any(.[]; .key == $k)' <<<"$caches" >/dev/null; then
+            echo "::warning::This run's cache was not saved; keeping the previous ones."
+            exit 0
+          fi
+          jq -r --arg k "$KEEP" '.[] | select(.key != $k) | .id' <<<"$caches" |
+            while read -r id; do gh cache delete "$id" --repo "$GITHUB_REPOSITORY"; done
 
       - name: Commit data
         id: commit
