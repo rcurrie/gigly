@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:04:45.126Z",
+  "updatedAt": "2026-12-12T20:39:02.475Z",
   "artists": {
     "los-amigos-invisibles": {
       "id": "los-amigos-invisibles",
@@ -581,14 +581,14 @@
     "zandu": {
       "id": "zandu",
       "name": "Zandú",
-      "hometown": "Venezuela",
-      "isLocal": true,
+      "hometown": null,
+      "isLocal": null,
       "genres": [
-        "electronic",
         "latin",
-        "pop"
+        "pop",
+        "electronic"
       ],
-      "soundsLike": "Pop-leaning Latin vocal songs with guitar and banjo textures",
+      "soundsLike": "Spanish-language pop songs with live sessions and polished production",
       "video": {
         "url": "https://www.youtube.com/watch?v=Q7np6gEwjN0",
         "embedUrl": "https://www.youtube-nocookie.com/embed/Q7np6gEwjN0",
@@ -598,9 +598,11 @@
       "identity": "likely",
       "sourceUrls": [
         "https://www.youtube.com/watch?v=Q7np6gEwjN0",
-        "https://en.ultimasnoticias.com.ve/chevere/zandu-celebra-nuevo-logro-como-empresario"
+        "https://buenamusica.com/zandu/biografia",
+        "https://en.ultimasnoticias.com.ve/chevere/zandu-celebra-nuevo-logro-como-empresario",
+        "https://www.youtube.com/watch?v=sBjLhhd2Xro"
       ],
-      "checkedAt": "2026-12-12T19:04:45.126Z"
+      "checkedAt": "2026-12-12T20:39:02.475Z"
     },
     "sabaton": {
       "id": "sabaton",
@@ -743,12 +745,13 @@
       "id": "sullivan-king",
       "name": "Sullivan King",
       "hometown": "Los Angeles, CA",
-      "isLocal": true,
+      "isLocal": null,
       "genres": [
         "electronic",
-        "metal"
+        "metal",
+        "rock"
       ],
-      "soundsLike": "Dubstep production fused with shredding metal guitar and vocals",
+      "soundsLike": "Dubstep production mixed with shredding metal guitar and live vocals",
       "video": {
         "url": "https://www.youtube.com/watch?v=Da81665NhqM",
         "embedUrl": "https://www.youtube-nocookie.com/embed/Da81665NhqM",
@@ -758,12 +761,12 @@
       "identity": "confirmed",
       "sourceUrls": [
         "https://www.youtube.com/watch?v=Da81665NhqM",
-        "https://www.songkick.com/artists/8955654-sullivan-king/gigography",
         "https://www.viberate.com/artist/sullivan-king",
-        "https://miamimusicweek.com/artist/sullivan-king",
-        "https://logjampresents.com/event/sullivan-king-65116"
+        "https://www.songkick.com/artists/8955654-sullivan-king/gigography",
+        "https://logjampresents.com/event/sullivan-king-65116",
+        "https://ravebonfire.com/sullivan-king"
       ],
-      "checkedAt": "2026-12-12T19:04:45.126Z"
+      "checkedAt": "2026-12-12T20:39:02.475Z"
     },
     "roderic": {
       "id": "roderic",
@@ -1130,7 +1133,7 @@
     "tal-cohen": {
       "id": "tal-cohen",
       "name": "Tal Cohen",
-      "hometown": "Perth, Australia",
+      "hometown": "Miami, FL",
       "isLocal": true,
       "genres": [
         "jazz"
@@ -1146,11 +1149,10 @@
       "sourceUrls": [
         "https://www.youtube.com/watch?v=pHQAWtfAvlA",
         "https://jewishbroward.org/event/tal-cohen-trio",
-        "https://www.cfpublic.org/community-calendar/event/michael-feinberg-and-tal-cohen-01-01-2023-17-23-54",
         "https://www.instagram.com/reel/DZdZsOUxgIB",
-        "https://news.miami.edu/frost/stories/2015/07/two-thousand-fifteen-um-frost-grad-tal-cohen-is-finalist-for-freedman-jazz-fellowship.html"
+        "https://www.jazznearyou.com/miami/events/live-jazz-at-the-world-famous-ball-and-chain-featuring-tal-cohen-at-ball-and-chain-on-march-23"
       ],
-      "checkedAt": "2026-12-12T19:04:45.126Z"
+      "checkedAt": "2026-12-12T20:39:02.475Z"
     },
     "mambo-monday": {
       "id": "mambo-monday",
@@ -1412,29 +1414,29 @@
     "mr-pauer": {
       "id": "mr-pauer",
       "name": "Mr. Pauer",
-      "hometown": "Puerto la Cruz, Venezuela",
+      "hometown": "Miami, FL",
       "isLocal": true,
       "genres": [
-        "electronic",
         "latin",
+        "electronic",
         "house"
       ],
-      "soundsLike": "Latin electronic percussion and DJ sets blending Afro house with electrópico rhythms",
+      "soundsLike": "Live percussion DJ sets blending Afro house and Afro Latin electronic rhythms",
       "video": {
-        "url": "https://www.youtube.com/watch?v=kfjXOrtphhQ",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/kfjXOrtphhQ",
+        "url": "https://www.youtube.com/watch?v=Fe3yZTB6os0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Fe3yZTB6os0",
         "platform": "youtube",
-        "title": "Mr. Pauer performing \"Pronto Vamo A Llega\" Live on KCRW"
+        "title": "Mr. Pauer Live Percussion DJ Set | Afro House ✨ Afro Latin 🔥 Latin Electronic Energy! 🌍💃"
       },
       "identity": "confirmed",
       "sourceUrls": [
-        "https://www.youtube.com/watch?v=kfjXOrtphhQ",
+        "https://www.youtube.com/watch?v=Fe3yZTB6os0",
+        "https://beatport.com/ja/artist/mr-pauer/426847",
         "https://mrpauer.com",
         "https://www.xsmusic.es/events/mr-pauer-friends-2026-12-17",
-        "https://www.odelia.live/mr-pauer",
-        "https://hispanicheritage.org/dj-mr-pauer-perform-national-youth-awards-reception"
+        "https://www.odelia.live/mr-pauer"
       ],
-      "checkedAt": "2026-12-12T19:04:45.126Z"
+      "checkedAt": "2026-12-12T20:39:02.475Z"
     },
     "tommy-anthony": {
       "id": "tommy-anthony",
@@ -2109,14 +2111,14 @@
     "arodes": {
       "id": "arodes",
       "name": "Arodes",
-      "hometown": "Alicante, Spain",
+      "hometown": "Miami, FL",
       "isLocal": true,
       "genres": [
-        "techno",
         "house",
+        "techno",
         "electronic"
       ],
-      "soundsLike": "Emotive melodic deep house and techno with lush chords and driving grooves",
+      "soundsLike": "Emotive melodic deep house and techno with groove-driven live sets",
       "video": {
         "url": "https://www.youtube.com/watch?v=-Op_0MP9isY",
         "embedUrl": "https://www.youtube-nocookie.com/embed/-Op_0MP9isY",
@@ -2126,12 +2128,11 @@
       "identity": "confirmed",
       "sourceUrls": [
         "https://www.youtube.com/watch?v=-Op_0MP9isY",
-        "https://soundcloud.com/120bpm-238035343/arodes-live-club-space-miami-united-states-2025-05-01-with-tracklist",
         "https://www.rippit.nyc/artists/arodes-1467",
         "https://www.tulum.party/djs/arodes",
         "https://www.youtube.com/watch?v=p_p7PEElvLo"
       ],
-      "checkedAt": "2026-12-12T19:04:45.126Z"
+      "checkedAt": "2026-12-12T20:39:02.475Z"
     },
     "san-pacho": {
       "id": "san-pacho",

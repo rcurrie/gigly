@@ -53,6 +53,8 @@ export function looksLikeSeries(name: string): boolean {
   return SERIES.some((re) => re.test(name));
 }
 
+const PEOPLE_PROFILE_RE = /^https?:\/\/([a-z]+\.)?linkedin\.com\//i;
+
 export interface SearchStats {
   calls: number;
   credits: number;
@@ -68,6 +70,9 @@ export async function gatherCandidates(ctx: ArtistContext, stats: SearchStats): 
     stats.calls += 1;
     stats.credits += r.usage?.credits ?? 1;
     for (const x of r.results) {
+      // Personal profiles of people who share the act's name (e.g. a LinkedIn
+      // "Location: Miami") made the model tag touring acts as local. Drop them.
+      if (PEOPLE_PROFILE_RE.test(x.url)) continue;
       const video = toVideo(x.url, x.title);
       const key = video?.url ?? x.url;
       if (seen.has(key)) continue;

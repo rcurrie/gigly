@@ -19,8 +19,18 @@ export const IdentityResult = z.object({
   evidenceIndexes: z
     .array(z.number().int())
     .describe("indexes of candidates (any kind) that support the hometown/genre facts or the identity decision"),
-  hometown: z.string().nullable().describe("City, State/Country as stated in the evidence; null if not stated"),
-  isLocal: z.boolean().nullable().describe("true if based in South Florida (Miami-Dade, Broward, Palm Beach); null if unknown"),
+  hometown: z
+    .string()
+    .nullable()
+    .describe("where the act is BASED NOW (City, State/Country) as stated in the evidence; if born in X but based in Y, use Y; null if not stated"),
+  hometownQuote: z
+    .string()
+    .nullable()
+    .describe("the exact words, copied from one candidate's title or snippet, that say where the act is from or based (e.g. \"Miami-based DJ\"); null if no candidate says so. A past show or festival in a city is NOT where they are based"),
+  isLocal: z
+    .boolean()
+    .nullable()
+    .describe("true only if the evidence says the act is based in South Florida (Miami-Dade, Broward, Palm Beach); null if unknown"),
   genres: z.array(Genre),
   soundsLike: z.string().nullable().describe("one short line, max ~12 words, describing their sound; null if no evidence"),
   reason: z.string().describe("one sentence: why this video/identity (not published)"),
@@ -43,6 +53,8 @@ Identity levels (describe the chosen video):
 - none: no video chosen. Always use none when videoIndex is null.
 
 If the listed name is an event series, recurring party, showcase, label/booking-agency bill or comedy night rather than one act (e.g. "Riot Sessions", "Comedy Night", "Asylum Booking showcase"), set isPerformer false, videoIndex null, identity none, and leave hometown/isLocal/soundsLike null.
+
+Hometown and local: hometown is where the act is based now, not where they were born ("Spanish-born, Miami-based" means hometown "Miami, FL"). isLocal is true only when the evidence says the act lives or is based in South Florida. Playing a show here, or a South Florida venue page listing them, does not make an act local; a touring act is not local. Whenever you give a hometown, also fill hometownQuote with the exact words copied from a candidate that say it (e.g. "Spanish-born, Miami-based DJ"); a hometown without such a quote is discarded. If sources disagree about where the act is based, trust the act's own pages and music press, and if it is still unclear use null.
 
 Facts (hometown, isLocal, genres, soundsLike) must come from the candidates' titles/snippets or the listing genres, not from memory of a different act with the same name. If the evidence does not say, use null. genres: use the listing genres plus any the evidence clearly supports. soundsLike: one plain short line in your own words (e.g. "Garage rock with surf guitars and shouted hooks"), not quoted from a page.`;
 
@@ -76,6 +88,12 @@ export async function checkIdentity(ctx: ArtistContext, candidates: Candidate[])
     ttlHours: 24 * 30,
   });
   // Enforce the invariants in code rather than trusting the model.
+  // Hometown and local need a quote that really appears in the evidence.
+  if (!quoteFound(r.hometownQuote, candidates)) {
+    r.hometown = null;
+    r.isLocal = null;
+  }
+  r.isLocal = localFromHometown(r.hometown, r.isLocal);
   const chosen = r.videoIndex != null ? candidates[r.videoIndex] : undefined;
   if (!r.isPerformer || !chosen?.isVideo || r.identity === "none") {
     return {
@@ -86,4 +104,28 @@ export async function checkIdentity(ctx: ArtistContext, candidates: Candidate[])
     };
   }
   return r;
+}
+
+// South Florida places, for checking the model's isLocal against its hometown.
+// "Hollywood" only counts with FL/Florida (not North Hollywood, CA).
+const SOUTH_FLORIDA_RE =
+  /\b(miami|miami[- ]dade|fort lauderdale|ft\.? lauderdale|broward|palm beach|boca raton|delray|pompano|hialeah|coral gables|coconut grove|key biscayne|homestead|kendall|doral|aventura|wynwood|little havana|little haiti|south florida)\b|\bhollywood,? (fl|florida)\b/i;
+
+export function isSouthFlorida(place: string): boolean {
+  return SOUTH_FLORIDA_RE.test(place);
+}
+
+/** A known hometown outside South Florida can't be local; a South Florida one is. Unknown hometown: keep the model's answer. */
+export function localFromHometown(hometown: string | null, isLocal: boolean | null): boolean | null {
+  if (!hometown) return isLocal;
+  return isSouthFlorida(hometown) ? true : isLocal === true ? null : isLocal;
+}
+
+const squash = (t: string) => t.toLowerCase().normalize("NFC").replace(/\s+/g, " ").trim();
+
+/** True if the model's hometown quote is copied from some candidate's title or snippet. */
+export function quoteFound(quote: string | null, candidates: Candidate[]): boolean {
+  if (!quote || squash(quote).length < 4) return false;
+  const q = squash(quote);
+  return candidates.some((c) => squash(`${c.title} ${c.snippet}`).includes(q));
 }

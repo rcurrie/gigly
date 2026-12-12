@@ -5,6 +5,7 @@
 //   npm run pipeline:artists -- miami                 new + stale (>60 days) artists only
 //   npm run pipeline:artists -- miami --refresh       re-check every artist in events.json
 //   npm run pipeline:artists -- miami --test-list     also run the hand test list
+//   npm run pipeline:artists -- miami --only=zandu,arodes   re-check just these artist ids
 import pLimit from "p-limit";
 import { existsSync } from "node:fs";
 import { Artist, ArtistsFile, EventsFile } from "../shared/schema.ts";
@@ -86,7 +87,7 @@ function isFresh(a: Artist | undefined, now: Date): boolean {
 
 export async function enrichArtists(
   metro: string,
-  opts: { refresh?: boolean; testList?: boolean } = {},
+  opts: { refresh?: boolean; testList?: boolean; only?: string[] } = {},
 ): Promise<void> {
   const now = new Date();
   const events = await readJson(paths.events(metro), EventsFile);
@@ -96,7 +97,9 @@ export async function enrichArtists(
 
   const todo: (ArtistContext & { namesake?: boolean })[] = contextsFromEvents(events);
   if (opts.testList) todo.push(...testContexts(now.toISOString().slice(0, 10)));
-  const due = todo.filter((c) => c.namesake || opts.refresh || !isFresh(file.artists[c.id], now));
+  const due = opts.only
+    ? todo.filter((c) => !c.namesake && opts.only!.includes(c.id))
+    : todo.filter((c) => c.namesake || opts.refresh || !isFresh(file.artists[c.id], now));
   // Never-seen acts first, then stale ones; within each, soonest show first (todo is date-ordered).
   const ordered = [...due.filter((c) => !file.artists[c.id]), ...due.filter((c) => file.artists[c.id])];
   const cap = maxLookups();
@@ -142,5 +145,6 @@ export async function enrichArtists(
 if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2);
   const metro = args.find((a) => !a.startsWith("--")) ?? "miami";
-  await enrichArtists(metro, { refresh: args.includes("--refresh"), testList: args.includes("--test-list") });
+  const only = args.find((a) => a.startsWith("--only="))?.slice("--only=".length).split(",").filter(Boolean);
+  await enrichArtists(metro, { refresh: args.includes("--refresh"), testList: args.includes("--test-list"), only });
 }
