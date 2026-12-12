@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0d0d0d" />
+<title>Gigly mockup · Flyer (gig poster / zine)</title>
+<!-- Static mockup of a proposed visual direction for Gigly. Data: public/data/miami/events.json + artists.json, Dec 12 2026, frozen at 7:20 PM. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" />
+<style>
+* { box-sizing: border-box; }
+html { font-size: 16px; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; min-height: 100dvh; overflow-x: clip; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+.muted { color: var(--muted); }
+:root { --tap: 44px; --gutter: max(0.85rem, env(safe-area-inset-left)); --dock-h: calc(4.5rem + env(safe-area-inset-bottom)); }
+.top { padding: calc(env(safe-area-inset-top) + 0.7rem) var(--gutter) 0.2rem; }
+.top__inner { max-width: 1600px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.brand { display: flex; flex-direction: column; min-width: 0; }
+main { max-width: 1600px; margin: 0 auto; padding: 0 var(--gutter) calc(var(--dock-h) + 1.5rem); }
+.headline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.6rem; margin-top: 0.9rem; }
+.headline__title, .headline__sub { margin: 0; }
+.results { margin: 0.2rem 0 0.8rem; font-size: 0.92rem; }
+.dock { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; padding: 0.5rem var(--gutter) max(0.5rem, env(safe-area-inset-bottom)); }
+.dock__inner { max-width: 1600px; margin: 0 auto; display: flex; gap: 0.5rem; align-items: stretch; }
+.seg { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); padding: 3px; gap: 2px; min-width: 0; }
+.seg__btn { min-height: 48px; border: 0; background: none; display: grid; align-content: center; justify-items: center; gap: 1px; padding: 0 0.15rem; line-height: 1.1; cursor: pointer; min-width: 0; }
+.seg__btn span { white-space: nowrap; }
+.seg__btn small { font-size: 0.72rem; opacity: 0.8; }
+.filter-btn { position: relative; flex: none; width: 54px; display: grid; place-items: center; cursor: pointer; }
+.filter-btn svg { width: 22px; height: 22px; fill: none; }
+.filter-btn__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.grid { display: grid; gap: 0.75rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.group { grid-column: 1 / -1; margin: 0.9rem 0 -0.1rem; display: flex; align-items: center; gap: 0.5rem; }
+.group:first-child { margin-top: 0; }
+.card { overflow: hidden; display: grid; grid-template-columns: 6.6rem minmax(0, 1fr); grid-template-areas: "media head" "more more"; }
+.media { grid-area: media; position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; align-self: start; border: 0; padding: 0; margin: 0; overflow: hidden; text-decoration: none; cursor: pointer; }
+.card .media { margin: 0.7rem 0 0 0.7rem; width: calc(100% - 0.7rem); }
+.media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.media__play { position: absolute; z-index: 1; left: 50%; top: 50%; translate: -50% -50%; width: 2.7rem; height: 2.7rem; display: grid; place-items: center; font-size: 1.1rem; font-weight: 700; }
+.media--video .media__play::before { content: ""; margin-left: 0.2rem; border-style: solid; border-width: 0.55rem 0 0.55rem 0.85rem; border-color: transparent transparent transparent currentColor; }
+.media__label, .media__plat { display: none; }
+.media--empty { display: grid; place-items: center; align-content: center; gap: 0.15rem; cursor: default; }
+.media__initials { font-size: 1.7rem; line-height: 1; }
+.media__note { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.card__head { grid-area: head; padding: 0.7rem 0.85rem 0 0.8rem; display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.card__more { grid-area: more; padding: 0.55rem 0.85rem 0.75rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.when { display: flex; align-items: baseline; gap: 0.4rem; flex-wrap: wrap; }
+.artist, .title, .venue, .from, .sounds { margin: 0; }
+.artist { overflow-wrap: anywhere; }
+.from { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.badge { display: inline-block; }
+.card__foot { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.actions { display: flex; gap: 0.45rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 1.1rem; text-decoration: none; cursor: pointer; }
+.provenance { margin: 0; padding-top: 0.15rem; display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: 0.8rem; }
+.provenance a { display: inline-block; padding: 0.55rem 0; }
+.foot { text-align: center; font-size: 0.78rem; padding: 2rem 0.5rem 0; }
+
+@media (min-width: 640px) {
+  .grid { gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
+  .card { grid-template-columns: minmax(0, 1fr); grid-template-areas: "media" "head" "more"; }
+  .card .media { margin: 0; width: 100%; aspect-ratio: 16 / 9; }
+  .media__label { display: block; position: absolute; z-index: 1; left: 0.9rem; right: 0.9rem; bottom: 0.6rem; font-size: 0.8rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .media__play { width: 4rem; height: 4rem; }
+  .media--video .media__play::before { border-width: 0.75rem 0 0.75rem 1.2rem; margin-left: 0.3rem; }
+  .card__head { padding: 0.9rem 1.1rem 0; }
+  .card__more { padding: 0.55rem 1.1rem 1rem; height: 100%; }
+  .card__foot { margin-top: auto; }
+}
+@media (min-width: 900px) {
+  :root { --dock-h: 0px; }
+  .top { padding-top: 1.6rem; }
+  .dock { position: sticky; top: 0; bottom: auto; margin-top: 0.8rem; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+  .seg { flex: 0 1 34rem; }
+  .seg__btn { grid-auto-flow: column; gap: 0.4rem; min-height: var(--tap); }
+  .filter-btn { width: auto; display: flex; gap: 0.5rem; padding: 0 1.1rem; }
+  .filter-btn__label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+}
+
+/* Flyer: photocopied gig posters taped to a telephone pole. Black ink on cheap paper, one
+   fluorescent yellow, halftone everywhere. Black on white is the most sun-proof pair there is;
+   yellow is only ever a fill under black text. */
+:root { --paper: #f0ece2; --white: #fffdf7; --ink: #0d0d0d; --muted: #3d3d3d; --loud: #ffe500; --radius: 0; color-scheme: light; }
+body { color: var(--ink); font-family: Archivo, "Helvetica Neue", Arial, sans-serif; font-weight: 500;
+  background: radial-gradient(rgba(0, 0, 0, 0.13) 1px, transparent 1.4px) 0 0 / 5px 5px, var(--paper); }
+a { color: var(--ink); }
+.mono, .tagline, .when, .title, .provenance, .tag, .headline__sub, .results, .media__note, .foot { font-family: "Space Mono", ui-monospace, monospace; }
+
+/* Header: a black band with a torn bottom edge. */
+.top { position: relative; background: var(--ink); color: var(--white); padding-bottom: 0.9rem; margin-bottom: 10px; }
+.top::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 10px;
+  background: conic-gradient(from 135deg at 50% 0, var(--ink) 90deg, transparent 0) 0 0 / 14px 10px repeat-x; }
+.logo { font-family: Anton, Impact, sans-serif; font-size: 3.4rem; line-height: 0.9; text-transform: uppercase; letter-spacing: 0.01em; }
+.logo__dot { color: var(--loud); }
+.tagline { margin-top: 0.4rem; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--ink); background: var(--loud); padding: 0.1rem 0.4rem; width: fit-content; transform: rotate(-1.5deg); }
+
+.headline { margin-top: 1.1rem; }
+.headline__title { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 3rem; line-height: 0.95; text-transform: uppercase;
+  background: linear-gradient(transparent 55%, var(--loud) 55% 92%, transparent 92%); padding: 0 0.15rem; }
+.headline__sub { font-weight: 700; text-transform: uppercase; font-size: 0.85rem; }
+.results { font-size: 0.8rem; color: var(--muted); }
+
+/* Section labels: a black strip slapped on crooked. */
+.group { width: fit-content; margin-top: 1.3rem; padding: 0.25rem 0.6rem; background: var(--ink); color: var(--loud); font-family: Anton, Impact, sans-serif; font-weight: 400;
+  font-size: 1.15rem; letter-spacing: 0.04em; text-transform: uppercase; transform: rotate(-1.2deg); }
+.group small { color: var(--white); font-family: "Space Mono", monospace; font-size: 0.75rem; }
+
+/* Card: a flyer. Heavy border, hard shadow, a strip of tape, a slight tilt. */
+.grid { gap: 1.1rem; }
+.card { position: relative; overflow: visible; background: var(--white); border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); transform: rotate(-0.5deg); }
+.card:nth-of-type(even) { transform: rotate(0.6deg); }
+.card::before { content: ""; position: absolute; z-index: 3; top: -11px; left: 50%; width: 76px; height: 20px; translate: -50% 0; rotate: 3deg;
+  background: rgba(228, 220, 190, 0.85); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
+.card .media { border: 3px solid var(--ink); background: var(--loud); color: var(--ink); }
+/* Riso duotone: grayscale photo multiplied onto the yellow. */
+.media img { filter: grayscale(1) contrast(1.35) brightness(1.08); mix-blend-mode: multiply; }
+.media__play { width: 2.6rem; height: 2.6rem; background: var(--ink); color: var(--loud); }
+.media--link { background: repeating-linear-gradient(-45deg, var(--loud) 0 8px, #fff7a8 8px 16px); }
+.media--empty { background: radial-gradient(var(--ink) 1.2px, transparent 1.6px) 0 0 / 6px 6px, var(--white); }
+.media__initials { font-family: Anton, Impact, sans-serif; font-size: 2rem; background: var(--white); padding: 0 0.2rem; }
+.media__note { font-size: 0.55rem; font-weight: 700; background: var(--white); padding: 0 0.2rem; }
+
+.when { font-size: 0.85rem; font-weight: 700; }
+.when__time { background: var(--ink); color: var(--loud); padding: 0.05rem 0.4rem; font-size: 1rem; }
+.when__time--tba { background: none; color: var(--ink); border: 2px dashed var(--ink); padding: 0 0.35rem; font-size: 0.85rem; }
+.when__rel { text-transform: uppercase; font-size: 0.75rem; }
+.when__rel--live { background: var(--loud); padding: 0.05rem 0.35rem; border: 2px solid var(--ink); }
+.artist { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 1.85rem; line-height: 0.98; text-transform: uppercase; letter-spacing: 0.01em; }
+.title { font-size: 0.78rem; line-height: 1.3; }
+.venue { font-weight: 800; font-size: 0.98rem; text-transform: uppercase; letter-spacing: 0.02em; }
+.venue::before { content: "@ "; }
+.hood { font-weight: 500; text-transform: none; }
+.hometown { font-size: 0.86rem; }
+.sounds { font-size: 0.95rem; font-weight: 500; }
+.sounds::before { content: "Sounds like: "; font-weight: 800; }
+.badge { font-family: Anton, Impact, sans-serif; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.05rem 0.45rem; }
+.badge--local { background: var(--loud); border: 2px solid var(--ink); transform: rotate(-2deg); }
+.tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; padding: 0.05rem 0.4rem; border: 2px solid var(--ink); }
+.tag--genre { background: var(--ink); color: var(--white); }
+.price { font-family: Anton, Impact, sans-serif; font-size: 1.35rem; text-transform: uppercase; }
+.price .muted { font-family: "Space Mono", monospace; font-size: 0.78rem; color: var(--muted); }
+.btn { background: var(--ink); color: var(--loud); border: 3px solid var(--ink); font-family: Anton, Impact, sans-serif; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 0 1rem; }
+.btn--ghost { background: var(--white); color: var(--ink); }
+/* Source: the tear-off strip at the bottom of the flyer. */
+.provenance { margin: 0.2rem -0.85rem -0.75rem; padding: 0 0.85rem; border-top: 2px dashed var(--ink); font-size: 0.78rem; position: relative; }
+.provenance::before { content: "✂"; position: absolute; top: -0.85rem; left: 0.4rem; font-size: 0.9rem; background: var(--white); padding: 0 0.2rem; }
+.provenance a { font-weight: 700; text-decoration-thickness: 2px; }
+.provenance .wrong { font-weight: 400; color: var(--muted); }
+.foot { color: var(--muted); }
+
+/* Dock: solid black, the active tab is the yellow sticker. */
+.dock { background: var(--ink); border-top: 3px solid var(--loud); }
+.seg { padding: 0; gap: 4px; }
+.seg__btn { color: var(--white); font-family: Anton, Impact, sans-serif; font-size: 1rem; letter-spacing: 0.05em; text-transform: uppercase; border: 2px solid #555; }
+.seg__btn small { font-family: "Space Mono", monospace; font-size: 0.68rem; letter-spacing: 0; }
+.seg__btn[aria-pressed="true"] { background: var(--loud); color: var(--ink); border-color: var(--loud); }
+.filter-btn { background: var(--white); border: 2px solid var(--white); color: var(--ink); font-family: Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: 0.05em; }
+
+@media (min-width: 640px) {
+  .card .media { margin: 0.8rem 0.8rem 0; width: calc(100% - 1.6rem); aspect-ratio: 4 / 3; }
+  .media--empty { aspect-ratio: 4 / 3; }
+  .media__label { font-family: "Space Mono", monospace; font-weight: 700; background: var(--ink); color: var(--loud); padding: 0.1rem 0.4rem; width: fit-content; max-width: calc(100% - 1.8rem); }
+  .artist { font-size: 2.3rem; }
+  .provenance { margin: 0.2rem -1.1rem -1rem; padding: 0 1.1rem; }
+}
+@media (min-width: 900px) {
+  .top { padding-top: 1.6rem; padding-bottom: 1.4rem; }
+  .top__inner { align-items: flex-end; }
+  .logo { font-size: 5.5rem; }
+  .tagline { font-size: 1rem; }
+  .dock { margin-top: 0; border-top: 0; border-bottom: 3px solid var(--loud); }
+  .headline__title { font-size: 4rem; }
+  .grid { gap: 2rem 1.6rem; }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="top__inner"><div class="brand">
+      <span class="logo">Gigly<span class="logo__dot">.</span></span>
+      <span class="tagline">Live tonite · Miami + Ft Lauderdale</span></div></div></header>
+  <nav class="dock" aria-label="When"><div class="dock__inner">
+    <div class="seg" role="group" aria-label="When"><button class="seg__btn" aria-pressed="true"><span>Tonight</span><small>24</small></button><button class="seg__btn" aria-pressed="false"><span>Weekend</span><small>35</small></button><button class="seg__btn" aria-pressed="false"><span>7 days</span><small>69</small></button><button class="seg__btn" aria-pressed="false"><span>All</span><small>106</small></button></div>
+    <button class="filter-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="filter-btn__label">Filters</span></button>
+  </div></nav>
+  <main>
+    <div class="headline"><h1 class="headline__title">Tonight</h1><p class="headline__sub">Saturday, Dec 12</p></div>
+    <p class="results">24 shows tonight · local acts first</p>
+    <div class="grid grid--tonight">
+      <h2 class="group">On now <small>1</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:216" aria-label="Play video: Zandu - Grateful (Official Audio)"><img src="https://i.ytimg.com/vi/Q7np6gEwjN0/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Zandu - Grateful (Official Audio)</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time">7:00 PM</span><span class="when__rel when__rel--live">on now</span></div>
+      <h3 class="artist">Zandú</h3>
+      <p class="title">Crazy Vinyl Record - B Sides: Vol 6: Zandú, Pau Mueller</p>
+      <p class="venue">Crazy Vinyl Record</p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span> <span class="hometown">from Venezuela</span></p>
+      <p class="sounds">Pop-leaning Latin vocal songs with guitar and banjo textures</p>
+      <ul class="tags"><li class="tag tag--genre">electronic</li></ul>
+      <div class="card__foot">
+        <span class="price">USD 19</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Crazy%20Vinyl%20Record%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://stayhappening.com/miami--live-music" target="_blank" rel="noopener">Stay Happening</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+<h2 class="group">Starting soon <small>2</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:315" aria-label="Play video: Haydn - Sinfonia Concertante | Bernard Labadie | New World Symphony (2019)"><img src="https://i.ytimg.com/vi/XL_vvKIZdjM/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Haydn - Sinfonia Concertante | Bernard Labadie | New World Symphony (2019)</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time">7:30 PM</span><span class="when__rel">in 10 min</span></div>
+      <h3 class="artist">New World Symphony</h3>
+      <p class="title">Denève: Brahms 3: New World Symphony, Time for Three</p>
+      <p class="venue">New World Center <span class="hood">· Miami Beach</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span> <span class="hometown">from Miami Beach, FL</span></p>
+      <p class="sounds">Full orchestral classical repertoire performed by a postgraduate orchestral academy</p>
+      <ul class="tags"><li class="tag tag--genre">classical</li></ul>
+      <div class="card__foot">
+        <span class="price"><span class="muted">Price not listed</span></span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=New%20World%20Center%2C%20Miami%20Beach%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.miamilivingmagazine.com/post/new-world-symphony-announces-december-2026-miami-concerts-and-gift-guide" target="_blank" rel="noopener">miamilivingmagazine.com</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article><article class="card card--tonight">
+    <div class="media media--empty" style="--h:136"><span class="media__initials">JD</span><span class="media__note">No video yet</span></div>
+    <div class="card__head">
+      <div class="when"><span class="when__time">8:00 PM</span><span class="when__rel">in 40 min</span></div>
+      <h3 class="artist">Jeff D Band</h3>
+      
+      <p class="venue">Tarpon River Brewing <span class="hood">· Fort Lauderdale</span></p>
+    </div>
+    <div class="card__more">
+      
+      
+      <ul class="tags"><li class="tag tag--genre">country</li><li class="tag tag--genre">rock</li><li class="tag">outdoor</li></ul>
+      <div class="card__foot">
+        <span class="price">Free</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Tarpon%20River%20Brewing%2C%20Fort%20Lauderdale%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.tarponriverbrewing.com/events" target="_blank" rel="noopener">Tarpon River Brewing</a></span></p>
+    </div>
+  </article>
+<h2 class="group">Later tonight <small>1</small></h2><article class="card card--tonight">
+    <a class="media media--link" style="--h:54" href="https://soundcloud.com/gouranga/roderic-magma-sounds-of-khemit-gouranga-premiere" target="_blank" rel="noopener"><span class="media__play" aria-hidden="true">↗</span><span class="media__label">Listen on soundcloud</span><span class="media__plat">soundcloud</span></a>
+    <div class="card__head">
+      <div class="when"><span class="when__time">10:00 PM</span><span class="when__rel">in 2h 40m</span></div>
+      <h3 class="artist">Roderic</h3>
+      
+      <p class="venue">Do Not Sit On The Furniture <span class="hood">· Miami Beach</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="hometown">from Monterrey, Mexico</span></p>
+      <p class="sounds">Deep, melodic house with organic and electronic textures</p>
+      <ul class="tags"><li class="tag tag--genre">house</li><li class="tag tag--genre">electronic</li><li class="tag">late-night</li><li class="tag">dance</li><li class="tag">intimate</li></ul>
+      <div class="card__foot">
+        <span class="price">From $18.19</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Do%20Not%20Sit%20On%20The%20Furniture%2C%20Miami%20Beach%2C%20FL" target="_blank" rel="noopener">Map</a><a class="btn" href="https://link.dice.fm/X29bb2d99640?pid=5abc751c" target="_blank" rel="noopener">Tickets</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.donotsitonthefurniture.com" target="_blank" rel="noopener">Do Not Sit On The Furniture</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+<h2 class="group">Time TBA <small>1</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:80" aria-label="Play video: Ball and Chain Trio in Miami"><img src="https://i.ytimg.com/vi/gg26O7sw1FU/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Ball and Chain Trio in Miami</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time when__time--tba">time TBA</span></div>
+      <h3 class="artist">The Ball &#38; Chain Trio</h3>
+      
+      <p class="venue">Ball &#38; Chain <span class="hood">· Little Havana</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span></p>
+      <p class="sounds">Daytime Latin jazz trio playing salsa-tinged grooves at a Little Havana club</p>
+      <ul class="tags"><li class="tag tag--genre">salsa</li><li class="tag tag--genre">latin</li><li class="tag">dance</li></ul>
+      <div class="card__foot">
+        <span class="price"><span class="muted">Price not listed</span></span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Ball%20%26%20Chain%2C%20Little%20Havana%2C%20FL" target="_blank" rel="noopener">Map</a><a class="btn" href="https://speakeasygo.com/Ball-%26-Chain/The-Ball-%26-Chain-Trio?eid=EVE-P0DFY9" target="_blank" rel="noopener">Tickets</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.ballandchainmiami.com/events" target="_blank" rel="noopener">Ball &#38; Chain</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+    </div>
+    <p class="foot">Mockup · real listings from Dec 12, 2026 · every card links to its source</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#fbf1e4" />
+<title>Gigly mockup · Ocean Drive (Art Deco daylight)</title>
+<!-- Static mockup of a proposed visual direction for Gigly. Data: public/data/miami/events.json + artists.json, Dec 12 2026, frozen at 7:20 PM. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=Limelight&display=swap" />
+<style>
+* { box-sizing: border-box; }
+html { font-size: 16px; -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body { margin: 0; min-height: 100dvh; overflow-x: clip; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+.muted { color: var(--muted); }
+:root { --tap: 44px; --gutter: max(0.85rem, env(safe-area-inset-left)); --dock-h: calc(4.5rem + env(safe-area-inset-bottom)); }
+.top { padding: calc(env(safe-area-inset-top) + 0.7rem) var(--gutter) 0.2rem; }
+.top__inner { max-width: 1600px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.brand { display: flex; flex-direction: column; min-width: 0; }
+main { max-width: 1600px; margin: 0 auto; padding: 0 var(--gutter) calc(var(--dock-h) + 1.5rem); }
+.headline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.6rem; margin-top: 0.9rem; }
+.headline__title, .headline__sub { margin: 0; }
+.results { margin: 0.2rem 0 0.8rem; font-size: 0.92rem; }
+.dock { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; padding: 0.5rem var(--gutter) max(0.5rem, env(safe-area-inset-bottom)); }
+.dock__inner { max-width: 1600px; margin: 0 auto; display: flex; gap: 0.5rem; align-items: stretch; }
+.seg { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); padding: 3px; gap: 2px; min-width: 0; }
+.seg__btn { min-height: 48px; border: 0; background: none; display: grid; align-content: center; justify-items: center; gap: 1px; padding: 0 0.15rem; line-height: 1.1; cursor: pointer; min-width: 0; }
+.seg__btn span { white-space: nowrap; }
+.seg__btn small { font-size: 0.72rem; opacity: 0.8; }
+.filter-btn { position: relative; flex: none; width: 54px; display: grid; place-items: center; cursor: pointer; }
+.filter-btn svg { width: 22px; height: 22px; fill: none; }
+.filter-btn__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.grid { display: grid; gap: 0.75rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.group { grid-column: 1 / -1; margin: 0.9rem 0 -0.1rem; display: flex; align-items: center; gap: 0.5rem; }
+.group:first-child { margin-top: 0; }
+.card { overflow: hidden; display: grid; grid-template-columns: 6.6rem minmax(0, 1fr); grid-template-areas: "media head" "more more"; }
+.media { grid-area: media; position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; align-self: start; border: 0; padding: 0; margin: 0; overflow: hidden; text-decoration: none; cursor: pointer; }
+.card .media { margin: 0.7rem 0 0 0.7rem; width: calc(100% - 0.7rem); }
+.media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.media__play { position: absolute; z-index: 1; left: 50%; top: 50%; translate: -50% -50%; width: 2.7rem; height: 2.7rem; display: grid; place-items: center; font-size: 1.1rem; font-weight: 700; }
+.media--video .media__play::before { content: ""; margin-left: 0.2rem; border-style: solid; border-width: 0.55rem 0 0.55rem 0.85rem; border-color: transparent transparent transparent currentColor; }
+.media__label, .media__plat { display: none; }
+.media--empty { display: grid; place-items: center; align-content: center; gap: 0.15rem; cursor: default; }
+.media__initials { font-size: 1.7rem; line-height: 1; }
+.media__note { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.card__head { grid-area: head; padding: 0.7rem 0.85rem 0 0.8rem; display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.card__more { grid-area: more; padding: 0.55rem 0.85rem 0.75rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.when { display: flex; align-items: baseline; gap: 0.4rem; flex-wrap: wrap; }
+.artist, .title, .venue, .from, .sounds { margin: 0; }
+.artist { overflow-wrap: anywhere; }
+.from { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.badge { display: inline-block; }
+.card__foot { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.actions { display: flex; gap: 0.45rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 1.1rem; text-decoration: none; cursor: pointer; }
+.provenance { margin: 0; padding-top: 0.15rem; display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; font-size: 0.8rem; }
+.provenance a { display: inline-block; padding: 0.55rem 0; }
+.foot { text-align: center; font-size: 0.78rem; padding: 2rem 0.5rem 0; }
+
+@media (min-width: 640px) {
+  .grid { gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
+  .card { grid-template-columns: minmax(0, 1fr); grid-template-areas: "media" "head" "more"; }
+  .card .media { margin: 0; width: 100%; aspect-ratio: 16 / 9; }
+  .media__label { display: block; position: absolute; z-index: 1; left: 0.9rem; right: 0.9rem; bottom: 0.6rem; font-size: 0.8rem; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .media__play { width: 4rem; height: 4rem; }
+  .media--video .media__play::before { border-width: 0.75rem 0 0.75rem 1.2rem; margin-left: 0.3rem; }
+  .card__head { padding: 0.9rem 1.1rem 0; }
+  .card__more { padding: 0.55rem 1.1rem 1rem; height: 100%; }
+  .card__foot { margin-top: auto; }
+}
+@media (min-width: 900px) {
+  :root { --dock-h: 0px; }
+  .top { padding-top: 1.6rem; }
+  .dock { position: sticky; top: 0; bottom: auto; margin-top: 0.8rem; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+  .seg { flex: 0 1 34rem; }
+  .seg__btn { grid-auto-flow: column; gap: 0.4rem; min-height: var(--tap); }
+  .filter-btn { width: auto; display: flex; gap: 0.5rem; padding: 0 1.1rem; }
+  .filter-btn__label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+}
+
+/* Ocean Drive: Art Deco hotels at noon. Cream stucco, flamingo pink, pool teal, a sun-yellow
+   stripe. Light theme so it reads in direct sun; the pastels are fills only, text uses the
+   deep "ink" versions of each color (all text pairs are 4.5:1 or better on cream). */
+:root {
+  --bg: #fbf1e4; --paper: #fffaf3; --ink: #2a1f2d; --muted: #6a5866;
+  --pink: #f7b9c9; --pink-ink: #b8264f; --teal: #9fdcd3; --teal-ink: #0b6a62; --sun: #f5c860;
+  --line: #e7d6c2; --radius: 6px; color-scheme: light;
+}
+body { background: var(--bg); color: var(--ink); font-family: Jost, "Futura", "Avenir Next", system-ui, sans-serif; }
+a { color: var(--teal-ink); }
+
+/* Header: a sunburst behind the wordmark, like a hotel facade. */
+.top { position: relative; overflow: hidden; padding-bottom: 0.9rem; text-align: center; }
+.top::before { content: ""; position: absolute; left: 50%; top: 100%; width: 900px; height: 900px; translate: -50% -50%;
+  background: repeating-conic-gradient(from 0deg, #fde2ea 0 5deg, transparent 5deg 10deg);
+  -webkit-mask: radial-gradient(circle, #000 25%, transparent 60%); mask: radial-gradient(circle, #000 25%, transparent 60%); z-index: -1; }
+.top::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+  background: linear-gradient(var(--pink) 0 2px, transparent 2px 4px, var(--teal) 4px 6px); }
+.top__inner { justify-content: center; }
+.brand { align-items: center; }
+.logo { font-family: Limelight, "Broadway", serif; font-size: 2.7rem; line-height: 1; color: var(--pink-ink); text-shadow: 3px 3px 0 var(--teal); letter-spacing: 0.02em; }
+.logo__dot { color: var(--teal-ink); text-shadow: none; }
+.tagline { margin-top: 0.35rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal-ink); }
+
+.headline { justify-content: center; text-align: center; margin-top: 1rem; }
+.headline__title { font-family: Limelight, serif; font-weight: 400; font-size: 2.1rem; line-height: 1.05; }
+.headline__sub { font-weight: 600; color: var(--muted); }
+.results { text-align: center; color: var(--muted); }
+
+/* Section labels: centered between stepped deco rules. */
+.group { justify-content: center; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--pink-ink); }
+.group small { color: var(--muted); letter-spacing: 0; font-weight: 600; }
+.group::before, .group::after { content: ""; flex: 1; height: 7px; border-top: 1px solid var(--teal-ink); border-bottom: 3px double var(--teal-ink); }
+
+/* Card: stucco panel, double teal border, a hard pink shadow, an arched window for the video. */
+.card { background: var(--paper); border: 3px double var(--teal-ink); border-radius: var(--radius); box-shadow: 5px 5px 0 var(--pink); }
+.media { border-radius: 999px 999px 4px 4px; aspect-ratio: 4 / 5 !important; background: linear-gradient(180deg, var(--teal) 0 50%, var(--pink) 50%); color: var(--ink); outline: 2px solid var(--sun); outline-offset: 2px; }
+.card .media { margin: 0.8rem 0 0 0.8rem; width: calc(100% - 0.8rem); }
+.media--video::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(42, 31, 45, 0.35)); }
+.media__play { width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--paper); color: var(--pink-ink); box-shadow: 0 0 0 3px var(--pink-ink); }
+.media--link .media__play { color: var(--teal-ink); box-shadow: 0 0 0 3px var(--teal-ink); }
+.media__initials { font-family: Limelight, serif; font-size: 1.8rem; color: var(--ink); }
+.media__note { color: var(--ink); font-weight: 700; font-size: 0.55rem; }
+
+.when__time { font-family: Limelight, serif; font-size: 1.15rem; color: var(--pink-ink); }
+.when__time--tba { font-family: Jost, sans-serif; font-size: 0.95rem; font-weight: 600; color: var(--muted); font-style: italic; }
+.when__rel { font-size: 0.75rem; font-weight: 800; color: var(--teal-ink); text-transform: uppercase; letter-spacing: 0.08em; }
+.when__rel--live { background: var(--teal-ink); color: #fff; padding: 0.1rem 0.5rem; border-radius: 999px; }
+.artist { font-size: 1.3rem; line-height: 1.12; font-weight: 700; }
+.title { font-size: 0.88rem; color: var(--muted); font-style: italic; }
+.venue { font-weight: 600; font-size: 0.98rem; }
+.hood { color: var(--muted); font-weight: 500; }
+.hometown { color: var(--muted); font-size: 0.86rem; }
+.sounds { font-size: 0.92rem; }
+.sounds::before { content: "Sounds like: "; color: var(--muted); }
+.badge { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.22rem 0.55rem; border-radius: 3px; }
+.badge--local { background: var(--sun); color: var(--ink); }
+.tag { font-size: 0.76rem; font-weight: 600; padding: 0.12rem 0.55rem; border-radius: 999px; border: 1px solid var(--teal-ink); color: var(--teal-ink); }
+.tag--genre { background: var(--pink); border-color: var(--pink); color: var(--ink); text-transform: capitalize; }
+.price { font-weight: 800; font-size: 1rem; }
+.btn { border-radius: 999px; background: var(--pink-ink); color: #fff; font-weight: 800; letter-spacing: 0.04em; border: 2px solid var(--pink-ink); }
+.btn--ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.provenance { border-top: 1px dashed var(--line); color: var(--muted); }
+.provenance a { color: var(--teal-ink); font-weight: 600; }
+.provenance .wrong { color: var(--muted); font-weight: 500; }
+.foot { color: var(--muted); }
+
+/* Dock: a teal awning with a pink stripe; active tab is flamingo. */
+.dock { background: var(--teal-ink); border-top: 4px solid var(--pink); box-shadow: 0 -2px 0 var(--sun); }
+.seg { background: rgba(255, 255, 255, 0.12); border-radius: 999px; }
+.seg__btn { border-radius: 999px; color: #e6fbf8; font-weight: 700; font-size: 0.86rem; }
+.seg__btn[aria-pressed="true"] { background: var(--paper); color: var(--pink-ink); }
+.filter-btn { border-radius: 999px; border: 2px solid rgba(255, 255, 255, 0.5); background: transparent; color: #fff; font-weight: 700; }
+
+@media (min-width: 640px) {
+  .card .media { margin: 0.8rem 0.8rem 0; width: calc(100% - 1.6rem); aspect-ratio: 16 / 9 !important; border-radius: 50% 50% 4px 4px / 40% 40% 4px 4px; }
+  .media__label { color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,0.6); }
+  .media--empty { aspect-ratio: 16 / 9 !important; }
+}
+@media (min-width: 900px) {
+  .logo { font-size: 3.6rem; }
+  .top { padding-top: 2rem; padding-bottom: 1.4rem; }
+  .tagline { font-size: 0.9rem; }
+  .dock { margin-top: 0; }
+  .dock__inner { justify-content: center; }
+  .headline__title { font-size: 2.8rem; }
+  main { max-width: 1240px; }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="top__inner"><div class="brand">
+      <span class="logo">Gigly<span class="logo__dot">.</span></span>
+      <span class="tagline">Live music · Miami &amp; Fort Lauderdale</span></div></div></header>
+  <nav class="dock" aria-label="When"><div class="dock__inner">
+    <div class="seg" role="group" aria-label="When"><button class="seg__btn" aria-pressed="true"><span>Tonight</span><small>24</small></button><button class="seg__btn" aria-pressed="false"><span>Weekend</span><small>35</small></button><button class="seg__btn" aria-pressed="false"><span>7 days</span><small>69</small></button><button class="seg__btn" aria-pressed="false"><span>All</span><small>106</small></button></div>
+    <button class="filter-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="filter-btn__label">Filters</span></button>
+  </div></nav>
+  <main>
+    <div class="headline"><h1 class="headline__title">Tonight</h1><p class="headline__sub">Saturday, Dec 12</p></div>
+    <p class="results">24 shows tonight · local acts first</p>
+    <div class="grid grid--tonight">
+      <h2 class="group">On now <small>1</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:216" aria-label="Play video: Zandu - Grateful (Official Audio)"><img src="https://i.ytimg.com/vi/Q7np6gEwjN0/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Zandu - Grateful (Official Audio)</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time">7:00 PM</span><span class="when__rel when__rel--live">on now</span></div>
+      <h3 class="artist">Zandú</h3>
+      <p class="title">Crazy Vinyl Record - B Sides: Vol 6: Zandú, Pau Mueller</p>
+      <p class="venue">Crazy Vinyl Record</p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span> <span class="hometown">from Venezuela</span></p>
+      <p class="sounds">Pop-leaning Latin vocal songs with guitar and banjo textures</p>
+      <ul class="tags"><li class="tag tag--genre">electronic</li></ul>
+      <div class="card__foot">
+        <span class="price">USD 19</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Crazy%20Vinyl%20Record%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://stayhappening.com/miami--live-music" target="_blank" rel="noopener">Stay Happening</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+<h2 class="group">Starting soon <small>2</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:315" aria-label="Play video: Haydn - Sinfonia Concertante | Bernard Labadie | New World Symphony (2019)"><img src="https://i.ytimg.com/vi/XL_vvKIZdjM/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Haydn - Sinfonia Concertante | Bernard Labadie | New World Symphony (2019)</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time">7:30 PM</span><span class="when__rel">in 10 min</span></div>
+      <h3 class="artist">New World Symphony</h3>
+      <p class="title">Denève: Brahms 3: New World Symphony, Time for Three</p>
+      <p class="venue">New World Center <span class="hood">· Miami Beach</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span> <span class="hometown">from Miami Beach, FL</span></p>
+      <p class="sounds">Full orchestral classical repertoire performed by a postgraduate orchestral academy</p>
+      <ul class="tags"><li class="tag tag--genre">classical</li></ul>
+      <div class="card__foot">
+        <span class="price"><span class="muted">Price not listed</span></span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=New%20World%20Center%2C%20Miami%20Beach%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.miamilivingmagazine.com/post/new-world-symphony-announces-december-2026-miami-concerts-and-gift-guide" target="_blank" rel="noopener">miamilivingmagazine.com</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article><article class="card card--tonight">
+    <div class="media media--empty" style="--h:136"><span class="media__initials">JD</span><span class="media__note">No video yet</span></div>
+    <div class="card__head">
+      <div class="when"><span class="when__time">8:00 PM</span><span class="when__rel">in 40 min</span></div>
+      <h3 class="artist">Jeff D Band</h3>
+      
+      <p class="venue">Tarpon River Brewing <span class="hood">· Fort Lauderdale</span></p>
+    </div>
+    <div class="card__more">
+      
+      
+      <ul class="tags"><li class="tag tag--genre">country</li><li class="tag tag--genre">rock</li><li class="tag">outdoor</li></ul>
+      <div class="card__foot">
+        <span class="price">Free</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Tarpon%20River%20Brewing%2C%20Fort%20Lauderdale%2C%20FL" target="_blank" rel="noopener">Map</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.tarponriverbrewing.com/events" target="_blank" rel="noopener">Tarpon River Brewing</a></span></p>
+    </div>
+  </article>
+<h2 class="group">Later tonight <small>1</small></h2><article class="card card--tonight">
+    <a class="media media--link" style="--h:54" href="https://soundcloud.com/gouranga/roderic-magma-sounds-of-khemit-gouranga-premiere" target="_blank" rel="noopener"><span class="media__play" aria-hidden="true">↗</span><span class="media__label">Listen on soundcloud</span><span class="media__plat">soundcloud</span></a>
+    <div class="card__head">
+      <div class="when"><span class="when__time">10:00 PM</span><span class="when__rel">in 2h 40m</span></div>
+      <h3 class="artist">Roderic</h3>
+      
+      <p class="venue">Do Not Sit On The Furniture <span class="hood">· Miami Beach</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="hometown">from Monterrey, Mexico</span></p>
+      <p class="sounds">Deep, melodic house with organic and electronic textures</p>
+      <ul class="tags"><li class="tag tag--genre">house</li><li class="tag tag--genre">electronic</li><li class="tag">late-night</li><li class="tag">dance</li><li class="tag">intimate</li></ul>
+      <div class="card__foot">
+        <span class="price">From $18.19</span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Do%20Not%20Sit%20On%20The%20Furniture%2C%20Miami%20Beach%2C%20FL" target="_blank" rel="noopener">Map</a><a class="btn" href="https://link.dice.fm/X29bb2d99640?pid=5abc751c" target="_blank" rel="noopener">Tickets</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.donotsitonthefurniture.com" target="_blank" rel="noopener">Do Not Sit On The Furniture</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+<h2 class="group">Time TBA <small>1</small></h2><article class="card card--tonight">
+    <button class="media media--video" style="--h:80" aria-label="Play video: Ball and Chain Trio in Miami"><img src="https://i.ytimg.com/vi/gg26O7sw1FU/mqdefault.jpg" alt="" /><span class="media__play" aria-hidden="true"></span><span class="media__label">Ball and Chain Trio in Miami</span></button>
+    <div class="card__head">
+      <div class="when"><span class="when__time when__time--tba">time TBA</span></div>
+      <h3 class="artist">The Ball &#38; Chain Trio</h3>
+      
+      <p class="venue">Ball &#38; Chain <span class="hood">· Little Havana</span></p>
+    </div>
+    <div class="card__more">
+      <p class="from"><span class="badge badge--local">Local act</span></p>
+      <p class="sounds">Daytime Latin jazz trio playing salsa-tinged grooves at a Little Havana club</p>
+      <ul class="tags"><li class="tag tag--genre">salsa</li><li class="tag tag--genre">latin</li><li class="tag">dance</li></ul>
+      <div class="card__foot">
+        <span class="price"><span class="muted">Price not listed</span></span>
+        <span class="actions"><a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&#38;query=Ball%20%26%20Chain%2C%20Little%20Havana%2C%20FL" target="_blank" rel="noopener">Map</a><a class="btn" href="https://speakeasygo.com/Ball-%26-Chain/The-Ball-%26-Chain-Trio?eid=EVE-P0DFY9" target="_blank" rel="noopener">Tickets</a></span>
+      </div>
+      <p class="provenance"><span>Source: <a href="https://www.ballandchainmiami.com/events" target="_blank" rel="noopener">Ball &#38; Chain</a></span><a class="wrong" href="#">wrong video?</a></p>
+    </div>
+  </article>
+    </div>
+    <p class="foot">Mockup · real listings from Dec 12, 2026 · every card links to its source</p>
+  </main>
+</body>
+</html>
