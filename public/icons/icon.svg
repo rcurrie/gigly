@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <radialGradient id="glowP" cx="0.85" cy="0.05" r="0.75"><stop offset="0" stop-color="#ff3d8b" stop-opacity="0.55"/><stop offset="1" stop-color="#ff3d8b" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowT" cx="0.05" cy="0.95" r="0.7"><stop offset="0" stop-color="#19e6d2" stop-opacity="0.35"/><stop offset="1" stop-color="#19e6d2" stop-opacity="0"/></radialGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="0.45" stop-color="#ff3d8b"/><stop offset="0.75" stop-color="#b44dff"/><stop offset="1" stop-color="#19e6d2"/></linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="#0b0820"/>
-  <rect width="512" height="512" rx="112" fill="url(#glowP)"/>
-  <rect width="512" height="512" rx="112" fill="url(#glowT)"/>
-  <circle cx="248" cy="256" r="146" fill="none" stroke="url(#ring)" stroke-width="44"/>
-  <path d="M212 186 L322 256 L212 326 Z" fill="#f6f3ff" stroke="#f6f3ff" stroke-width="18" stroke-linejoin="round"/>
-  <circle cx="404" cy="400" r="34" fill="#19e6d2"/>
+  <!-- Gigly app icon, Flyer style: a yellow flyer with a play button, taped to black. -->
+  <rect width="512" height="512" rx="112" fill="#0d0d0d"/>
+  <g transform="rotate(-4 256 262)">
+    <rect x="118" y="140" width="276" height="250" fill="#ffe500" stroke="#fffdf7" stroke-width="10"/>
+    <path d="M220 205 L322 265 L220 325 Z" fill="#0d0d0d" stroke="#0d0d0d" stroke-width="16" stroke-linejoin="round"/>
+  </g>
+  <rect x="200" y="112" width="112" height="40" fill="#e4dcbe" fill-opacity="0.92" transform="rotate(5 256 132)"/>
+  <rect x="404" y="404" width="40" height="40" fill="#ffe500"/>
 </svg>

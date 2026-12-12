@@ -2,6 +2,13 @@
    one fluorescent yellow, halftone dots. Black on white reads in direct sun; the yellow is
    only ever a fill under black text, never text on paper.
    Mobile first: base rules are for a ~375px phone; wider screens add to them. */
+/* Self-hosted fonts (src/fonts, OFL 1.1). Latin subset; Vite bundles them and the
+   service worker precaches them, so the type survives offline. */
+@font-face { font-family: Anton; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/anton-400.woff2") format("woff2"); }
+@font-face { font-family: Archivo; font-style: normal; font-weight: 100 900; font-display: swap; src: url("./fonts/archivo-var.woff2") format("woff2"); }
+@font-face { font-family: "Space Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/space-mono-400.woff2") format("woff2"); }
+@font-face { font-family: "Space Mono"; font-style: normal; font-weight: 700; font-display: swap; src: url("./fonts/space-mono-700.woff2") format("woff2"); }
+
 :root {
   --paper: #f0ece2;
   --white: #fffdf7;
