@@ -1,12 +1,131 @@
 // STREAM B (artist enrichment) owns this file.
 // events.json -> for each artistId not in artists.json (or stale): Tavily search for
 // a video -> Claude identity check -> public/data/artists.json
-// TODO(stream B): implement enrichArtists.
+//
+//   npm run pipeline:artists -- miami                 new + stale (>60 days) artists only
+//   npm run pipeline:artists -- miami --refresh       re-check every artist in events.json
+//   npm run pipeline:artists -- miami --test-list     also run the hand test list
+import pLimit from "p-limit";
+import { existsSync } from "node:fs";
+import { Artist, ArtistsFile, EventsFile } from "../shared/schema.ts";
+import { paths, readJson, writeJson } from "./lib/io.ts";
+import { bandcampCandidates, gatherCandidates, genresOf, looksLikeSeries, type ArtistContext, type SearchStats } from "./lib/artists-search.ts";
+import { checkIdentity } from "./lib/artists-identity.ts";
+import { toVideo } from "./lib/artists-media.ts";
+import { testContexts } from "./lib/artists-testlist.ts";
 
-export async function enrichArtists(metro: string): Promise<void> {
-  throw new Error(`enrichArtists(${metro}) not implemented yet`);
+const STALE_DAYS = 60;
+const CONCURRENCY = 4;
+
+/** Look up one act. Exported so other stages/tests can reuse it. */
+export async function lookupArtist(ctx: ArtistContext, stats: SearchStats, now = new Date()): Promise<Artist> {
+  const base = { id: ctx.id, name: ctx.name, checkedAt: now.toISOString() };
+  if (looksLikeSeries(ctx.name)) {
+    return {
+      ...base,
+      hometown: null,
+      isLocal: null,
+      genres: genresOf(ctx),
+      soundsLike: null,
+      video: null,
+      identity: "none",
+      sourceUrls: [],
+    };
+  }
+  const candidates = await gatherCandidates(ctx, stats);
+  let r = await checkIdentity(ctx, candidates);
+  if (r.isPerformer && r.videoIndex == null) {
+    const more = await bandcampCandidates(ctx, stats, candidates);
+    if (more.some((c) => c.isVideo)) {
+      candidates.push(...more);
+      r = await checkIdentity(ctx, candidates);
+    }
+  }
+  const chosen = r.videoIndex != null ? candidates[r.videoIndex] : undefined;
+  const video = chosen ? toVideo(chosen.url, chosen.title) : null;
+  const sourceUrls = [
+    ...new Set(
+      [chosen, ...r.evidenceIndexes.map((i) => candidates[i])]
+        .filter((c): c is NonNullable<typeof c> => c != null)
+        .map((c) => c.url)
+        // Don't publish links to private people's profiles.
+        .filter((u) => !/(^|\.)linkedin\.com\//.test(new URL(u).hostname + "/")),
+    ),
+  ].slice(0, 5);
+  return {
+    ...base,
+    hometown: r.hometown,
+    isLocal: r.isLocal,
+    genres: r.genres.length ? r.genres : genresOf(ctx),
+    soundsLike: r.soundsLike,
+    video,
+    identity: video ? r.identity : "none",
+    sourceUrls: r.isPerformer ? sourceUrls : [],
+  };
+}
+
+function contextsFromEvents(events: EventsFile): ArtistContext[] {
+  const byId = new Map<string, ArtistContext>();
+  for (const e of [...events.events].sort((a, b) => a.date.localeCompare(b.date))) {
+    const ctx = byId.get(e.artistId) ?? { id: e.artistId, name: e.artist, shows: [] };
+    ctx.shows.push({ venue: e.venue, date: e.date, title: e.title, genres: e.genres });
+    byId.set(e.artistId, ctx);
+  }
+  return [...byId.values()];
+}
+
+function isFresh(a: Artist | undefined, now: Date): boolean {
+  if (!a) return false;
+  return now.getTime() - new Date(a.checkedAt).getTime() < STALE_DAYS * 86_400_000;
+}
+
+export async function enrichArtists(
+  metro: string,
+  opts: { refresh?: boolean; testList?: boolean } = {},
+): Promise<void> {
+  const now = new Date();
+  const events = await readJson(paths.events(metro), EventsFile);
+  const file: ArtistsFile = existsSync(paths.artists())
+    ? await readJson(paths.artists(), ArtistsFile)
+    : { updatedAt: now.toISOString(), artists: {} };
+
+  const todo: (ArtistContext & { namesake?: boolean })[] = contextsFromEvents(events);
+  if (opts.testList) todo.push(...testContexts(now.toISOString().slice(0, 10)));
+  const toLookUp = todo.filter((c) => c.namesake || opts.refresh || !isFresh(file.artists[c.id], now));
+  console.log(`artists: ${todo.length} in scope, ${todo.length - toLookUp.length} fresh, ${toLookUp.length} to look up`);
+
+  const stats: SearchStats = { calls: 0, credits: 0 };
+  const limit = pLimit(CONCURRENCY);
+  const results = await Promise.all(
+    toLookUp.map((ctx) =>
+      limit(async () => {
+        try {
+          const a = await lookupArtist(ctx, stats, now);
+          const v = a.video ? `${a.video.platform} ${a.video.url} "${a.video.title}"` : "-";
+          console.log(`  ${a.identity.padEnd(10)} ${ctx.name}${ctx.namesake ? " [namesake test]" : ""} | ${a.hometown ?? "?"} | local=${a.isLocal} | ${v}`);
+          return { ctx, a };
+        } catch (err) {
+          console.error(`  error      ${ctx.name}: ${(err as Error).message}`);
+          return null;
+        }
+      }),
+    ),
+  );
+
+  for (const r of results) if (r && !r.ctx.namesake) file.artists[r.a.id] = r.a;
+  file.updatedAt = now.toISOString();
+  await writeJson(paths.artists(), ArtistsFile, file);
+
+  const done = results.filter((r): r is NonNullable<typeof r> => r != null);
+  const count = (k: Artist["identity"]) => done.filter((r) => r.a.identity === k).length;
+  console.log(
+    `looked up ${done.length}: confirmed ${count("confirmed")}, likely ${count("likely")}, unverified ${count("unverified")}, none ${count("none")}`,
+  );
+  console.log(`tavily: ${stats.calls} searches (${stats.credits} credits, cache misses and hits both counted)`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  await enrichArtists(process.argv[2] ?? "miami");
+  const args = process.argv.slice(2);
+  const metro = args.find((a) => !a.startsWith("--")) ?? "miami";
+  await enrichArtists(metro, { refresh: args.includes("--refresh"), testList: args.includes("--test-list") });
 }
