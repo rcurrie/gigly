@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:53:34.258Z",
+  "updatedAt": "2026-12-12T19:04:45.126Z",
   "artists": {
     "los-amigos-invisibles": {
       "id": "los-amigos-invisibles",
@@ -491,6 +491,1953 @@
         "https://www.miaminewtimes.com/music/the-15-best-miami-songs-of-2015-8127615"
       ],
       "checkedAt": "2026-12-12T18:53:34.258Z"
+    },
+    "leo": {
+      "id": "leo",
+      "name": "Leo",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-jazz-room-marvin-gaye-in-a-night-of-soul": {
+      "id": "the-jazz-room-marvin-gaye-in-a-night-of-soul",
+      "name": "The Jazz Room: Marvin Gaye in a Night of Soul",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "r&b",
+        "jazz"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "miami-beach-holiday-festival-of-lights": {
+      "id": "miami-beach-holiday-festival-of-lights",
+      "name": "Miami Beach Holiday Festival of Lights",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "candlelight-tribute-to-adele": {
+      "id": "candlelight-tribute-to-adele",
+      "name": "Candlelight: Tribute to Adele",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical",
+        "pop"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sounds-of-christmas-a-south-florida-gospel-celebration": {
+      "id": "sounds-of-christmas-a-south-florida-gospel-celebration",
+      "name": "Sounds of Christmas: A South Florida Gospel Celebration",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "asylum-booking-at-churchill-s-pub": {
+      "id": "asylum-booking-at-churchill-s-pub",
+      "name": "Asylum Booking At Churchill’S Pub",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "hardcore"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "zandu": {
+      "id": "zandu",
+      "name": "Zandú",
+      "hometown": "Venezuela",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "latin",
+        "pop"
+      ],
+      "soundsLike": "Pop-leaning Latin vocal songs with guitar and banjo textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Q7np6gEwjN0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Q7np6gEwjN0",
+        "platform": "youtube",
+        "title": "Zandu - Grateful (Official Audio)"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=Q7np6gEwjN0",
+        "https://en.ultimasnoticias.com.ve/chevere/zandu-celebra-nuevo-logro-como-empresario"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sabaton": {
+      "id": "sabaton",
+      "name": "Sabaton",
+      "hometown": "Falun, Sweden",
+      "isLocal": false,
+      "genres": [
+        "metal"
+      ],
+      "soundsLike": "Symphonic power metal with lyrics about historical battles and war",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=L4-7UGdEqfE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/L4-7UGdEqfE",
+        "platform": "youtube",
+        "title": "SABATON - To Hell And Back (Live from Rock am Ring 2026)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=L4-7UGdEqfE",
+        "https://en.wikipedia.org/wiki/Sabaton_(band)",
+        "https://www.aaemusic.com/artist/sabaton",
+        "http://en.wikipedia.org/wiki/Sabaton_(band)"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "three-dog-night": {
+      "id": "three-dog-night",
+      "name": "Three Dog Night",
+      "hometown": "Los Angeles, CA",
+      "isLocal": false,
+      "genres": [
+        "rock",
+        "pop",
+        "r&b"
+      ],
+      "soundsLike": "Classic rock and pop hits with three-part vocal harmonies",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=f4Aii_3Sz_U",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/f4Aii_3Sz_U",
+        "platform": "youtube",
+        "title": "Three Dog Night Full Live Concert, March 14, 2026, Effingham, Illinois"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=f4Aii_3Sz_U",
+        "https://www.ticketmaster.com/three-dog-night-tickets/artist/736301?page=152",
+        "https://psychedelicized.com/playlist/t/three-dog-night",
+        "https://kentamplinvocalacademy.com/artists-bands/lead/three-dog-night"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "new-world-symphony": {
+      "id": "new-world-symphony",
+      "name": "New World Symphony",
+      "hometown": "Miami Beach, FL",
+      "isLocal": true,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "Full orchestral classical repertoire performed by a postgraduate orchestral academy",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=XL_vvKIZdjM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/XL_vvKIZdjM",
+        "platform": "youtube",
+        "title": "Haydn - Sinfonia Concertante | Bernard Labadie | New World Symphony (2019)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=XL_vvKIZdjM",
+        "https://www.nws.edu/about/our-story",
+        "https://michaeltilsonthomas.com/projects/new-world-symphony",
+        "https://www.youtube.com/watch?v=4NrimbiKtKE",
+        "https://www.facebook.com/NewWorldSymphony"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "50-cent": {
+      "id": "50-cent",
+      "name": "50 Cent",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "hip-hop"
+      ],
+      "soundsLike": "High-energy hip-hop anthems performed live with a big crowd-pleasing stage show",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wtVXCcIIVM0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/wtVXCcIIVM0",
+        "platform": "youtube",
+        "title": "50 Cent Live Concert Florida 4K | In Da Club Performance | Hip Hop Night Concert Show Florida"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=wtVXCcIIVM0",
+        "https://vipnightlife.com/artists/50-cent",
+        "https://www.shazam.com/artist/50-cent/112058",
+        "https://www.eventbrite.com/e/50-cent-miami-swim-week-party-e11even-tickets-1988551267371?aff=ebdssbdestsearch"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "havasi": {
+      "id": "havasi",
+      "name": "HAVASI",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "Orchestral piano compositions with crossover influences in a large symphonic stage show",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7Vd8hC-FYgA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/7Vd8hC-FYgA",
+        "platform": "youtube",
+        "title": "HAVASI Symphonic Arena Show LIVE (Full Album)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=7Vd8hC-FYgA",
+        "https://havasi.eu",
+        "https://www.ticketmaster.com/Havasi-Pure-Piano-Concert-tickets/artist/2529519?page=1"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "jeff-d-band": {
+      "id": "jeff-d-band",
+      "name": "Jeff D Band",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "country",
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sullivan-king": {
+      "id": "sullivan-king",
+      "name": "Sullivan King",
+      "hometown": "Los Angeles, CA",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "metal"
+      ],
+      "soundsLike": "Dubstep production fused with shredding metal guitar and vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Da81665NhqM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Da81665NhqM",
+        "platform": "youtube",
+        "title": "Sullivan King Live @ Lost Lands 2024 - Full Set"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=Da81665NhqM",
+        "https://www.songkick.com/artists/8955654-sullivan-king/gigography",
+        "https://www.viberate.com/artist/sullivan-king",
+        "https://miamimusicweek.com/artist/sullivan-king",
+        "https://logjampresents.com/event/sullivan-king-65116"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "roderic": {
+      "id": "roderic",
+      "name": "Roderic",
+      "hometown": "Monterrey, Mexico",
+      "isLocal": null,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Deep, melodic house with organic and electronic textures",
+      "video": {
+        "url": "https://soundcloud.com/gouranga/roderic-magma-sounds-of-khemit-gouranga-premiere",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fgouranga%2Froderic-magma-sounds-of-khemit-gouranga-premiere&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Roderic - Magma [Sounds Of Khemit] <Gouranga Premiere>"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/gouranga/roderic-magma-sounds-of-khemit-gouranga-premiere",
+        "https://events.musicofourdesire.com/event/bhtq-roderic-event-miami-united-states",
+        "https://concerts.consequence.net/events/roderic-at-do-not-sit-on-the-furniture-on-2026-08-15-22-00",
+        "https://www.hoteltrouvailmiamibeach.com/events/miami-beach/roderic-dafne-records-katermukke-13403795",
+        "https://www.facebook.com/rodericofficial"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "green-velvet": {
+      "id": "green-velvet",
+      "name": "Green Velvet",
+      "hometown": "Chicago, IL",
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "soundsLike": "Disco-inflected, synth-heavy Chicago house with tongue-in-cheek vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=ka_Cf5qSPtI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/ka_Cf5qSPtI",
+        "platform": "youtube",
+        "title": "GREEN VELVET @ Club Space Miami SUNRISE at THE TERRACE | DJ SET presented by Link Miami Rebels"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=ka_Cf5qSPtI",
+        "https://grayarea.co/events/green-velvet-presents-la-la-land-miami-music-week-pool-party",
+        "https://www.livnightclub.com/miami/event/EVE112156200020250906/green-velvet-linska",
+        "https://dice.fm/event/l8xwrw-phase-3-presents-green-velvet-13th-jun-sable-miami-miami-tickets",
+        "https://www.miaminewtimes.com/uncategorized/legendary-house-dj-green-velvet-launches-a-residency-at-club-space-9086567"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sonny-fodera": {
+      "id": "sonny-fodera",
+      "name": "Sonny Fodera",
+      "hometown": "London, UK",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Tech house with UK garage influences and vocal cuts",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=IVceSlZRDbo",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/IVceSlZRDbo",
+        "platform": "youtube",
+        "title": "Sonny Fodera Live from Alexandra Palace, London 2024"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=IVceSlZRDbo",
+        "https://ra.co/events/2549154",
+        "https://www.livnightclub.com/miami/event/EVE112156200020261212/sonny-fodera-w-gianni-blu",
+        "https://soundcharts.com/en/artist/11e81bbc-6558-ec34-9c91-a0369fe50396",
+        "https://www.ticketweb.com/event/sonny-fodera-liv-nightclub-miami-tickets/14055854"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-ball-and-chain-trio": {
+      "id": "the-ball-and-chain-trio",
+      "name": "The Ball & Chain Trio",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "salsa",
+        "jazz"
+      ],
+      "soundsLike": "Daytime Latin jazz trio playing salsa-tinged grooves at a Little Havana club",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gg26O7sw1FU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/gg26O7sw1FU",
+        "platform": "youtube",
+        "title": "Ball and Chain Trio in Miami"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=gg26O7sw1FU",
+        "https://ballandchainmiami.com/event/the-ball-chain-trio-2-2-2/2026-04-07"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "la-pachanga": {
+      "id": "la-pachanga",
+      "name": "La Pachanga",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "salsa",
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "vienna-light-orchestra": {
+      "id": "vienna-light-orchestra",
+      "name": "Vienna Light Orchestra",
+      "hometown": null,
+      "isLocal": false,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "Orchestral holiday concerts with classical arrangements, operatic sopranos and candlelit staging",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=10-KTJPKZbc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/10-KTJPKZbc",
+        "platform": "youtube",
+        "title": "Vienna Light Orchestra 2026 Tour Trailer 2"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=10-KTJPKZbc",
+        "https://www.myguidemiami.com/events/vienna-light-orchestra-christmas-tour-2026",
+        "https://www.myguidemiami.com/events/concerts/december-2026",
+        "https://www.floridatheatre.com/events/detail/vienna-light-orchestra"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "max-styler": {
+      "id": "max-styler",
+      "name": "Max Styler",
+      "hometown": "California, USA",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Club-ready house with tribal drums and electro-pop touches",
+      "video": {
+        "url": "https://soundcloud.com/dimmakrecords/max-styler-aftershock-feat-dev",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fdimmakrecords%2Fmax-styler-aftershock-feat-dev&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Listen to Max Styler - Aftershock (feat. Dev) by Dim Mak Records in BASSINYOFACE playlist online for free on SoundCloud"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/dimmakrecords/max-styler-aftershock-feat-dev",
+        "https://edmdancedirectory.com/djs/max-styler",
+        "https://technobeatscloud.com/en/scene/deejays/max-styler",
+        "https://www.viberate.com/artist/max-styler"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "mareux": {
+      "id": "mareux",
+      "name": "Mareux",
+      "hometown": "Los Angeles, CA",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "other"
+      ],
+      "soundsLike": "Brooding darkwave and post-punk synth-pop with glacial beats and lo-fi textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=lBzNwPjsNZs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/lBzNwPjsNZs",
+        "platform": "youtube",
+        "title": "Mareux - Nonstop Romance (Full Album Stream)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=lBzNwPjsNZs",
+        "https://open.spotify.com/artist/7riQPkkGZBnTh9ve5qIhYo",
+        "https://groundcontroltouring.com/artists/mareux",
+        "https://music.mxdwn.com/2026/08/17/news/mareux-announces-fall-winter-2026-tour-dates",
+        "https://en.wikipedia.org/wiki/Mareux"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "takuya-nakamura": {
+      "id": "takuya-nakamura",
+      "name": "Takuya Nakamura",
+      "hometown": "New York, NY, USA",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "jazz",
+        "experimental"
+      ],
+      "soundsLike": "Jungle and drum & bass sets with live trumpet and jazz-tinged electronics",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=JwEKdYZDbnw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/JwEKdYZDbnw",
+        "platform": "youtube",
+        "title": "Takuya Nakamura Jungle and Drum & Bass Set Live From DJ Mag HQ"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=JwEKdYZDbnw",
+        "https://app.opendate.io/e/takuya-nakamura-december-12-2026-728029",
+        "https://ra.co/events/2532918",
+        "https://www.miamiandbeaches.com/event/takuya-nakamura-wev/44257",
+        "https://www.songkick.com/artists/4912003-takuya-nakamura/calendar"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "promenade-series-festival-of-light": {
+      "id": "promenade-series-festival-of-light",
+      "name": "Promenade Series: Festival of Light",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "eelke-kleijn": {
+      "id": "eelke-kleijn",
+      "name": "Eelke Kleijn",
+      "hometown": "Rotterdam, Netherlands",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Progressive and melodic house DJ sets with dreamy, euphoric textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=qj8_Wm6vpF0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/qj8_Wm6vpF0",
+        "platform": "youtube",
+        "title": "Armada In The Mix Live stream: Eelke Kleijn"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=qj8_Wm6vpF0",
+        "https://www.eventbrite.com/e/eelke-kleijn-live-tickets-2001009964670",
+        "https://nexus.radio/news/eelke-klejin"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "kenny-g": {
+      "id": "kenny-g",
+      "name": "Kenny G",
+      "hometown": "Seattle, Washington, USA",
+      "isLocal": null,
+      "genres": [
+        "jazz"
+      ],
+      "soundsLike": "Smooth jazz soprano saxophone with melodic, sweet, lyrical lines",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=icuP8KLABXA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/icuP8KLABXA",
+        "platform": "youtube",
+        "title": "Kenny G - Silhouette (from Kenny G Live)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=icuP8KLABXA",
+        "https://www.universal-music.co.jp/kenny-g/biography",
+        "https://www.floridatheatre.com/events/detail/kenny-g",
+        "https://fr.wikipedia.org/wiki/Kenny_G"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "jason-bonham-s-led-zeppelin-evening": {
+      "id": "jason-bonham-s-led-zeppelin-evening",
+      "name": "Jason Bonham's Led Zeppelin Evening",
+      "hometown": "Hamilton, Ontario, Canada",
+      "isLocal": false,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": "Led Zeppelin tribute with hard rock and blues rock hits, led by John Bonham's son on drums",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=4Rw3aYQzijw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/4Rw3aYQzijw",
+        "platform": "youtube",
+        "title": "Jason Bonham's Led Zeppelin Evening at Hard Rock Live | Sunday, December 13"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=4Rw3aYQzijw",
+        "https://www.goriverwalk.com/greater-fort-lauderdale-events/jason-bonhams-led-zeppelin-evening-4",
+        "https://en.wikipedia.org/wiki/Jason_Bonham's_Led_Zeppelin_Evening",
+        "https://en.wikipedia.org/wiki/Jason_Bonham%27s_Led_Zeppelin_Evening"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "dalva": {
+      "id": "dalva",
+      "name": "dalva",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Deep, groovy house with Latin and church-drum influences",
+      "video": {
+        "url": "https://soundcloud.com/wittytunes/dalva-sex-physique-original",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fwittytunes%2Fdalva-sex-physique-original&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Stream Dalva - Sex & Physique (Original Mix) SC Cut by Witty Tunes"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://soundcloud.com/wittytunes/dalva-sex-physique-original",
+        "https://beatport.com/artist/dalva/428147",
+        "https://www.miamiandbeaches.com/event/satellite-dean-turnley-kinahau-and-dalva/42345",
+        "https://www.thegroovepalace.com",
+        "https://music.apple.com/za/concerts/ce.20d5b6ce-fccf-4f9a-8392-f358c82554c5"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "matine-cubana": {
+      "id": "matine-cubana",
+      "name": "Matine Cubana",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "cuban",
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "salsero-sundays": {
+      "id": "salsero-sundays",
+      "name": "Salsero Sundays",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "salsa",
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "tal-cohen": {
+      "id": "tal-cohen",
+      "name": "Tal Cohen",
+      "hometown": "Perth, Australia",
+      "isLocal": true,
+      "genres": [
+        "jazz"
+      ],
+      "soundsLike": "Modern jazz piano trio with complex harmony and graceful phrasing",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=pHQAWtfAvlA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/pHQAWtfAvlA",
+        "platform": "youtube",
+        "title": "JAZZ@KOUBEK 2023 - Tal Cohen Trio Show"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=pHQAWtfAvlA",
+        "https://jewishbroward.org/event/tal-cohen-trio",
+        "https://www.cfpublic.org/community-calendar/event/michael-feinberg-and-tal-cohen-01-01-2023-17-23-54",
+        "https://www.instagram.com/reel/DZdZsOUxgIB",
+        "https://news.miami.edu/frost/stories/2015/07/two-thousand-fifteen-um-frost-grad-tal-cohen-is-finalist-for-freedman-jazz-fellowship.html"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "mambo-monday": {
+      "id": "mambo-monday",
+      "name": "Mambo Monday",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin",
+        "salsa"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "dr-zachary-bartholomew": {
+      "id": "dr-zachary-bartholomew",
+      "name": "Dr. Zachary Bartholomew",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "jazz"
+      ],
+      "soundsLike": "Jazz piano performances reframing jazz as world music, with trio and original compositions",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=v3BDa7vUwdE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/v3BDa7vUwdE",
+        "platform": "youtube",
+        "title": "Zach Bartholomew: Jazz as World Music at Arts Bonita"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=v3BDa7vUwdE",
+        "https://gulfcoastsymphony.org/artists/zach-bartholomew",
+        "https://www.litusmusic.com/artists/zach-bartholomew",
+        "https://www.instagram.com/zachbartholomewmusic?hl=en"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "nicole-henry": {
+      "id": "nicole-henry",
+      "name": "Nicole Henry",
+      "hometown": "Miami Beach, Florida",
+      "isLocal": true,
+      "genres": [
+        "jazz",
+        "r&b"
+      ],
+      "soundsLike": "Soulful jazz vocals with American Songbook standards and blues interpretations",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=P_sdurEjYo0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/P_sdurEjYo0",
+        "platform": "youtube",
+        "title": "Nicole Henry - \"Feelin' Good\""
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=P_sdurEjYo0",
+        "https://www.eventticketscenter.com/nicole-henry-tickets/12356/c",
+        "https://foundthemove.com/events/jazz-at-hormel-nicole-henry-miami-2026-11-12",
+        "https://www.allmusic.com/artist/nicole-henry-mn0000108964",
+        "https://shoutoutmiami.com/meet-nicole-henry-vocal-recording-artist-owner"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-french-horn-collective": {
+      "id": "the-french-horn-collective",
+      "name": "The French Horn Collective",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "jazz",
+        "latin",
+        "world"
+      ],
+      "soundsLike": "Gypsy jazz and French-language originals with Latin and Miami influences, played by a large ensemble",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Ctn5ne_-grk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Ctn5ne_-grk",
+        "platform": "youtube",
+        "title": "The French Horn Collective Live at The Bay Harbor Islands Art Festival 2025 | Vincent Raffard & Band"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=Ctn5ne_-grk",
+        "https://www.miamibookfair.com/event/the-french-horn-collective",
+        "https://www.thefrenchhorncollective.com/band",
+        "https://www.soulofmiami.org/2019/03/23/the-french-horn-collective-at-first-friday-normandy-fountain-4-5-19",
+        "https://artsgarage.org/event/the-french-horn-collective-2"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-soundtrack-of-your-summer-festival": {
+      "id": "the-soundtrack-of-your-summer-festival",
+      "name": "The Soundtrack of Your Summer Festival",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "pop"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "jodeci": {
+      "id": "jodeci",
+      "name": "Jodeci",
+      "hometown": "Charlotte, North Carolina",
+      "isLocal": false,
+      "genres": [
+        "r&b",
+        "hip-hop"
+      ],
+      "soundsLike": "Smooth 90s R&B harmonies with new jack swing and a streetwise hip-hop edge",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=WHAzez4dC8s",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/WHAzez4dC8s",
+        "platform": "youtube",
+        "title": "Jodeci Live Come & Talk To Me : Turn Up the Volume"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=WHAzez4dC8s",
+        "https://www.bandsintown.com/e/108705677-jodeci-at-the-fillmore-miami-beach?came_from=242",
+        "https://www.miamiandbeaches.com/event/jodeci-35th-anniversary-tour-of-forever-my-lady/41912",
+        "https://open.spotify.com/artist/1eNkUXHPaXyuyC8NAgzykK",
+        "https://it.wikipedia.org/wiki/Jodeci"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "jessy-and-friends": {
+      "id": "jessy-and-friends",
+      "name": "Jessy & Friends",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "wynwood-music-series": {
+      "id": "wynwood-music-series",
+      "name": "Wynwood Music Series",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-jazz-room-miami": {
+      "id": "the-jazz-room-miami",
+      "name": "The Jazz Room Miami",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "jazz"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-jazz-room-holiday-special": {
+      "id": "the-jazz-room-holiday-special",
+      "name": "The Jazz Room: Holiday Special",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "jazz"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "rubixx": {
+      "id": "rubixx",
+      "name": "Rubixx",
+      "hometown": "Broward County, FL",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "pop"
+      ],
+      "soundsLike": "80s tribute band playing New Wave and Top 40 hits with big vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=HdReZLhWZdM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/HdReZLhWZdM",
+        "platform": "youtube",
+        "title": "Rubixx"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=HdReZLhWZdM",
+        "https://www.facebook.com/Rubixxband",
+        "https://communitynewspapers.com/biscayne-bay/icon-live-continues-at-intercontinental-miami-with-concert-by-rubixx",
+        "https://www.facebook.com/Rubixxband/videos/rubixx-is-a-broward-countybased-80s-tribute-band-that-brings-big-vocals-neon-nos/1578521326900408",
+        "https://www.soulofmiami.org/2026/03/05/icon-live-with-rubixx-at-intercontinental-miami-3-19-26"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "church-of-the-epiphany-adult-choir": {
+      "id": "church-of-the-epiphany-adult-choir",
+      "name": "Church of the Epiphany Adult Choir",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.miaminewtimes.com/music/the-best-free-concerts-happening-in-miami-in-december-40601194"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-expanding-man": {
+      "id": "the-expanding-man",
+      "name": "The Expanding Man",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "jazz"
+      ],
+      "soundsLike": "Steely Dan tribute band playing the classics plus original songs in the same jazz-rock style",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=wxzgI0cIWvI",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/wxzgI0cIWvI",
+        "platform": "youtube",
+        "title": "The Expanding Man  - An \"Original\" Tribute to the Music of Steely Dan & Beyond"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=wxzgI0cIWvI",
+        "https://www.youtube.com/watch?v=WjdQBhzL9VU",
+        "https://www.youtube.com/watch?v=fh7TBOdkSUY",
+        "https://www.youtube.com/watch?v=LD4FrV4Iu_o",
+        "https://www.youtube.com/watch?v=tpCI3rUekx0"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "mr-pauer": {
+      "id": "mr-pauer",
+      "name": "Mr. Pauer",
+      "hometown": "Puerto la Cruz, Venezuela",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "latin",
+        "house"
+      ],
+      "soundsLike": "Latin electronic percussion and DJ sets blending Afro house with electrópico rhythms",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=kfjXOrtphhQ",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/kfjXOrtphhQ",
+        "platform": "youtube",
+        "title": "Mr. Pauer performing \"Pronto Vamo A Llega\" Live on KCRW"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=kfjXOrtphhQ",
+        "https://mrpauer.com",
+        "https://www.xsmusic.es/events/mr-pauer-friends-2026-12-17",
+        "https://www.odelia.live/mr-pauer",
+        "https://hispanicheritage.org/dj-mr-pauer-perform-national-youth-awards-reception"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "tommy-anthony": {
+      "id": "tommy-anthony",
+      "name": "Tommy Anthony",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "latin",
+        "pop"
+      ],
+      "soundsLike": "Rock and Latin pop guitar and vocals rooted in the Miami club scene",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mpGVBRMRVNg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/mpGVBRMRVNg",
+        "platform": "youtube",
+        "title": "Tommy Anthony -- Guitarist, - Santana All Access with PRS Guitars"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=mpGVBRMRVNg",
+        "https://en.wikipedia.org/wiki/Tommy_Anthony",
+        "https://www.seymourduncan.com/blog/artist/from-his-early-days-in-the-miami-club-scene-to-carlos-santana-tommy-anthony-has-had-a-great-ride-and-he-gets-it-right-the-first-time-with-seymour-duncan"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "trailer": {
+      "id": "trailer",
+      "name": "Trailer",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "metal",
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "secret-thursdays": {
+      "id": "secret-thursdays",
+      "name": "Secret Thursdays",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "little-havana-under-the-stars": {
+      "id": "little-havana-under-the-stars",
+      "name": "Little Havana Under the Stars",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "yung-bleu": {
+      "id": "yung-bleu",
+      "name": "Yung Bleu",
+      "hometown": "Mobile, Alabama, U.S.",
+      "isLocal": false,
+      "genres": [
+        "hip-hop",
+        "r&b"
+      ],
+      "soundsLike": "Southern rap flow blended with sung R&B hooks and slow-jam feel",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=1wDvtT9lv7U",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/1wDvtT9lv7U",
+        "platform": "youtube",
+        "title": "Yung Bleu - Kissing On Your Tattoos (Live Session) | Vevo ctrl"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=1wDvtT9lv7U",
+        "https://www.miamiandbeaches.com/event/yung-bleu/44505",
+        "https://en.wikipedia.org/wiki/Young_Bleu",
+        "https://en.wikipedia.org/wiki/Yung_Bleu"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "candlelight-christmas-movie-soundtracks": {
+      "id": "candlelight-christmas-movie-soundtracks",
+      "name": "Candlelight: Christmas Movie Soundtracks",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "trans-siberian-orchestra": {
+      "id": "trans-siberian-orchestra",
+      "name": "Trans-Siberian Orchestra",
+      "hometown": "Tampa, Florida",
+      "isLocal": null,
+      "genres": [
+        "rock",
+        "classical",
+        "metal"
+      ],
+      "soundsLike": "Theatrical rock orchestra blending heavy metal guitars with classical arrangements and concept-show staging",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=nkWm9dzSG7Q",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/nkWm9dzSG7Q",
+        "platform": "youtube",
+        "title": "Trans-Siberian Orchestra 2026 Complete Ghosts of Christmas Eve 11/24/26 Wilkes-Barre TSO Full Show"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=nkWm9dzSG7Q",
+        "https://en.wikipedia.org/wiki/Kayla_Reeves",
+        "https://ru.wikipedia.org/wiki/Trans-Siberian_Orchestra",
+        "https://www.jimbrickman.com/tso-2",
+        "https://www.rocketarena.com/events/detail/trans-siberian-orchestra-261222#showings"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "silver-angel": {
+      "id": "silver-angel",
+      "name": "Silver Angel",
+      "hometown": "Miami, Florida",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "indie",
+        "hardcore"
+      ],
+      "soundsLike": "Post-hardcore with heavy riffs and raw, shouted vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=0hI4c9dr8os",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/0hI4c9dr8os",
+        "platform": "youtube",
+        "title": "YMU LIVE: Silver Angel"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=0hI4c9dr8os"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "house-of-heavy": {
+      "id": "house-of-heavy",
+      "name": "House of Heavy",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "metal"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "smerks-and-the-night-mares": {
+      "id": "smerks-and-the-night-mares",
+      "name": "Smerks and the Night Mares",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "folk",
+        "blues"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.instagram.com/hotwhiskey333",
+        "https://www.facebook.com/CheeseheadProductions/posts/your-south-florida-live-music-calendar-/1496258102507552",
+        "https://www.facebook.com/CheeseheadProductions/posts/1061326376000729",
+        "https://revelryfla.com/events/pompano-live-music-bingo-2",
+        "https://www.eventbrite.com/e/live-music-bingo-tickets-1988451192043"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "lo-mejor-de-mana-tributo-en-vivo": {
+      "id": "lo-mejor-de-mana-tributo-en-vivo",
+      "name": "LO MEJOR DE MANÁ - TRIBUTO EN VIVO",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin",
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.eventbrite.com/e/lo-mejor-de-mana-tributo-en-vivo-tickets-2005221075215"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "club-90s": {
+      "id": "club-90s",
+      "name": "Club 90s",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "pop",
+        "electronic"
+      ],
+      "soundsLike": "Electronic dance party sets built around 90s club hits",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=9wiEOLF-qcE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/9wiEOLF-qcE",
+        "platform": "youtube",
+        "title": "Club 90's Live at Brooklyn Bowl - 11/27/2026 #concertsDAjMC"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=9wiEOLF-qcE",
+        "https://concertlands.com/artists/a/club-90s-bop-to-the-top/s/florida/c/miami-beach/pages/0",
+        "https://www.livenation.com/event/vvG1VZ_eXPKbts/club-90s-presents-heated-rivalrave-18",
+        "http://www.livenation.com/artist/K8vZ9179Xd0/club-90s-events"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "pippi-ciez": {
+      "id": "pippi-ciez",
+      "name": "Pippi Ciez",
+      "hometown": "Birmingham, UK",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Afro and organic house with percussive drums and hazy, otherworldly textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=uG-vRrB_NVM",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/uG-vRrB_NVM",
+        "platform": "youtube",
+        "title": "Pippi Ciez at Music is 4 Lovers [2025-08-08 @ Camino Riviera, San Diego] [MI4L.com]"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=uG-vRrB_NVM",
+        "https://dice.fm/event/yy28b2-pippi-ciez-18th-dec-do-not-sit-on-the-furniture-miami-beach-tickets?lng=es",
+        "https://dice.fm/event/yy28b2-pippi-ciez-all-day-i-dream-18th-dec-do-not-sit-on-the-furniture-miami-beach-tickets?lng=en-US",
+        "https://open.spotify.com/artist/46aDUWf82wQR9U9G0k3J1v",
+        "https://electronicgroove.com/artist-of-the-month-july-2025-pippi-ciez"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-resistance": {
+      "id": "the-resistance",
+      "name": "THE RESISTANCE",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": "Heavy electronic bass music played as a live festival set",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gGxPXcd7w4c",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/gGxPXcd7w4c",
+        "platform": "youtube",
+        "title": "THE RESISTANCE LIVE @ LOST LANDS 2026"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=gGxPXcd7w4c",
+        "https://www.youtube.com/watch?v=Kl4Qb8H-0UE",
+        "https://soundcloud.com/theresistancedubs/the-resistance-crystal-1"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sidepiece": {
+      "id": "sidepiece",
+      "name": "Sidepiece",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Tech house with hip-swinging basslines and nostalgic vocal samples",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=xscx3xGAHYU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/xscx3xGAHYU",
+        "platform": "youtube",
+        "title": "SIDEPIECE | ‪@beatport‬ Live | Los Angeles"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=xscx3xGAHYU",
+        "https://www.livnightclub.com/miami/event/EVE112156200020260425/sidepiece",
+        "https://groothospitality.com/event/EVE112156200020260425/sidepiece",
+        "https://festivalinsider.com/articles/sidepiece-nostalgia-in-house-music-is-exciting"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "kinahau": {
+      "id": "kinahau",
+      "name": "kinahau",
+      "hometown": null,
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Deep house and tech house DJ sets with club-driven grooves",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=5LGfaZwTFDQ",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/5LGfaZwTFDQ",
+        "platform": "youtube",
+        "title": "KINAHAU Dj Set at FLOYD  ‪@OfficialClubSpace‬  | Miami presented by Link Miami Rebels"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=5LGfaZwTFDQ",
+        "https://www.miamiandbeaches.com/event/satellite-dean-turnley-kinahau-and-dalva/42345",
+        "https://edmdancedirectory.com/djs/kinahau",
+        "https://www.insomniac.com/music/artists/kinahau"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-collins-quartet": {
+      "id": "the-collins-quartet",
+      "name": "The Collins Quartet",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "Classically trained string quartet with vocal performances, playing South Florida venues",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://hifihaven.org/index.php?threads%2Fclassical-musicians-adapt-to-make-a-living.14707%2F=",
+        "https://www.instagram.com/collinsquartet?hl=en",
+        "https://www.facebook.com/selene1977/videos/collins-quartet-string-quartet-miami-south-florida-wow-thank-you-for-the-amazing/2122268718674731"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "helen-55": {
+      "id": "helen-55",
+      "name": "Helen 55",
+      "hometown": "North Hollywood, CA",
+      "isLocal": false,
+      "genres": [
+        "indie",
+        "rock",
+        "metal"
+      ],
+      "soundsLike": "Heavy alt-rock and metal from North Hollywood with rampaging riffs",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=xDEmUhYlPHk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/xDEmUhYlPHk",
+        "platform": "youtube",
+        "title": "Helen 55 - Macaque (Official Music Video)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=xDEmUhYlPHk",
+        "https://concerts50.com/show/helen-55-in-miami-tickets-dec-19-2026",
+        "https://genius.com/artists/Helen-55",
+        "https://concerts.hypebot.com/artist/h/15636879-helen-55",
+        "https://www.helen55.com"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "miami-beach-holiday-extravaganza": {
+      "id": "miami-beach-holiday-extravaganza",
+      "name": "Miami Beach Holiday Extravaganza",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "candlelight-christmas-carols-on-strings": {
+      "id": "candlelight-christmas-carols-on-strings",
+      "name": "Candlelight: Christmas Carols on Strings",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "emo-christmas": {
+      "id": "emo-christmas",
+      "name": "EMO CHRISTMAS",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "punk",
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "buko-boys": {
+      "id": "buko-boys",
+      "name": "Buko Boys",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "indie",
+        "rock",
+        "pop",
+        "r&b"
+      ],
+      "soundsLike": "Anime-inspired indie rock with R&B grooves and sun-soaked hooks",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=X2O-u9zN_XE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/X2O-u9zN_XE",
+        "platform": "youtube",
+        "title": "buko boys - boho babe (Live at Biscayne Bay)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=X2O-u9zN_XE",
+        "https://www.instagram.com/bukoboysband?hl=en",
+        "https://www.facebook.com/p/Buko-boys-61589308213514",
+        "https://www.eventbrite.com/e/buko-boys-w-more-tba-tickets-1985033812569"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "matisyahu": {
+      "id": "matisyahu",
+      "name": "Matisyahu",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "reggae",
+        "hip-hop",
+        "rock"
+      ],
+      "soundsLike": "Reggae-rock with hip-hop flow, beatboxing and soulful vocals",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=dsFpUW48Tnc",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/dsFpUW48Tnc",
+        "platform": "youtube",
+        "title": "Matisyahu - King Without A Crown (Live from Stubb's)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=dsFpUW48Tnc",
+        "https://www.brightstarevents.com/en/events/matisyahu-at-miami-beach-bandshell-miami-beach--miami-beach--2026-12-19",
+        "https://www.songkick.com/concerts/43417751-matisyahu-at-miami-beach-bandshell",
+        "https://www.eventim.com/event/matisyahu-miami-beach-bandshell-22128905",
+        "https://www.pier6rooftop.com/events/miami-beach/matisyahu-13033786"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "matt-stone-and-the-tec-band": {
+      "id": "matt-stone-and-the-tec-band",
+      "name": "Matt Stone & The TEC Band",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": "Elvis Presley tribute concert with a live band recreating 1970-era hits",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=i4pk9_GFaKU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/i4pk9_GFaKU",
+        "platform": "youtube",
+        "title": "“ELVIS: In Person” Starring Matt Stone & The TEC Band | “1970” Promo"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=i4pk9_GFaKU",
+        "https://www.aventuracenter.org/events/detail/elvis-in-person-matt-stone-2026",
+        "http://www.ticketmaster.com/matt-stone-tickets/artist/3799044",
+        "https://www.browardcenter.org/events/detail/elvis-in-person-matt-stone-2026",
+        "https://www.youtube.com/watch?v=8FswwA8z6ZA"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "david-bisbal": {
+      "id": "david-bisbal",
+      "name": "David Bisbal",
+      "hometown": "Almería, Spain",
+      "isLocal": false,
+      "genres": [
+        "latin",
+        "pop"
+      ],
+      "soundsLike": "Spanish pop ballads and big-voiced pop-rock anthems with full band arrangements",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=fzho9kBU4BU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/fzho9kBU4BU",
+        "platform": "youtube",
+        "title": "David Bisbal – Hold Me Very Tight (Live | Eternos)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=fzho9kBU4BU",
+        "https://www.facebook.com/theworldmusicawards/posts/happy-birthday-david-bisbaldavid-bisbal-ferr%C3%A9-was-born-in-almer%C3%ADa-spain-on-june-/830994896981625",
+        "https://biographs.org/david-bisbal",
+        "https://music.youtube.com/channel/UCDYWzPdgUz5tK8SkEz_lHfg"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "crazy-fingers": {
+      "id": "crazy-fingers",
+      "name": "Crazy Fingers",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=6peUKR2wqIw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/6peUKR2wqIw",
+        "platform": "youtube",
+        "title": "2024-04-06 Robin’s Ranch Set 2 LIVE! Crazy Fingers"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=6peUKR2wqIw",
+        "https://www.jambase.com/show/crazy-fingers-funky-biscuit-20260801",
+        "https://www.jambase.com/show/crazy-fingers-funky-biscuit-20260210",
+        "https://www.jambase.com/show/crazy-fingers-funky-biscuit-20260609",
+        "https://www.jambase.com/show/crazy-fingers-funky-biscuit-20260428"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "ryan-castro": {
+      "id": "ryan-castro",
+      "name": "Ryan Castro",
+      "hometown": "Medellín, Colombia",
+      "isLocal": false,
+      "genres": [
+        "reggaeton",
+        "latin",
+        "reggae"
+      ],
+      "soundsLike": "Afro-Caribbean reggaeton with dancehall and reggae influences",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=E0HjLZurwg8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/E0HjLZurwg8",
+        "platform": "youtube",
+        "title": "Ryan Castro - OJALÁ (Live) [Atanasio Girardot]"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=E0HjLZurwg8",
+        "https://www.miamiandbeaches.com/event/ryan-castro-los-chorros-con-richy-tour/43014",
+        "https://www.miaminewtimes.com/music/reggaeton-sensation-ryan-castro-announces-fall-kaseya-center-show-23806478",
+        "https://dropthespotlight.com/ryan-castro-announces-first-leg-of-sende-world-tour-with-shows-in-the-u-s-europe-latin-america-and-the-caribbean",
+        "https://www.miaminewtimes.com/music/ryan-castro-collabs-with-shaggy-and-peso-pluma-on-new-album-sende-23186075"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "dj-ahmed": {
+      "id": "dj-ahmed",
+      "name": "DJ Ahmed",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "world"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "betical": {
+      "id": "betical",
+      "name": "Betical",
+      "hometown": "Paris, France",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic",
+        "techno"
+      ],
+      "soundsLike": "Melodic house and techno with afro house touches",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=OtRPqxK9Hxk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/OtRPqxK9Hxk",
+        "platform": "youtube",
+        "title": "Betical - The Beach (Official Video)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=OtRPqxK9Hxk",
+        "https://technobeatscloud.com/en/events/event/betical-siamese-rose-avenue-do-not-sit-on-the-furniture-2026-12-19",
+        "https://open.spotify.com/artist/3vbonbiHY9CmCYrWgp9j5z",
+        "https://tracknack.com/profile/artist/betical"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "mano-le-tough": {
+      "id": "mano-le-tough",
+      "name": "Mano Le Tough",
+      "hometown": "Dublin, Ireland",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "soundsLike": "Deep, melodic house and techno DJ sets with eclectic edges",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=VrUBghsWXxg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/VrUBghsWXxg",
+        "platform": "youtube",
+        "title": "MANO LE TOUGH || 909 FESTIVAL 2023"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=VrUBghsWXxg",
+        "https://open.spotify.com/artist/04KmByEP6icXVY0PvJaMMp",
+        "https://music.apple.com/us/artist/mano-le-tough/285797017",
+        "https://www.sweatlodgeagency.com/artist/mano-le-tough",
+        "https://edmdancedirectory.com/djs/mano-le-tough"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "eazybaked": {
+      "id": "eazybaked",
+      "name": "EAZYBAKED",
+      "hometown": "Orlando, FL",
+      "isLocal": false,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": "Downtempo electronic bass music with dreamy, dance-leaning textures",
+      "video": {
+        "url": "https://soundcloud.com/eazybakedbeats/wyawys",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Feazybakedbeats%2Fwyawys&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "https://soundcloud.com/eazybakedbeats/wyawys"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/eazybakedbeats/wyawys",
+        "https://open.spotify.com/artist/1ZbT8FIqEc0cktnu6mNlvv",
+        "https://www.songkick.com/concerts/43438140-eazybaked-at-midline-miami",
+        "https://thissongissick.com/post/interview-eazybaked-intertwined",
+        "https://redlightmanagement.com/artists/eazybaked"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "arodes": {
+      "id": "arodes",
+      "name": "Arodes",
+      "hometown": "Alicante, Spain",
+      "isLocal": true,
+      "genres": [
+        "techno",
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Emotive melodic deep house and techno with lush chords and driving grooves",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-Op_0MP9isY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/-Op_0MP9isY",
+        "platform": "youtube",
+        "title": "Arodes Live @ Club Space Miami, United States 2025-05-01 with tracklist"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=-Op_0MP9isY",
+        "https://soundcloud.com/120bpm-238035343/arodes-live-club-space-miami-united-states-2025-05-01-with-tracklist",
+        "https://www.rippit.nyc/artists/arodes-1467",
+        "https://www.tulum.party/djs/arodes",
+        "https://www.youtube.com/watch?v=p_p7PEElvLo"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "san-pacho": {
+      "id": "san-pacho",
+      "name": "san pacho",
+      "hometown": "Croatia",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic",
+        "latin"
+      ],
+      "soundsLike": "Latin-infused tech house with bass house edges",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=rvz6ntO1pEY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/rvz6ntO1pEY",
+        "platform": "youtube",
+        "title": "SAN PACHO Live Set From Beyond Wonderland, SoCal"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=rvz6ntO1pEY",
+        "https://music.apple.com/lk/artist/san-pacho/1459430940",
+        "https://www.viberate.com/artist/san-pacho",
+        "https://iamghostproducer.com/blog/dj-san-pacho-the-croatian-artist-redefining-tech-house-with-latin-influences",
+        "https://genius.com/artists/San-pacho"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "joel-corry": {
+      "id": "joel-corry",
+      "name": "Joel Corry",
+      "hometown": "London, England",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "pop",
+        "house"
+      ],
+      "soundsLike": "Piano house and tech house with big melodic, hands-in-the-air drops",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=7zLnwkoeF7A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/7zLnwkoeF7A",
+        "platform": "youtube",
+        "title": "JOEL CORRY LIVE @ ULTRA EUROPE 2025"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=7zLnwkoeF7A",
+        "https://www.bandsintown.com/e/1040985662-joel-corry-at-liv-nightclub?came_from=253",
+        "https://www.livnightclub.com/miami/event/EVE112156200020261219/joel-corry",
+        "https://djmag.com/top100djs/2025/35/joel-corry?bst=1&amp%3Bamp%3Bminmax=34-34&amp%3Bminmax=34-34",
+        "https://www.viberate.com/artist/joel-corry"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "colors-r-and-b": {
+      "id": "colors-r-and-b",
+      "name": "Colors R&B",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "r&b"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "r-and-b-only-live": {
+      "id": "r-and-b-only-live",
+      "name": "R&B ONLY LIVE",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "r&b"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "uptown-a-very-soulful-christmas": {
+      "id": "uptown-a-very-soulful-christmas",
+      "name": "Uptown: A Very Soulful Christmas",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "r&b",
+        "pop"
+      ],
+      "soundsLike": "Motown and soul holiday classics with rich harmonies and a full band",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://festscanner.com/en/event/uptown-a-very-soulful-christmas-aventura-2026-12-21",
+        "https://www.andopo.com/events/uptown-a-very-soulful-christmas-5ezhaff",
+        "https://www.instagram.com/uptownsoul",
+        "https://www.browardcenter.org/events/detail/uptown-a-very-soulful-christmas",
+        "https://www.epicartsmanagement.com/uptown"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "miami-beach-classical-music-festival": {
+      "id": "miami-beach-classical-music-festival",
+      "name": "Miami Beach Classical Music Festival",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "candlelight-open-air-christmas-carols-on-strings": {
+      "id": "candlelight-open-air-christmas-carols-on-strings",
+      "name": "Candlelight Open Air: Christmas Carols on Strings",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "solar-rhythms": {
+      "id": "solar-rhythms",
+      "name": "Solar Rhythms",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "jazz",
+        "latin"
+      ],
+      "soundsLike": "Latin jazz with Afro-Cuban influences",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.eventbrite.com/e/latin-jazz-concert-with-solar-rhythms-tickets-2004491823002",
+        "https://deeringestate.org/events/concert",
+        "https://www.miamiandbeaches.com/event/latin-jazz-concert-with-solar-rhythms/44051",
+        "https://www.miahotel.com/events/palmetto-bay/latin-jazz-concert-with-solar-rhythms-13491387"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "apogeu-house-music": {
+      "id": "apogeu-house-music",
+      "name": "Apogeu House Music",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "house"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "jimi-jules": {
+      "id": "jimi-jules",
+      "name": "Jimi Jules",
+      "hometown": "Bern, Switzerland",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "techno",
+        "house"
+      ],
+      "soundsLike": "Melodic techno and house DJ sets with peak-time club energy",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=LwmLxu9jZio",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/LwmLxu9jZio",
+        "platform": "youtube",
+        "title": "Tech Talk: Jimi Jules (Electronic Beats TV)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=LwmLxu9jZio",
+        "https://technobeatscloud.com/en/events/event/jimi-jules-2026-12-20",
+        "https://open.spotify.com/artist/6RsLLSkSTcL4YrvgRcBTQd",
+        "https://findmuse.app/artists/jimi-jules",
+        "https://soundcharts.com/en/artist/11e81bc3-4099-00da-a72d-a0369fe50396"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "yung-omz": {
+      "id": "yung-omz",
+      "name": "yung omz",
+      "hometown": null,
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "house",
+        "latin"
+      ],
+      "soundsLike": "Afro-house and Latin-influenced electronic dance tracks",
+      "video": {
+        "url": "https://soundcloud.com/user-32398992/vibes-cant-dun-yung_omz-thomas-garcia-edit",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fuser-32398992%2Fvibes-cant-dun-yung_omz-thomas-garcia-edit&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Stream VIBES CANT DUN - (YUNG_OMZ + THOMAS GARCIA EDIT) by Yung Omz | Listen online for free on SoundCloud"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/user-32398992/vibes-cant-dun-yung_omz-thomas-garcia-edit",
+        "https://soundcloud.com/user-32398992",
+        "https://soundcloud.com/user-32398992/tracks",
+        "https://www.youtube.com/watch?v=WcLwmWSqsc0",
+        "https://sxswlondon.com/music-artists/2025/yung-omz-f4a1aafa"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "johnny-dread": {
+      "id": "johnny-dread",
+      "name": "Johnny Dread",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "reggae"
+      ],
+      "soundsLike": "Roots reggae with Afro-Caribbean soul and conscious Rasta themes",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=s5XwQ30Rdd4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/s5XwQ30Rdd4",
+        "platform": "youtube",
+        "title": "Johnny Dread - Who We Are Live"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=s5XwQ30Rdd4",
+        "https://johnnydread.com/about",
+        "https://www.miaminewtimes.com/music/the-best-free-concerts-happening-in-miami-in-december-40601194",
+        "https://www.miamiandbeaches.com/event/johnny-dread/44364",
+        "https://open.spotify.com/artist/0VUicgcJmxto6spwB0iBeS"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "the-groove-brothers-band": {
+      "id": "the-groove-brothers-band",
+      "name": "The Groove Brothers Band",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "rock",
+        "blues",
+        "reggae",
+        "country"
+      ],
+      "soundsLike": "Classic rock, blues, reggae and country covers band with a jam-band feel",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.instagram.com/the_groove_brothers?hl=en",
+        "https://www.miaminewtimes.com/music/the-best-free-concerts-happening-in-miami-in-december-40601194",
+        "https://www.facebook.com/TheGrooveBrothersBand/videos/the-groove-brothers-band-performing-dreams-by-the-allman-brothers-this-is-just-o/4062251010655126"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "sebastien-leger": {
+      "id": "sebastien-leger",
+      "name": "Sébastien Léger",
+      "hometown": null,
+      "isLocal": false,
+      "genres": [
+        "house",
+        "electronic",
+        "techno"
+      ],
+      "soundsLike": "Melodic and organic house with deep, danceable textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=SD6GDiyHmbE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/SD6GDiyHmbE",
+        "platform": "youtube",
+        "title": "Sébastien Léger live for Cercle at the Great Pyramids of Giza, Egypt"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=SD6GDiyHmbE",
+        "https://technobeatscloud.com/en/events/event/sebastien-leger-lost-miracle-do-not-sit-on-the-furniture-2026-12-25",
+        "https://dice.fm/event/nvrp53-roderic-dafne-records-katermukke-25th-dec-do-not-sit-on-the-furniture-miami-beach-tickets",
+        "https://dice.fm/event/nvrp53-sbastien-lger-lost-miracle-25th-dec-do-not-sit-on-the-furniture-miami-beach-tickets?lng=en-US",
+        "https://concerts.hypebot.com/artist/s/98886-sebastien-leger"
+      ],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "miami-boheme": {
+      "id": "miami-boheme",
+      "name": "Miami Boheme",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T19:04:45.126Z"
     }
   }
 }
