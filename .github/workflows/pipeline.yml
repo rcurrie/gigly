@@ -70,6 +70,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          # Optional repo variable; empty means the code default (claude-haiku-5-5).
+          PIPELINE_MODEL: ${{ vars.PIPELINE_MODEL }}
 
       # Save even if the pipeline failed partway: whatever it did fetch
       # was paid for and should not be fetched again.

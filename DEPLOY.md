@@ -77,12 +77,13 @@ run fails. Re-run it after step 4, or just let step 5 deploy.
 
 - **GitHub Actions and Pages:** free for a public repo. A run takes a few
   minutes, so even a private repo stays well inside the free 2,000 minutes.
-- **Claude** (`claude-opus-5-5`, $4 / $20 per million input / output tokens):
-  the main cost. Assuming a daily run reads about 15 listing pages at ~15k
+- **Claude** (default `claude-haiku-5-5`, $0.10 / $0.50 per million input /
+  output tokens): assuming a daily run reads about 15 listing pages at ~15k
   tokens each and writes ~3k tokens per page, that is ~225k in + ~45k out ≈
-  $1.80/day for events, plus a little for newly seen artists (known ones come
-  from `public/data/artists.json`). Roughly **$40–70 a month** for one metro.
-  Using `PIPELINE_MODEL=claude-sonnet-5-5` would cut that by about half.
+  $0.05/day for events, plus a little for newly seen artists (known ones come
+  from `public/data/artists.json`). Roughly **$1–3 a month** for one metro.
+  Setting the `PIPELINE_MODEL` repo variable to `claude-opus-5-5` gives higher
+  extraction quality at roughly $40–70 a month.
 - **Tavily:** priced in credits (1,000 free per month; pay-as-you-go after
   that). A daily run of ~15 extracts plus a few searches and maps is roughly
   30–60 credits, so ~1,000–1,800 credits a month: around the free tier, or
