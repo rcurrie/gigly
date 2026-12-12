@@ -16,9 +16,10 @@ The pipeline calls deploy directly because a push made with the built-in
 ## Status (Dec 12, 2026)
 
 Repo: https://github.com/rcurrie/gigly (public). Pages (source: GitHub Actions)
-is live at https://rcurrie.github.io/gigly/. Steps 1, 2 and 4 below are done.
-Steps 3 (secrets) and 5 (first pipeline run) are still open; until the secrets
-are set, the scheduled `pipeline` run fails.
+is live at https://rcurrie.github.io/gigly/. Steps 1–4 below are done: both
+secrets were set on Dec 12. Step 5 (first pipeline run on GitHub) is still
+open; until then the site shows the committed data, and the first scheduled run
+is the next Wednesday after this schedule reaches `main`.
 
 ## One-time setup
 
