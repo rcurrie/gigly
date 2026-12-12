@@ -30,6 +30,10 @@ on:
         type: choice
         options: [repo default, "on", "off"]
         default: repo default
+      publish:
+        description: "Commit the new data and deploy the site (off = dry run: data saved as a run artifact only)"
+        type: boolean
+        default: true
 
 # Nothing by default; each job asks for what it needs.
 permissions: {}
@@ -141,8 +145,19 @@ jobs:
           jq -r --arg k "$KEEP" '.[] | select(.key != $k) | .id' <<<"$caches" |
             while read -r id; do gh cache delete "$id" --repo "$GITHUB_REPOSITORY"; done
 
+      # Every run keeps its output as an artifact, so a dry run (publish off)
+      # can be reviewed and a published run can be compared or rolled back.
+      - name: Upload data
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-${{ env.METRO }}-${{ github.run_id }}
+          path: public/data
+          retention-days: 14
+
       - name: Commit data
         id: commit
+        # Scheduled runs always publish; a manual run only if "publish" is on.
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
