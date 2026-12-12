@@ -64,50 +64,45 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 .tagline { color: var(--muted); font-size: 0.85rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .install { flex: none; }
 
-/* City row. Phone: its own row under the logo, scrolling sideways if it overflows.
-   Desktop: inline in the header. */
+/* City row. Phone: its own row under the logo, every city in an equal column
+   (name over the Soon tag) so all fit at 375px. Desktop: inline in the header. */
 .top__inner { flex-wrap: wrap; }
 .cities {
   order: 3;
   flex: 1 0 100%;
-  display: flex;
-  gap: 0.4rem;
-  margin: 0.15rem calc(-1 * var(--gutter)) 0;
-  padding: 0.35rem var(--gutter);
-  overflow-x: auto;
-  scroll-snap-type: x proximity;
-  scroll-padding-inline: var(--gutter);
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 1.6rem), transparent);
-  mask-image: linear-gradient(90deg, #000 calc(100% - 1.6rem), transparent);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.35rem;
+  padding: 0.5rem 0 0.2rem;
 }
-.cities::-webkit-scrollbar { display: none; }
 .city {
-  flex: none;
-  scroll-snap-align: start;
   min-height: var(--tap);
-  display: inline-flex;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0 0.95rem;
+  justify-content: center;
+  gap: 2px;
+  padding: 0.2rem 0.25rem;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 14px;
   background: var(--bg-2);
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.86rem;
   font-weight: 700;
+  line-height: 1.1;
   white-space: nowrap;
   cursor: pointer;
 }
 .city[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #05201d; box-shadow: 0 0 14px rgba(25, 230, 210, 0.35); cursor: default; }
 .city--soon { background: transparent; border-style: dashed; color: rgba(179, 171, 214, 0.6); cursor: not-allowed; }
 .city__soon {
-  font-size: 0.62rem;
+  font-size: 0.56rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 0.12rem 0.4rem;
+  padding: 0.06rem 0.35rem;
   border-radius: 6px;
   background: rgba(255, 179, 71, 0.14);
   color: var(--sun);
@@ -438,7 +433,9 @@ main { max-width: 1600px; margin: 0 auto; padding: 0 var(--gutter) calc(var(--do
   .logo { font-size: 3.4rem; }
   .tagline { font-size: 1.2rem; color: var(--text); font-weight: 700; }
   .top__inner { flex-wrap: nowrap; }
-  .cities { order: 0; flex: 0 1 auto; margin: 0 0 0 auto; padding: 0.3rem 0; -webkit-mask-image: none; mask-image: none; }
+  .cities { order: 0; flex: 0 1 auto; display: flex; gap: 0.4rem; margin-left: auto; padding: 0.3rem 0; }
+  .city { flex: none; flex-direction: row; gap: 0.4rem; padding: 0 0.95rem; border-radius: 999px; font-size: 0.92rem; }
+  .city__soon { font-size: 0.62rem; padding: 0.12rem 0.4rem; }
   .dock { position: sticky; top: 0; bottom: auto; margin-top: 0.8rem; border-top: 0; border-bottom: 1px solid var(--line); padding-top: 0.6rem; padding-bottom: 0.6rem; }
   .seg { flex: 0 1 34rem; }
   .seg__btn { grid-auto-flow: column; gap: 0.4rem; min-height: var(--tap); font-size: 0.95rem; }

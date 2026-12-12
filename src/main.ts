@@ -3,7 +3,7 @@
 // bottom of the screen (thumb reach); on wide screens the same bar sits at the top.
 import type { Artist } from "../shared/schema.ts";
 import { renderCard, esc } from "./card.ts";
-import { CITIES, TIMEZONE, type City } from "./config.ts";
+import { CITIES, type City } from "./config.ts";
 import { loadArtists, loadEvents } from "./data.ts";
 import { emptyFilters, hasVideo, isUpcoming, matches, type Filters, type When } from "./filters.ts";
 import { maybeShowIosHint, registerServiceWorker, wireInstallButton } from "./pwa.ts";
@@ -72,7 +72,7 @@ const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
 function stamp(iso: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return "earlier";
-  return d.toLocaleString("en-US", { timeZone: TIMEZONE, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  return d.toLocaleString("en-US", { timeZone: city.timezone, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 }
 
 // Tonight is split by what matters at the door: what's on, what's next, what's later.
@@ -116,7 +116,7 @@ async function start() {
     return;
   }
 
-  const now = localNow();
+  const now = localNow(city.timezone);
   const upcoming = shows.filter((s) => isUpcoming(s, now));
   const genres = count(upcoming, (s) => s.event.genres);
   const hoods = count(upcoming, (s) => [s.event.neighborhood ?? "Other"]).sort((a, b) => Number(a[0] === "Other") - Number(b[0] === "Other"));
@@ -159,7 +159,7 @@ async function start() {
       <p class="results" aria-live="polite"></p>
       <section class="grid"></section>
       <footer class="foot">
-        Updated ${esc(updatedLabel(generatedAt))}. Listings gathered from venue and listing sites with Tavily and Claude. Every card links to its source.
+        Updated ${esc(updatedLabel(generatedAt, city.timezone))}. Listings gathered from venue and listing sites with Tavily and Claude. Every card links to its source.
       </footer>
     </main>
     <dialog class="sheet" aria-label="Filters">
