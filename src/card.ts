@@ -36,6 +36,11 @@ export function youtubeId(v: Video): string | null {
   return null;
 }
 
+/** Touch-first devices (phones, tablets) open YouTube in its app instead of an embedded player. */
+export function opensInApp(): boolean {
+  return typeof matchMedia === "function" && matchMedia("(hover: none) and (pointer: coarse)").matches;
+}
+
 // The iframe src loaded on click (null = can't embed, link out instead).
 // youtube.com (not youtube-nocookie.com) so a signed-in YouTube Premium viewer
 // gets no ads; the player only loads after a tap, so nothing loads before that.
@@ -79,6 +84,16 @@ function media(show: Show): string {
     artist!.identity === "unverified"
       ? `<span class="badge badge--warn" title="We found this video but aren't sure it's the same act">Possible match</span>`
       : "";
+  // Phones and tablets: open YouTube in its app (a universal link), where the
+  // viewer is signed in. Safari blocks the sign-in inside an embedded player,
+  // so YouTube Premium viewers would get ads there.
+  if (id && opensInApp()) {
+    return `<a class="media media--video media--app" style="--h:${hue}" href="https://www.youtube.com/watch?v=${id}"
+      target="_blank" rel="noopener" aria-label="Watch in the YouTube app: ${esc(video.title)}">
+      ${thumb}<span class="media__play" aria-hidden="true"></span>
+      <span class="media__label">${esc(video.title)}</span>${badge}
+    </a>`;
+  }
   if (!src) {
     return `<a class="media media--link" style="--h:${hue}" href="${esc(watch ?? "#")}" target="_blank" rel="noopener">
       ${thumb}<span class="media__play" aria-hidden="true">↗</span>
