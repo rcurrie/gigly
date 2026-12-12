@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gigly · three visual directions</title>
+<style>
+  :root { --ink: #1b1b1f; --muted: #5c5c66; --line: #dcdce3; --bg: #f4f4f7; --accent: #b8264f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header, section.rec { max-width: 1280px; margin: 0 auto; padding: 2rem 1.5rem 0; }
+  h1 { margin: 0 0 0.3rem; font-size: 2rem; letter-spacing: -0.02em; }
+  header p { margin: 0.3rem 0; color: var(--muted); max-width: 52rem; }
+  .row { max-width: 1280px; margin: 0 auto; padding: 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 1.5rem; }
+  .opt { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1rem; display: flex; flex-direction: column; gap: 0.7rem; }
+  .opt.pick { border: 2px solid var(--accent); }
+  .opt h2 { margin: 0; font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+  .tagpick { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; background: var(--accent); color: #fff; padding: 0.15rem 0.5rem; border-radius: 99px; }
+  .phone { width: 395px; height: 832px; margin: 0 auto; border: 10px solid #111; border-radius: 34px; overflow: hidden; background: #111; flex: none; }
+  .phone iframe { width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+  .opt p { margin: 0; }
+  .opt dl { margin: 0; display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.35rem 0.6rem; font-size: 0.93rem; }
+  .opt dt { font-weight: 700; color: var(--muted); }
+  .opt dd { margin: 0; }
+  .links { font-size: 0.9rem; display: flex; gap: 0.9rem; flex-wrap: wrap; }
+  a { color: var(--accent); }
+  section.rec { padding-bottom: 3rem; }
+  section.rec h2 { font-size: 1.5rem; margin: 0.5rem 0; }
+  section.rec li { margin: 0.25rem 0; }
+  table { border-collapse: collapse; font-size: 0.93rem; margin: 0.6rem 0; }
+  td, th { border: 1px solid var(--line); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; background: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Gigly · three visual directions</h1>
+  <p>Mockups only; the app is unchanged. Each frame below is a static page at 375px showing the same Tonight view with five real shows from <code>public/data/miami/events.json</code> and <code>artists.json</code> (Sat Dec 12 2026, the clock frozen at 7:20 PM). Video thumbnails are the real YouTube thumbnails; Roderic's video is on SoundCloud and Jeff D Band has none, so those show the fallbacks. Scroll inside each phone. Every card keeps its source link, and every button and tab is at least 44px tall.</p>
+  <p>The current look, for comparison: dark indigo with neon pink, teal and sunset accents (<a href="../images/screenshot-desktop.jpg">desktop screenshot</a>, <a href="https://rcurrie.github.io/gigly/">live site</a>).</p>
+</header>
+
+<div class="row">
+  <article class="opt">
+    <h2>A · Ocean Drive <small style="font-weight:500;color:var(--muted)">Art Deco daylight</small></h2>
+    <div class="phone"><iframe src="deco.html" title="Ocean Drive mockup" loading="lazy"></iframe></div>
+    <p>Cream stucco, flamingo pink, pool teal and a sun-yellow stripe. Sunburst header, Limelight wordmark and times, arched "window" thumbnails, double-rule section labels, a teal awning for the bottom bar.</p>
+    <dl>
+      <dt>Appeals to</dt><dd>Visitors and anyone who wants "Miami" on sight; brunch-to-Ball-&amp;-Chain crowds; judges who like a strong sense of place.</dd>
+      <dt>Strengths</dt><dd>Unmistakably Miami. A light theme that holds up in direct sun (text uses deep pink/teal "ink" colors, 4.5:1 or better on cream). Uses the app's existing card markup unchanged.</dd>
+      <dt>Risks</dt><dd>Can read as a hotel brochure or a wedding invite rather than a night out. Limelight is a novelty face, fine for the logo and times but nowhere else. Says less about small venues than about the city.</dd>
+    </dl>
+    <div class="links"><a href="deco.html">Open full page</a><a href="deco-375.png">375 PNG</a><a href="deco-375-full.png">Full length</a><a href="deco-desktop.png">Desktop PNG</a></div>
+  </article>
+
+  <article class="opt pick">
+    <h2>B · Flyer <small style="font-weight:500;color:var(--muted)">gig poster / zine</small> <span class="tagpick">Recommended</span></h2>
+    <div class="phone"><iframe src="flyer.html" title="Flyer mockup" loading="lazy"></iframe></div>
+    <p>Photocopied flyers taped to a pole: black ink on halftone paper, one fluorescent yellow. Anton condensed caps for acts, Space Mono for times and sources, riso-duotone thumbnails, a strip of tape on each card, and the source on a dashed "tear-off" strip.</p>
+    <dl>
+      <dt>Appeals to</dt><dd>Local music fans, bands, small-venue bookers: the people the Main Street track is about. It looks like the scene, not like a ticketing site.</dd>
+      <dt>Strengths</dt><dd>Tells the "small venues, local artists" story without a word. Black on white is the most sun-proof pairing possible; yellow is only ever a fill under black text. Uses the app's existing card markup unchanged (pure CSS).</dd>
+      <dt>Risks</dt><dd>The tilt and tape can look gimmicky and slow scanning if overdone. The duotone hides what's in a thumbnail (an audio-only video becomes a plain yellow square). Long names in caps wrap ("NEW WORLD SYMPHONY"). Three web fonts to cache for the offline PWA.</dd>
+    </dl>
+    <div class="links"><a href="flyer.html">Open full page</a><a href="flyer-375.png">375 PNG</a><a href="flyer-375-full.png">Full length</a><a href="flyer-desktop.png">Desktop PNG</a></div>
+  </article>
+
+  <article class="opt">
+    <h2>C · Listings <small style="font-weight:500;color:var(--muted)">minimal editorial</small></h2>
+    <div class="phone"><iframe src="listings.html" title="Listings mockup" loading="lazy"></iframe></div>
+    <p>The concert column of a weekly paper. Masthead, Fraunces serif for acts, a big time column you read first, hairline rules instead of cards, a small square video, one red accent. Two newspaper columns on desktop.</p>
+    <dl>
+      <dt>Appeals to</dt><dd>Planners and older listeners who scan by time; press and venue partners who want it to look trustworthy.</dd>
+      <dt>Strengths</dt><dd>The calmest and most readable; time-first scanning fits "what's on tonight" exactly. Ages well and makes the data look credible.</dd>
+      <dt>Risks</dt><dd>Least memorable in a two-minute demo. The small thumbnail undersells the product's hook (one click to hear every act). Needs new card markup in <code>src/card.ts</code>, not just CSS.</dd>
+    </dl>
+    <div class="links"><a href="listings.html">Open full page</a><a href="listings-375.png">375 PNG</a><a href="listings-375-full.png">Full length</a><a href="listings-desktop.png">Desktop PNG</a></div>
+  </article>
+</div>
+
+<section class="rec">
+  <h2>Recommendation: B · Flyer</h2>
+  <p>For a Main Street demo, Flyer tells the story before anyone explains it: this is the local scene, the stuff on the telephone pole, now with a play button. It also wins outdoors (black on white), and it is a re-skin of today's markup, so it is the cheapest of the three to adopt. Tone down two things when adopting: keep the tilt to ±0.5° (or drop it on desktop), and apply the yellow duotone only until a thumbnail is tapped or hovered, so real faces show.</p>
+  <h3>What adopting it in <code>src/style.css</code> takes</h3>
+  <table>
+    <tr><th>Change</th><th>Where</th><th>Size</th></tr>
+    <tr><td>Swap the <code>:root</code> palette (dark indigo → paper, ink, yellow), set <code>color-scheme: light</code>, replace the body gradients with the halftone dot background</td><td>style.css</td><td>Small</td></tr>
+    <tr><td>Type: Anton for logo, headline, acts, buttons and tabs; Space Mono for times, sources, tags; Archivo for body. Remove the gradient-clip wordmark</td><td>style.css + a font <code>&lt;link&gt;</code> in index.html (or self-host in <code>public/fonts</code> so the PWA works offline)</td><td>Small</td></tr>
+    <tr><td>Re-skin ~40 existing rules: card border/shadow/tape, group labels, chips, buttons, badges, dock, provenance strip, media duotone. The mockup's CSS can be lifted almost as is; selectors already match <code>card.ts</code></td><td>style.css</td><td>Medium (2–3 h)</td></tr>
+    <tr><td>Restyle what the mockup doesn't show: filter sheet, chips, offline notice, iOS install toast, loading screen, playing-video state</td><td>style.css</td><td>Small–medium</td></tr>
+    <tr><td>Light-theme knock-ons: <code>theme-color</code> and the first-paint background in index.html, manifest colors, app icons</td><td>index.html, public/ (other owners)</td><td>Small</td></tr>
+    <tr><td>Markup changes</td><td>none needed (<code>card.ts</code> untouched)</td><td>None</td></tr>
+  </table>
+  <p>Ocean Drive costs about the same (also CSS-only). Listings is a structural change: a new entry layout in <code>card.ts</code> plus a new stylesheet, roughly a day with testing.</p>
+</section>
+</body>
+</html>
