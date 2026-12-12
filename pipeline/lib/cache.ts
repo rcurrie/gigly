@@ -62,7 +62,7 @@ export async function cached<T>(
 /**
  * Delete entries older than `maxAgeDays` (longer than any TTL in use, so only
  * dead entries go). Keeps .cache/, and the CI cache built from it, bounded:
- * each day's event prompts get new keys and would otherwise pile up forever.
+ * each run's event prompts get new keys and would otherwise pile up forever.
  */
 export async function pruneCache(maxAgeDays: number): Promise<{ removed: number; kept: number; bytes: number }> {
   const cutoff = Date.now() - maxAgeDays * 86_400_000;

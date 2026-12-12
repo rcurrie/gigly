@@ -1,5 +1,5 @@
-// Full daily run for one metro: events, then artist enrichment, then a cost
-// summary. Exits non-zero when the events guard kept yesterday's file, so the
+// Full (weekly) run for one metro: events, then artist enrichment, then a cost
+// summary. Exits non-zero when the events guard kept the previous file, so the
 // failed run shows up (and GitHub emails the owner) instead of passing quietly.
 import "./lib/env.ts";
 

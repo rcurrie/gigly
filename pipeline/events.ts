@@ -90,7 +90,9 @@ export async function buildEvents(metro: string): Promise<Event[]> {
   console.log(`  claude calls: ${jobs.length} (${failedCalls} failed)`);
 
   // Guard: never replace a good file with a broken run (an outage, a bad model
-  // setting, sources that all changed at once). Keep yesterday's file instead.
+  // setting, sources that all changed at once). Keep the previous file instead.
+  // The previous file is usually last week's: it counts every show in its own
+  // 14-day window (past ones included), so the comparison stays like for like.
   const previous = existsSync(paths.events(metro)) ? (await readJson(paths.events(metro), EventsFile)).events.length : 0;
   const minRatio = Number(process.env.MIN_EVENTS_RATIO ?? "0.3");
   const tooFew = events.length === 0 || (previous >= 10 && events.length < previous * minRatio);
