@@ -19,8 +19,9 @@ also run it by hand at any time (Actions → pipeline → Run workflow).
   From a Wednesday that is Wednesday through the Tuesday 13 days later, so it
   covers this weekend (Fri–Sun) and next weekend too. If a run is missed or
   late, last week's file still covers the coming weekend, and the page hides
-  past shows. Coverage of the second week is thinner, because some listings only
-  look 7 days ahead (the Miami New Times calendar is fetched with "next 7 days").
+  past shows. Coverage of the second week is thinner, because many listing pages
+  show only the next few shows. The Miami New Times calendar is fetched with
+  "next 14 days" to match the window.
 - **Cache TTLs:** listings and searches are cached for 12 h, so every weekly run
   fetches fresh ones; the cache only saves a same-day re-run. Site maps and
   artist searches keep for 7 days, Claude artist checks for 30, and the
