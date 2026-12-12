@@ -1,0 +1,86 @@
+# Build the static site (page + public/data JSON) and publish it to GitHub
+# Pages. Runs on pushes that change the site, by hand, and from pipeline.yml
+# after a data commit (that commit is pushed with GITHUB_TOKEN, which does not
+# fire the push trigger below).
+name: deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "src/**"
+      - "shared/**"
+      - "index.html"
+      - "vite.config.ts"
+      - "tsconfig.json"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: "Commit to build (the pipeline's data commit)"
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # From pipeline.yml: the new data commit. Otherwise: the pushed or
+          # dispatched commit.
+          ref: ${{ inputs.ref || github.sha }}
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # A project site is served from /<repo>/, so assets and data URLs
+      # need that prefix (vite.config.ts reads VITE_BASE). A user site
+      # (<owner>.github.io) is served from /. GITHUB_REPOSITORY is set for
+      # every trigger, including schedule and workflow_call.
+      - name: Build
+        run: |
+          repo="${GITHUB_REPOSITORY#*/}"
+          case "$repo" in
+            *.github.io) export VITE_BASE=/ ;;
+            *) export VITE_BASE="/$repo/" ;;
+          esac
+          echo "VITE_BASE=$VITE_BASE"
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    # One Pages deploy at a time; let a running deploy finish rather than
+    # cancel it halfway. Job-level so it never collides with the caller's
+    # "pipeline" group when called from pipeline.yml.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
