@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:39:02.475Z",
+  "updatedAt": "2026-12-12T21:09:53.402Z",
   "artists": {
     "los-amigos-invisibles": {
       "id": "los-amigos-invisibles",
@@ -2439,6 +2439,426 @@
       "identity": "none",
       "sourceUrls": [],
       "checkedAt": "2026-12-12T19:04:45.126Z"
+    },
+    "yuletide-carolers": {
+      "id": "yuletide-carolers",
+      "name": "Yuletide Carolers",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": "Live holiday caroling by a professional vocal group",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=gg0ESBd_rX4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/gg0ESBd_rX4",
+        "platform": "youtube",
+        "title": "Spreading holiday cheer with the Yuletide Carolers"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=gg0ESBd_rX4",
+        "https://www.theyuletidecarolers.com/directors",
+        "https://www.gigsalad.com/Singers/Carolers/FL/Miami",
+        "https://www.gigsalad.com/the_yuletide_carolers_cranford",
+        "https://www.theyuletidecarolers.com"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "women-of-worship": {
+      "id": "women-of-worship",
+      "name": "Women of Worship",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://www.instagram.com/womenofworship_"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "dj-icey": {
+      "id": "dj-icey",
+      "name": "DJ Icey",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Florida breaks DJ sets with breakbeat drums and acid lines",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=zinL7cNqZWA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/zinL7cNqZWA",
+        "platform": "youtube",
+        "title": "DJ Baby Anne & DJ Icey AAHZ Reunion 2021 Live @ The Beacham in Orlando, FL 11-24-21"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=zinL7cNqZWA",
+        "https://www.miaminewtimes.com/music/dj-icey-6339163",
+        "https://www.miaminewtimes.com/music/dj-icey-6333387",
+        "https://www.optimalbreaks.com/en/artists/dj-icey"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "satoshi-tomiie": {
+      "id": "satoshi-tomiie",
+      "name": "Satoshi Tomiie",
+      "hometown": "New York, NY",
+      "isLocal": false,
+      "genres": [
+        "house",
+        "techno",
+        "electronic"
+      ],
+      "soundsLike": "Deep house and techno with jazz-influenced live sets",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=8TdEwccavPs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/8TdEwccavPs",
+        "platform": "youtube",
+        "title": "SATOSHI TOMIIE (Live) in The Lab NYC"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=8TdEwccavPs",
+        "https://open.spotify.com/artist/3TrAOZvW0MzZeKZRFnU7Ul",
+        "https://www.youtube.com/watch?v=SDbwsUq7b4U",
+        "https://edmdancedirectory.com/djs/satoshi-tomiie",
+        "https://miamimusicweek.com/event/satoshi-tomiie-melody-more-nomad-talent-mmw-opener"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "my-friend-misty": {
+      "id": "my-friend-misty",
+      "name": "My Friend Misty",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "my-friend-misty-x-otherworld": {
+      "id": "my-friend-misty-x-otherworld",
+      "name": "My Friend Misty x OTHERWORLD",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "pop-evil": {
+      "id": "pop-evil",
+      "name": "Pop Evil",
+      "hometown": "Muskegon, MI",
+      "isLocal": false,
+      "genres": [
+        "rock",
+        "metal"
+      ],
+      "soundsLike": "Melodic hard rock with crunchy guitars and metal-tinged riffs",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=9QgDZfz4qO0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/9QgDZfz4qO0",
+        "platform": "youtube",
+        "title": "Pop Evil - Live at The Rave - Milwaukee WI. @PopEvilMusic"
+      },
+      "identity": "likely",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=9QgDZfz4qO0",
+        "https://musify.club/artist/pop-evil-13018",
+        "https://en.wikipedia.org/wiki/Pop_evil",
+        "https://www.jango.com/music/Pop+Evil/_full_bio",
+        "https://logjampresents.com/event/pop-evil-30248"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "hispanic-heritage-concert-a-year-end-celebration": {
+      "id": "hispanic-heritage-concert-a-year-end-celebration",
+      "name": "Hispanic Heritage Concert: A Year-End Celebration",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "jason-bonham": {
+      "id": "jason-bonham",
+      "name": "Jason Bonham",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": "Led Zeppelin catalog performed live, closely matching the original recordings",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=emsJzHxUSSo",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/emsJzHxUSSo",
+        "platform": "youtube",
+        "title": "Jason Bonham's Led Zeppelin Live at the Greek Theatre 5/23/2026"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=emsJzHxUSSo",
+        "https://www.youtube.com/c/jasonbonham",
+        "https://en.wikipedia.org/wiki/Jason_Bonham"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "jessy": {
+      "id": "jessy",
+      "name": "Jessy",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Underground club DJ and producer with Miami scene roots",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://djjessy.com",
+        "https://beatport.com/ja/artist/jessy-nimni/862169",
+        "https://soundcloud.com/djjessy"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "trailer-as-33": {
+      "id": "trailer-as-33",
+      "name": "Trailer As-33",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "metal",
+        "rock"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "fiiin": {
+      "id": "fiiin",
+      "name": "Fiiin",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Underground-leaning tech house and dance tracks with Latin vocal touches",
+      "video": {
+        "url": "https://soundcloud.com/redolent_music/fiiin-pezlo-md-vikina-mi",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fredolent_music%2Ffiiin-pezlo-md-vikina-mi&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Fiiin, Pezlo MD, Vikina - Mi Tierra (La Santa, G.Zamora Remix)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/redolent_music/fiiin-pezlo-md-vikina-mi",
+        "https://clichemag.com/entertainment/music/miami-artist-fiin-returns-to-ultra-records-with-still-in-the-storm",
+        "https://www.bandsintown.com/es/a/731624/past-events",
+        "https://www.insomniac.com/music/artists/fiin",
+        "https://soundcloud.com/redolent_music/fiin-redolent-radio-173"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "kloud": {
+      "id": "kloud",
+      "name": "KLOUD",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "techno"
+      ],
+      "soundsLike": "Dark hard techno with analog synth textures and industrial edges",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=MLuCoBpZ_FA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/MLuCoBpZ_FA",
+        "platform": "youtube",
+        "title": "KLOUD | CHICAGO - RADIUS (2025)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=MLuCoBpZ_FA",
+        "https://wearekloud.com/shows",
+        "https://dice.fm/event/bbgwwg-kloud-18th-dec-studio-60-miami-miami-tickets?lng=en-US",
+        "https://events.musicofourdesire.com/artist/kloud",
+        "http://www.spinartistagency.com/kloud"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "collins-quartet": {
+      "id": "collins-quartet",
+      "name": "Collins Quartet",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "String quartet playing classical and pop tribute programs",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://events.musicofourdesire.com/event/2oly-candlelight-queen-vs-abba-concert-miami-united-states",
+        "https://www.instagram.com/p/Dd9TxqWT1TD",
+        "https://www.instagram.com/p/C8NNhQ6PrXx",
+        "https://www.instagram.com/reel/DRhgAOyEbjZ",
+        "https://www.instagram.com/p/DVXUTUYkbyz"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "dklimb": {
+      "id": "dklimb",
+      "name": "DKLIMB",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "punk",
+        "rock"
+      ],
+      "soundsLike": "Melodic punk rock with emotive vocals and driving guitars",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=3tD3NwV-mlw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/3tD3NwV-mlw",
+        "platform": "youtube",
+        "title": "Times on Her Side"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=3tD3NwV-mlw",
+        "https://music.apple.com/us/artist/dk-limb/162645922",
+        "https://open.spotify.com/artist/2loGxgeSm4EpYx54odp6Ff",
+        "https://www.facebook.com/RevolutionLiveFTL/posts/emo-christmas-is-coming-to-town-featuring-take-this-to-your-grave-dklimb-unwante/1615155220639742"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "matt-stone": {
+      "id": "matt-stone",
+      "name": "Matt Stone",
+      "hometown": "South Florida",
+      "isLocal": true,
+      "genres": [
+        "rock"
+      ],
+      "soundsLike": "Live Elvis Presley tribute with 1970-era rock and ballad staging",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=4fgZ3V919z0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/4fgZ3V919z0",
+        "platform": "youtube",
+        "title": "That's All Right Mama | Matt Stone as ELVIS: In Person | Live 1970"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=4fgZ3V919z0",
+        "https://artsgarage.org/event/matt-stone-as-elvis-in-person",
+        "https://www.facebook.com/realmattstone"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "the-music-never-stopped": {
+      "id": "the-music-never-stopped",
+      "name": "The Music Never Stopped",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "danyelino": {
+      "id": "danyelino",
+      "name": "Danyelino",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "soundsLike": "Minimal and deep-tech DJ sets with funky house roots",
+      "video": {
+        "url": "https://soundcloud.com/clubspacemiami/danyelino-b2b-idriss-d-b2b-maher-daniel-space-miami-4-7-24",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fclubspacemiami%2Fdanyelino-b2b-idriss-d-b2b-maher-daniel-space-miami-4-7-24&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Danyelino b2b Idriss D b2b Maher Daniel Floyd Miami 4-7-24"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/clubspacemiami/danyelino-b2b-idriss-d-b2b-maher-daniel-space-miami-4-7-24",
+        "https://soundcloud.com/Danyelino",
+        "https://soundcloud.com/clubspacemiami/danyelino-b2b-nii-tei-space",
+        "https://www.insomniac.com/music/artists/danyelino",
+        "https://ra.co/dj/danyelino"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "apogeu": {
+      "id": "apogeu",
+      "name": "Apogeu",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "jessy-nimni": {
+      "id": "jessy-nimni",
+      "name": "Jessy Nimni",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "electronic",
+        "techno",
+        "house"
+      ],
+      "soundsLike": "Melodic, emotional electronic house and techno with rich harmonic storytelling",
+      "video": {
+        "url": "https://soundcloud.com/donotsit/thesecretwefound",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fdonotsit%2Fthesecretwefound&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Stream Jessy Nimni & Lucas Zarate - The Secret We Found by Do Not Sit | Listen online for free on SoundCloud"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/donotsit/thesecretwefound",
+        "https://djjessy.com",
+        "https://soundcloud.com/djjessy",
+        "https://www.youtube.com/watch?v=_iDfVB1FoHU"
+      ],
+      "checkedAt": "2026-12-12T21:09:53.402Z"
     }
   }
 }
