@@ -2,6 +2,8 @@ export interface Metro {
   id: string;
   name: string;
   timezone: string;
+  /** Counties whose venues count as this metro; venues elsewhere are dropped. */
+  counties: string[];
   neighborhoods: string[];
 }
 
@@ -10,6 +12,7 @@ export const METROS: Record<string, Metro> = {
     id: "miami",
     name: "Miami & Fort Lauderdale",
     timezone: "America/New_York",
+    counties: ["Miami-Dade", "Broward"],
     neighborhoods: [
       "Wynwood",
       "Little Havana",

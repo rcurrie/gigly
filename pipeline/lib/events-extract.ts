@@ -16,6 +16,7 @@ const Extracted = z.object({
       supportingActs: z.array(z.string()).describe("Other acts on the bill, in listed order"),
       title: z.string().nullable().describe("Event/series/tour title if different from the headliner, else null"),
       venue: z.string().describe("Venue name as listed"),
+      county: z.enum(["Miami-Dade", "Broward", "Palm Beach", "Monroe", "other", "unknown"]),
       neighborhood: z.enum(METROS.miami!.neighborhoods as [string, ...string[]]).nullable(),
       dateAsListed: z.string().describe("The date text exactly as it appears on the page"),
       month: z.number().int().min(1).max(12),
@@ -43,7 +44,14 @@ Rules:
 - Never invent anything. Every field must come from the page text. If a show's date cannot be read from the page, skip the show. Unknown fields are null.
 - A recurring series ("every Monday") counts only for dates the page lists explicitly.
 - dateAsListed: copy the date text verbatim. month/day: the calendar date of the show. year: only when the page states it (e.g. "December 12, 2026", or under a "january 2027" header); otherwise null.
-- headliner: the first-billed / main act. If the listing is a party or series with named DJs/acts ("Mood Child: Manda Moor & Sirus Hood"), headliner is the first named act and title is the series name. If no act is named at all ("Salsero Sunday", "Live Jazz"), use the series name as headliner. Strip "presents", "live", "(DJ set)", "at <venue>", tour names and "+ guests" from headliner. Put others on the bill in supportingActs.
+- headliner: the PERFORMER (a band, artist, DJ, orchestra, ensemble or choir), never the event title, series, theme or tour. It is used to look up a video of the act, so it must be a name you could search for. Look for the performer anywhere in the listing, including the description, not only the title:
+  - "Latin Jazz Concert with Solar Rhythms" -> headliner "Solar Rhythms", title "Latin Jazz Concert".
+  - "Jazz at the Dunns: An Intimate Holiday Jazz Experience" featuring Dr. Zachary Bartholomew -> headliner "Dr. Zachary Bartholomew", title "Jazz at the Dunns: An Intimate Holiday Jazz Experience".
+  - "Free Christmas Concert: O Holy Night" by the Church of the Epiphany Adult Choir -> headliner "Church of the Epiphany Adult Choir", title "Free Christmas Concert: O Holy Night".
+  - "Mood Child: Manda Moor & Sirus Hood" -> headliner "Manda Moor", supportingActs ["Sirus Hood"], title "Mood Child".
+  - "HAVASI SYMPHONIC: Journey of Wonders" -> headliner "HAVASI", title "HAVASI SYMPHONIC: Journey of Wonders".
+  Only when no performer is named anywhere in the listing ("Salsero Sunday", "Live Jazz") use the series name as headliner. Strip "presents", "live", "(DJ set)", "& Friends", "at <venue>", tour names and "+ guests" from headliner. Put others on the bill in supportingActs.
+- county: the county the venue is in: "Miami-Dade" (Miami, Miami Beach, Coral Gables, Hialeah, Homestead, Key Biscayne...), "Broward" (Fort Lauderdale, Hollywood, Sunrise, Pompano Beach, Dania Beach...), "Palm Beach", "Monroe" (Key West and the Florida Keys), "other" for anywhere else, or "unknown" if neither the page nor your knowledge of the venue says.
 - venue: the venue name as listed (a city or street address is not a venue; check image captions like "[img: FTL War Memorial Auditorium]" next to the show). For a single-venue page the venue is that venue unless a show says otherwise (e.g. Club Space lists rooms "Terrace", "Floyd", "The Ground": use "Club Space" for Terrace, "Floyd" for Floyd, "The Ground" for The Ground).
 - neighborhood: pick from the list only if you know where the venue is (Little Havana = Calle Ocho; Little Haiti includes Churchill's; Wynwood includes Midtown/Edgewater/Allapattah-adjacent Wynwood; Downtown includes Park West/Omni; Fort Lauderdale includes all of Broward). Otherwise "Other" if clearly in the metro, or null.
 - genres: 1–3 from the enum that fit the act/listing. moods: 0–3 from the enum that clearly fit (e.g. "late-night" for shows starting 10pm or later, "dance" for clubs/salsa, "loud" for punk/metal, "outdoor" for bandshells/open-air, "intimate" for small jazz rooms, "family-friendly" only if stated or all-ages daytime).
@@ -88,7 +96,19 @@ async function extractBatch(pages: Page[], today: string, metro: string): Promis
 
 const TIME_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
 
-function toEvent(show: Show, page: Page, today: string): Event | null {
+// Place names outside the metro: a backstop for when the model reports the
+// county as "unknown" but the venue string gives the city away.
+const OUTSIDE_METRO_RE =
+  /\b(key west|key largo|islamorada|marathon|west palm|palm beach|boca raton|delray|jupiter|boynton|lake worth|naples|fort myers|orlando|tampa|st\.? petersburg)\b/i;
+
+function inMetro(show: Show, metro: string): boolean {
+  const counties = METROS[metro]!.counties;
+  if (show.county !== "unknown" && !counties.includes(show.county)) return false;
+  return !OUTSIDE_METRO_RE.test(show.venue);
+}
+
+function toEvent(show: Show, page: Page, today: string, metro: string): Event | null {
+  if (!inMetro(show, metro)) return null;
   const date = resolveDate(show.month, show.day, show.year, today);
   if (!date) return null;
   const artist = show.headliner.trim();
@@ -130,12 +150,12 @@ function toEvent(show: Show, page: Page, today: string): Event | null {
 export async function extractFromPage(page: Page, today: string, metro: string): Promise<Event[]> {
   const parts = chunk(page.text);
   const results = await Promise.all(parts.map((text) => extractBatch([{ ...page, text }], today, metro)));
-  return results.flat().flatMap(({ show }) => toEvent(show, page, today) ?? []);
+  return results.flat().flatMap(({ show }) => toEvent(show, page, today, metro) ?? []);
 }
 
 /** Extract from several short search-result pages in one call. */
 export async function extractFromPages(pages: Page[], today: string, metro: string): Promise<Event[]> {
   if (!pages.length) return [];
   const results = await extractBatch(pages, today, metro);
-  return results.flatMap(({ show, page }) => toEvent(show, page, today) ?? []);
+  return results.flatMap(({ show, page }) => toEvent(show, page, today, metro) ?? []);
 }
