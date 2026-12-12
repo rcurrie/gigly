@@ -3,7 +3,7 @@
 // bottom of the screen (thumb reach); on wide screens the same bar sits at the top.
 import type { Artist } from "../shared/schema.ts";
 import { renderCard, esc } from "./card.ts";
-import { METRO, TIMEZONE } from "./config.ts";
+import { CITIES, TIMEZONE, type City } from "./config.ts";
 import { loadArtists, loadEvents } from "./data.ts";
 import { emptyFilters, hasVideo, isUpcoming, matches, type Filters, type When } from "./filters.ts";
 import { maybeShowIosHint, registerServiceWorker, wireInstallButton } from "./pwa.ts";
@@ -14,6 +14,39 @@ import "./style.css";
 registerServiceWorker();
 
 const app = document.querySelector<HTMLDivElement>("#app")!;
+
+// The city in ?city=<id> if it's open, else the first enabled city.
+function pickCity(): City {
+  const want = new URLSearchParams(location.search).get("city");
+  const open = CITIES.filter((c) => c.enabled);
+  return open.find((c) => c.id === want) ?? open[0]!;
+}
+const city = pickCity();
+document.title = `Gigly · Live music in ${city.name} this week`;
+
+// Open cities are normal buttons; coming-soon ones are aria-disabled and out of
+// the tab order, but still take a tap so they can say "Coming soon".
+const cityButtons = () =>
+  CITIES.map((c) =>
+    c.enabled
+      ? `<button class="city" data-city="${esc(c.id)}" aria-pressed="${c.id === city.id}">${esc(c.name)}</button>`
+      : `<button class="city city--soon" data-city-soon="${esc(c.name)}" aria-disabled="true" tabindex="-1">${esc(c.name)} <span class="city__soon">Soon</span></button>`,
+  ).join("");
+
+let toastTimer = 0;
+function flash(text: string) {
+  let el = document.querySelector<HTMLElement>(".toast--flash");
+  if (!el) {
+    el = document.createElement("div");
+    el.className = "toast toast--flash";
+    el.setAttribute("role", "status");
+    document.body.append(el);
+  }
+  el.textContent = text;
+  el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => (el.hidden = true), 2200);
+}
 
 const WHEN: [When, string][] = [
   ["tonight", "Tonight"],
@@ -64,7 +97,7 @@ function viewTitle(when: When, now: LocalNow): [string, string] {
     return ["This weekend", from === to ? fullDate(from) : `${fullDate(from)} – ${fullDate(to)}`];
   }
   if (when === "week") return ["Next 7 days", `${fullDate(now.date)} – ${fullDate(addDays(now.date, 6))}`];
-  return ["All upcoming", "Miami & Fort Lauderdale"];
+  return ["All upcoming", city.area];
 }
 
 async function start() {
@@ -73,7 +106,7 @@ async function start() {
   let generatedAt: string;
   let fromCache: boolean;
   try {
-    const [ev, ar] = await Promise.all([loadEvents(METRO), loadArtists().catch((): { artists: Record<string, Artist> } => ({ artists: {} }))]);
+    const [ev, ar] = await Promise.all([loadEvents(city.id), loadArtists().catch((): { artists: Record<string, Artist> } => ({ artists: {} }))]);
     generatedAt = ev.generatedAt;
     fromCache = ev.fromCache;
     shows = ev.events.map((event) => ({ event, artist: ar.artists[event.artistId] ?? null }));
@@ -96,8 +129,9 @@ async function start() {
       <div class="top__inner">
         <div class="brand">
           <span class="logo">Gigly<span class="logo__dot">.</span></span>
-          <span class="tagline">Every live show in Miami this week</span>
+          <span class="tagline">Every live show in ${esc(city.name)} this week</span>
         </div>
+        <nav class="cities" aria-label="City">${cityButtons()}</nav>
         <button class="install btn btn--ghost" hidden>Install</button>
       </div>
     </header>
@@ -222,7 +256,14 @@ async function start() {
   app.addEventListener("click", (ev) => {
     const el = (ev.target as HTMLElement).closest<HTMLElement>("button");
     if (!el) return;
-    if (el.dataset.when) {
+    if (el.dataset.citySoon) {
+      flash(`Coming soon to ${el.dataset.citySoon}`);
+      return;
+    } else if (el.dataset.city) {
+      // Only one city is open today; another open city loads as its own page.
+      if (el.dataset.city !== city.id) location.search = `?city=${encodeURIComponent(el.dataset.city)}`;
+      return;
+    } else if (el.dataset.when) {
       f.when = el.dataset.when as When;
       scrollTo({ top: 0 });
     } else if (el.dataset.genre) {
