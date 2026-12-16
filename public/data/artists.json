@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:09:53.402Z",
+  "updatedAt": "2026-12-16T19:58:48.255Z",
   "artists": {
     "los-amigos-invisibles": {
       "id": "los-amigos-invisibles",
@@ -2859,6 +2859,459 @@
         "https://www.youtube.com/watch?v=_iDfVB1FoHU"
       ],
       "checkedAt": "2026-12-12T21:09:53.402Z"
+    },
+    "siobhan-cronin": {
+      "id": "siobhan-cronin",
+      "name": "Siobhán Cronin",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "classical",
+        "rock",
+        "pop"
+      ],
+      "soundsLike": "Classical violin fused with rock and metal arrangements, with electric violin and a live band",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Bfj1fd1XU0I",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/Bfj1fd1XU0I",
+        "platform": "youtube",
+        "title": "O Come All Ye Faithful / O Holy Night - Trans-Siberian Orchestra (Cover)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=Bfj1fd1XU0I",
+        "http://www.siobhancronin.com",
+        "https://shoutoutmiami.com?p=56777",
+        "https://www.thebash.com/violin/siobhan-cronin",
+        "https://www.eventbrite.com/e/siobhan-cronin-live-on-lincoln-road-tickets-2005553193590"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "candyland": {
+      "id": "candyland",
+      "name": "CANDYLAND",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "nu-deco-ensemble": {
+      "id": "nu-deco-ensemble",
+      "name": "Nu Deco Ensemble",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "classical",
+        "r&b",
+        "experimental"
+      ],
+      "soundsLike": "Orchestral reimaginings of funk, pop and hip-hop with contemporary hybrid arrangements",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=tjPxUOWTgS0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/tjPxUOWTgS0",
+        "platform": "youtube",
+        "title": "Tables and Chairs (Orchestral Version) with Nu Deco Ensemble"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=tjPxUOWTgS0",
+        "https://www.allmusic.com/artist/nu-deco-ensemble-mn0004097802",
+        "https://www.miamiandbeaches.com/event/nu-deco-ensemble-feat-michelle-williams-and-special-guests/41969",
+        "https://shorefire.com/releases/entry/nu-deco-ensemble-announces-2021-2022-miami-concert-season"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "steve-aoki": {
+      "id": "steve-aoki",
+      "name": "Steve Aoki",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Big-room electro house with confetti-cannon festival production",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=txU-z4meCS4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/txU-z4meCS4",
+        "platform": "youtube",
+        "title": "Steve Aoki - Ultra Music Festival Miami 2017 [Live]"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=txU-z4meCS4",
+        "https://en.wikipedia.org/wiki/Steve_Aoki",
+        "https://www.livnightclub.com/miami/event/EVE112156200020260508/steve-aoki"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "edgar-pantoja": {
+      "id": "edgar-pantoja",
+      "name": "Edgar Pantoja",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin",
+        "jazz",
+        "cuban"
+      ],
+      "soundsLike": "Latin jazz piano with son, rumba and timba influences",
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [
+        "https://events.musicofourdesire.com/event/o7ns-edgar-pantoja-quartet-live-miami-united-states",
+        "https://www.thebetsyhotel.com/event-calendar/jazz-betsy-edgar-pantoja-latin-jazz-3",
+        "https://www.instagram.com/edgarpantojamusic"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "the-tenors": {
+      "id": "the-tenors",
+      "name": "The Tenors",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "classical",
+        "pop"
+      ],
+      "soundsLike": "Classical-crossover quartet blending operatic tenor voices with pop and classic rock hits",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=P8bmSGFMpVg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/P8bmSGFMpVg",
+        "platform": "youtube",
+        "title": "The Tenors - Nessun Dorma (Live Performance)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=P8bmSGFMpVg",
+        "https://www.miamiandbeaches.com/event/the-tenors-season-of-hope-tour/41184",
+        "https://www.bandsintown.com/e/108541317-the-tenors-at-knight-concert-hall",
+        "https://www.concertaddicts.com/new/concert-event-listings/usa/miami-area/the-tenors--knight-concert-hall-adrienne-arsht-pac--2026-12-20--Z7r9jZ1AAZp83",
+        "https://www.hotelpalomar-southbeach.com/events/miami-beach/the-tenors-at-the-adrienne-arsht-center-for-the-performing-arts-of-miami-dade-county-13657510"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "new-world-symphony-fellows": {
+      "id": "new-world-symphony-fellows",
+      "name": "New World Symphony Fellows",
+      "hometown": "Miami Beach, FL",
+      "isLocal": true,
+      "genres": [
+        "classical"
+      ],
+      "soundsLike": "Orchestral classical repertoire performed by a training ensemble of fellows",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=mvRAxjO079c",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/mvRAxjO079c",
+        "platform": "youtube",
+        "title": "New World Symphony Fellows - July 15, 2021"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=mvRAxjO079c",
+        "https://angelaallenwrites.com/new-world-to-real-world",
+        "https://www.miamilivingmagazine.com/post/new-world-symphony-announces-2025-26-fellows-from-miami"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "ionglitch": {
+      "id": "ionglitch",
+      "name": "ionglitch",
+      "hometown": "South Florida, FL",
+      "isLocal": true,
+      "genres": [
+        "hip-hop",
+        "electronic"
+      ],
+      "soundsLike": "Cloud rap with glitchy, experimental production and rapid-fire delivery",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=LL5WC-lXtI0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/LL5WC-lXtI0",
+        "platform": "youtube",
+        "title": "ionglitch - its ionglitch (Official Music Video)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=LL5WC-lXtI0",
+        "https://events.musicofourdesire.com/artist/ionglitch",
+        "https://www.instagram.com/leftlanelabel"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "el-padre": {
+      "id": "el-padre",
+      "name": "El Padre",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "latin"
+      ],
+      "soundsLike": null,
+      "video": null,
+      "identity": "none",
+      "sourceUrls": [],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "bebeshito": {
+      "id": "bebeshito",
+      "name": "Bebeshito",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "reggaeton",
+        "cuban"
+      ],
+      "soundsLike": "Cuban reparto reggaeton with catchy party hooks and street-style lyrics",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=PBbBUfhAyvw",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/PBbBUfhAyvw",
+        "platform": "youtube",
+        "title": "BEBESHITO - TACTO QUE LLEGÓ EL REPARTO 🇨🇺 Live Miami 22 Caminos Tour (Video by Ian Padron) #Repaton"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=PBbBUfhAyvw",
+        "https://www.billboard.com/espanol/musica/bebeshito-reparto-cubano-artista-latino-ascenso-julio-2025-1236034096",
+        "https://www.billboard.com/music/latin/bebeshito-cuba-reparto-bad-bunny-el-taiger-cafecito-con-1236347538",
+        "https://www.cubanfamous.com/en/bebeshito-nearly-sells-out-kaseya-center-december-26-2026"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "yacht-lava": {
+      "id": "yacht-lava",
+      "name": "Yacht Lava",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "rock",
+        "pop"
+      ],
+      "soundsLike": "Yacht rock soft-rock hits of the late 1970s and early 1980s, played live",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=MQqmr1fXSW0",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/MQqmr1fXSW0",
+        "platform": "youtube",
+        "title": "Yacht Lava: Yacht Rock & Beyond"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=MQqmr1fXSW0",
+        "https://revelryfla.com/yacht-rock-pompano-beach",
+        "https://revelryfla.com/events/yacht-rock-jam-sessions-with-yacht-lava",
+        "https://www.guanabanas.com/events/yacht-lava",
+        "https://www.eventbrite.com/e/free-live-music-yacht-lava-tickets-1988092890353"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "dee-montero": {
+      "id": "dee-montero",
+      "name": "Dee Montero",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Melodic, atmospheric house with emotive club builds",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=bjB-bBUfNoY",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/bjB-bBUfNoY",
+        "platform": "youtube",
+        "title": "Dee Montero - Live at Do Not Sit On The Furniture, Miami (NYE 2025)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=bjB-bBUfNoY",
+        "https://www.miamiandbeaches.com/event/dee-montero/38161",
+        "https://dice.fm/event/mxw78k-dee-montero-26th-dec-do-not-sit-on-the-furniture-miami-beach-tickets",
+        "https://soundcloud.com/purifiedrec/dee-montero-aquila"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "avello": {
+      "id": "avello",
+      "name": "AVELLO",
+      "hometown": "Orlando, FL",
+      "isLocal": false,
+      "genres": [
+        "electronic"
+      ],
+      "soundsLike": "Future bass and trap-leaning bass music with heavy drops",
+      "video": {
+        "url": "https://soundcloud.com/avello_music/better-off-alone",
+        "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Favello_music%2Fbetter-off-alone&auto_play=false&visual=true",
+        "platform": "soundcloud",
+        "title": "Listen to BETTER OFF ALONE by AVELLO in Future Bass & Heaven Trap ✨ playlist online for free on SoundCloud"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://soundcloud.com/avello_music/better-off-alone",
+        "https://technobeatscloud.com/en/events/event/avello-kemistry-nightclub-2026-12-26",
+        "https://www.insomniac.com/music/artists/avello"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "nic-fanciulli": {
+      "id": "nic-fanciulli",
+      "name": "Nic Fanciulli",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "house",
+        "electronic"
+      ],
+      "soundsLike": "Rolling tech house and house DJ sets with Latin-tinged club anthems",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=k4ReV-qmX1A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/k4ReV-qmX1A",
+        "platform": "youtube",
+        "title": "Nic Fanciulli | Live from the Ditch at Defected Malta | Rolling Tech House ..."
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=k4ReV-qmX1A",
+        "https://www.bandsintown.com/e/1040806607-nic-fanciulli-at-club-space?came_from=253",
+        "https://www.miaminewtimes.com/music/things-to-do-in-miami-nic-fanciulli-at-club-space-december-6-2019-11320812",
+        "https://en.wikipedia.org/wiki/Nic_Fanciulli",
+        "https://www.ravejungle.com/2023/11/16/nic-fanciulli-calussa-vente-defected-records"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "rey-rodriguez": {
+      "id": "rey-rodriguez",
+      "name": "Rey Rodríguez",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "latin",
+        "blues",
+        "rock",
+        "cuban"
+      ],
+      "soundsLike": "Cuban roots fused with blues grit and rock 'n' roll guitar",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=xz_jL5Va1zk",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/xz_jL5Va1zk",
+        "platform": "youtube",
+        "title": "Rey Rodriguez \"El Raccoon\" (Official Music Video)"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=xz_jL5Va1zk",
+        "https://miamibookfair.com/event/rey-rodriguez-2",
+        "https://www.reyrodriguezmusic.com",
+        "https://www.facebook.com/reyrodriguezreal",
+        "https://open.spotify.com/artist/5usPnfd0f4KgYmQ25ewqk5"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "sara-landry": {
+      "id": "sara-landry",
+      "name": "Sara Landry",
+      "hometown": "Austin, TX",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "soundsLike": "Relentless hard techno with industrial energy and dark synth textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=My2FRhK63ks",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/My2FRhK63ks",
+        "platform": "youtube",
+        "title": "Sara Landry DJ set - ReConnect: Hard Techno | ‪@beatport‬ Live"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=My2FRhK63ks",
+        "https://www.miamiandbeaches.com/event/sara-landry-tta/43986",
+        "https://exronmusic.com/2025/06/30/sara-landry-delivered-the-longest-streamed-set-in-the-history-of-club-space",
+        "https://soundcloud.com/fourfourmagazine/four-four-premiere-sara-landry-incoming-hekate",
+        "https://www.miaminewtimes.com/music/sara-landry-interview-from-delivery-driver-to-techno-queen-22677352"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "m-ensemble": {
+      "id": "m-ensemble",
+      "name": "M Ensemble",
+      "hometown": "Miami, FL",
+      "isLocal": true,
+      "genres": [
+        "other"
+      ],
+      "soundsLike": "Live theater productions with African American stories and themes",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=-pSlki90V24",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/-pSlki90V24",
+        "platform": "youtube",
+        "title": "M Ensemble Presents Searching for Willie Lynch Written ..."
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=-pSlki90V24",
+        "https://en.wikipedia.org/wiki/M_Ensemble_Company",
+        "https://tavily.com/knowledge/company/xnE0YEowr2hp",
+        "https://themensemble.com"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "tiesto": {
+      "id": "tiesto",
+      "name": "Tiësto",
+      "hometown": null,
+      "isLocal": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Festival-scale electronic DJ sets blending house, trance and big-room energy",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=2X6bc-7DsVU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/2X6bc-7DsVU",
+        "platform": "youtube",
+        "title": "Tiësto - Live @ Ultra Music Festival Miami 2017"
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=2X6bc-7DsVU",
+        "https://soundcloud.com/rigurlarus/tiesto-live-we-belong-here",
+        "https://www.viberate.com/artist/tiesto-008"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
+    },
+    "polo-and-pan": {
+      "id": "polo-and-pan",
+      "name": "Polo & Pan",
+      "hometown": "Paris, France",
+      "isLocal": false,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "soundsLike": "Electronic duo with live house and disco-leaning sets and dreamy, layered textures",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=cu4Q0bvDNP8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/cu4Q0bvDNP8",
+        "platform": "youtube",
+        "title": "POLO & PAN — Summer Is Almost Over (Coachella 2025 ..."
+      },
+      "identity": "confirmed",
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=cu4Q0bvDNP8",
+        "https://nightout.com/events/v/polo-and-pan-club-space-at-the-ground-miami-miami-2026-12-29/tickets",
+        "https://www.songkick.com/artists/8544689-polo-and-pan/calendar",
+        "https://concerts.hypebot.com/artist/p/8796810-polo-pan",
+        "https://www.youtube.com/watch?v=1jsTrW9bLk4"
+      ],
+      "checkedAt": "2026-12-16T19:58:48.255Z"
     }
   }
 }

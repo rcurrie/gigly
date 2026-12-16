@@ -1,957 +1,7 @@
 {
   "metro": "miami",
-  "generatedAt": "2026-12-12T21:09:53.398Z",
+  "generatedAt": "2026-12-16T19:58:48.253Z",
   "events": [
-    {
-      "id": "yuletide-carolers-galleria-fort-lauderdale-2026-12-12",
-      "artist": "Yuletide Carolers",
-      "artistId": "yuletide-carolers",
-      "title": "Holiday Music Showcase at Galleria Fort Lauderdale",
-      "venue": "Galleria Fort Lauderdale",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "genres": [
-        "other"
-      ],
-      "moods": [
-        "family-friendly"
-      ],
-      "priceText": "Free",
-      "priceMin": 0,
-      "isFree": true,
-      "ticketUrl": null,
-      "sourceUrl": "https://floridatimesdaily.com/things-to-do-in-fort-lauderdale-this-weekend-december-11-13-2026",
-      "sourceName": "floridatimesdaily.com",
-      "buzz": 0
-    },
-    {
-      "id": "women-of-worship-legacy-2026-12-12",
-      "artist": "Women of Worship",
-      "artistId": "women-of-worship",
-      "title": "Women of Worship 1 year Anniversary!",
-      "venue": "LEGACY",
-      "neighborhood": null,
-      "date": "2026-12-12",
-      "time": "18:00",
-      "genres": [
-        "other"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "candlelight-tribute-to-adele-miami-scottish-rite-2026-12-12",
-      "artist": "Candlelight: Tribute to Adele",
-      "artistId": "candlelight-tribute-to-adele",
-      "title": null,
-      "venue": "Miami Scottish Rite",
-      "neighborhood": null,
-      "date": "2026-12-12",
-      "time": "18:30",
-      "genres": [
-        "pop",
-        "classical"
-      ],
-      "moods": [
-        "intimate"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "sounds-of-christmas-a-south-florida-gospel-celebration-adrienne-arsht-center-for-the-performing-arts-2026-12-12",
-      "artist": "Sounds of Christmas: A South Florida Gospel Celebration",
-      "artistId": "sounds-of-christmas-a-south-florida-gospel-celebration",
-      "title": null,
-      "venue": "Adrienne Arsht Center for the Performing Arts",
-      "neighborhood": "Downtown",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "genres": [
-        "other"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "asylum-booking-at-churchill-s-pub-churchill-s-pub-2026-12-12",
-      "artist": "Asylum Booking At Churchill's Pub",
-      "artistId": "asylum-booking-at-churchill-s-pub",
-      "title": null,
-      "venue": "Churchill's Pub",
-      "neighborhood": "Little Haiti",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "genres": [
-        "hardcore"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://shotgun.live/events/asylum-booking-at-churchill-s-pub?utm_medium=widget&utm_term=html_widget",
-      "sourceUrl": "https://www.churchillspub.com",
-      "sourceName": "Churchill's Pub",
-      "buzz": 0
-    },
-    {
-      "id": "zandu-crazy-vinyl-record-2026-12-12",
-      "artist": "Zandú",
-      "artistId": "zandu",
-      "title": "Crazy Vinyl Record - B Sides: Vol 6: Zandú, Pau Mueller",
-      "venue": "Crazy Vinyl Record",
-      "neighborhood": null,
-      "date": "2026-12-12",
-      "time": "19:00",
-      "genres": [
-        "latin"
-      ],
-      "moods": [],
-      "priceText": "USD 19",
-      "priceMin": 19,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "sabaton-ftl-war-memorial-2026-12-12",
-      "artist": "Sabaton",
-      "artistId": "sabaton",
-      "title": "Sabaton with Pop Evil, Wings of Steel",
-      "venue": "FTL War Memorial",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "genres": [
-        "metal"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": "From $69",
-      "priceMin": 69,
-      "isFree": false,
-      "ticketUrl": "https://fortlauderdaleconcerts.com/buy/sabaton-in-fort-lauderdale-tickets-dec-12-2026",
-      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
-      "sourceName": "Partiful Miami live music",
-      "buzz": 3
-    },
-    {
-      "id": "new-world-symphony-new-world-center-2026-12-12",
-      "artist": "New World Symphony",
-      "artistId": "new-world-symphony",
-      "title": "Denève: Brahms 3: New World Symphony, Time for Three",
-      "venue": "New World Center",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-12",
-      "time": "19:30",
-      "genres": [
-        "classical"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.miamilivingmagazine.com/post/new-world-symphony-announces-december-2026-miami-concerts-and-gift-guide",
-      "sourceName": "miamilivingmagazine.com",
-      "buzz": 0
-    },
-    {
-      "id": "50-cent-e11even-miami-2026-12-12",
-      "artist": "50 Cent",
-      "artistId": "50-cent",
-      "title": "50 Cent | Live Concert Party | E11EVEN Miami",
-      "venue": "E11EVEN Miami",
-      "neighborhood": "Downtown",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 1
-    },
-    {
-      "id": "havasi-hard-rock-live-2026-12-12",
-      "artist": "HAVASI",
-      "artistId": "havasi",
-      "title": "HAVASI SYMPHONIC: Journey of Wonders: Finding the Holiday Spirit",
-      "venue": "Hard Rock Live",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "genres": [
-        "classical",
-        "pop"
-      ],
-      "moods": [],
-      "priceText": "Official ticket categories start at $82.50",
-      "priceMin": 82.5,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
-      "buzz": 1
-    },
-    {
-      "id": "dj-icey-kemistry-2026-12-12",
-      "artist": "DJ Icey",
-      "artistId": "dj-icey",
-      "title": "Candyland 30th Anniversary: DJ Icey, Danny Daze, Dillinja, DB Cooper, Merlyn, DBJ, G Funk, Danny Bled, Soltek, Engineer",
-      "venue": "Kemistry",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": "fromUS$26.45",
-      "priceMin": 26.45,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://technobeatscloud.com/en/events/genres/techno/december-2026/united-states/miami",
-      "sourceName": "technobeatscloud.com",
-      "buzz": 0
-    },
-    {
-      "id": "jeff-d-band-tarpon-river-brewing-2026-12-12",
-      "artist": "Jeff D Band",
-      "artistId": "jeff-d-band",
-      "title": "FREE Live Music | Jeff D Band",
-      "venue": "Tarpon River Brewing",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "genres": [
-        "country",
-        "rock"
-      ],
-      "moods": [
-        "chill"
-      ],
-      "priceText": "FREE",
-      "priceMin": 0,
-      "isFree": true,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.tarponriverbrewing.com/events",
-      "sourceName": "Tarpon River Brewing",
-      "buzz": 0
-    },
-    {
-      "id": "sullivan-king-daer-dayclub-2026-12-12",
-      "artist": "Sullivan King",
-      "artistId": "sullivan-king",
-      "title": null,
-      "venue": "DAER Dayclub",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": "22:00",
-      "genres": [
-        "electronic"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
-      "sourceName": "Partiful Miami live music",
-      "buzz": 0
-    },
-    {
-      "id": "roderic-do-not-sit-on-the-furniture-2026-12-12",
-      "artist": "Roderic",
-      "artistId": "roderic",
-      "title": null,
-      "venue": "Do Not Sit On The Furniture",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-12",
-      "time": "22:00",
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": "From$18.19",
-      "priceMin": 18.19,
-      "isFree": false,
-      "ticketUrl": "https://link.dice.fm/X29bb2d99640?pid=5abc751c",
-      "sourceUrl": "https://www.donotsitonthefurniture.com",
-      "sourceName": "Do Not Sit On The Furniture",
-      "buzz": 0
-    },
-    {
-      "id": "green-velvet-sable-2026-12-12",
-      "artist": "Green Velvet",
-      "artistId": "green-velvet",
-      "title": "Green Velvet with Justin Martin",
-      "venue": "Sable",
-      "neighborhood": null,
-      "date": "2026-12-12",
-      "time": "22:00",
-      "genres": [
-        "electronic"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
-      "sourceName": "Partiful Miami live music",
-      "buzz": 0
-    },
-    {
-      "id": "satoshi-tomiie-unknown-venue-2026-12-12",
-      "artist": "Satoshi Tomiie",
-      "artistId": "satoshi-tomiie",
-      "title": "Satoshie Tomiie: Satoshi Tomiie, Amo, Daizy",
-      "venue": "Unknown Venue",
-      "neighborhood": null,
-      "date": "2026-12-12",
-      "time": "22:00",
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://technobeatscloud.com/en/events/genres/techno/december-2026/united-states/miami",
-      "sourceName": "technobeatscloud.com",
-      "buzz": 0
-    },
-    {
-      "id": "my-friend-misty-floyd-2026-12-12",
-      "artist": "My Friend Misty",
-      "artistId": "my-friend-misty",
-      "title": "My Friend Misty x OTHERWORLD present: Sagittarius Soiree",
-      "venue": "Floyd",
-      "neighborhood": "Other",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "genres": [
-        "electronic"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": "fromUS$14.99",
-      "priceMin": 14.99,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://technobeatscloud.com/en/events/genres/techno/december-2026/united-states/miami",
-      "sourceName": "technobeatscloud.com",
-      "buzz": 0
-    },
-    {
-      "id": "sonny-fodera-liv-2026-12-12",
-      "artist": "Sonny Fodera",
-      "artistId": "sonny-fodera",
-      "title": null,
-      "venue": "LIV",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.sflcoolevents.com/blog",
-      "sourceName": "SFL Cool Events",
-      "buzz": 1
-    },
-    {
-      "id": "the-ball-and-chain-trio-ball-and-chain-2026-12-12",
-      "artist": "The Ball & Chain Trio",
-      "artistId": "the-ball-and-chain-trio",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/The-Ball-%26-Chain-Trio?eid=EVE-P0DFY9",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "la-pachanga-ball-and-chain-2026-12-12",
-      "artist": "La Pachanga",
-      "artistId": "la-pachanga",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/La-Pachanga?eid=EVE-B9R0UU",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "vienna-light-orchestra-broward-center-for-the-performing-arts-2026-12-12",
-      "artist": "Vienna Light Orchestra",
-      "artistId": "vienna-light-orchestra",
-      "title": "Vienna Light Orchestra Christmas Tour 2026",
-      "venue": "Broward Center for the Performing Arts",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "classical"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.myguidemiami.com/events/concerts/december-2026",
-      "sourceName": "myguidemiami.com",
-      "buzz": 0
-    },
-    {
-      "id": "max-styler-club-space-2026-12-12",
-      "artist": "Max Styler",
-      "artistId": "max-styler",
-      "title": "Max Styler with Emanuel Satie",
-      "venue": "Club Space",
-      "neighborhood": "Downtown",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.clubspace.com/shows",
-      "sourceName": "Club Space",
-      "buzz": 0
-    },
-    {
-      "id": "mareux-club-space-2026-12-12",
-      "artist": "Mareux",
-      "artistId": "mareux",
-      "title": "Sagittarius Soirée: Mareux, Curses",
-      "venue": "Club Space",
-      "neighborhood": "Downtown",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "electronic",
-        "techno"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.clubspace.com/shows",
-      "sourceName": "Club Space",
-      "buzz": 0
-    },
-    {
-      "id": "my-friend-misty-x-otherworld-club-space-2026-12-12",
-      "artist": "My Friend Misty x OTHERWORLD",
-      "artistId": "my-friend-misty-x-otherworld",
-      "title": "Sagittarius Soiree",
-      "venue": "Club Space",
-      "neighborhood": "Downtown",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "electronic"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.clubspace.com/shows",
-      "sourceName": "Club Space",
-      "buzz": 0
-    },
-    {
-      "id": "three-dog-night-ftl-war-memorial-auditorium-2026-12-12",
-      "artist": "Three Dog Night",
-      "artistId": "three-dog-night",
-      "title": null,
-      "venue": "FTL War Memorial Auditorium",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "rock",
-        "pop"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://fortlauderdaleconcerts.com/buy/three-dog-night-in-fort-lauderdale-tickets-dec-12-2026",
-      "sourceUrl": "https://fortlauderdaleconcerts.com/december",
-      "sourceName": "Fort Lauderdale Concerts",
-      "buzz": 0
-    },
-    {
-      "id": "pop-evil-ftl-war-memorial-auditorium-2026-12-12",
-      "artist": "Pop Evil",
-      "artistId": "pop-evil",
-      "title": null,
-      "venue": "FTL War Memorial Auditorium",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-12",
-      "time": null,
-      "genres": [
-        "rock"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://fortlauderdaleconcerts.com/buy/sabaton-in-fort-lauderdale-tickets-dec-12-2026",
-      "sourceUrl": "https://fortlauderdaleconcerts.com/december",
-      "sourceName": "Fort Lauderdale Concerts",
-      "buzz": 0
-    },
-    {
-      "id": "new-world-symphony-new-world-center-2026-12-13",
-      "artist": "New World Symphony",
-      "artistId": "new-world-symphony",
-      "title": "Denève: Brahms 3: New World Symphony, Time for Three",
-      "venue": "New World Center",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "genres": [
-        "classical"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.miamilivingmagazine.com/post/new-world-symphony-announces-december-2026-miami-concerts-and-gift-guide",
-      "sourceName": "miamilivingmagazine.com",
-      "buzz": 0
-    },
-    {
-      "id": "hispanic-heritage-concert-a-year-end-celebration-deering-estate-2026-12-13",
-      "artist": "Hispanic Heritage Concert: A Year-End Celebration",
-      "artistId": "hispanic-heritage-concert-a-year-end-celebration",
-      "title": null,
-      "venue": "Deering Estate",
-      "neighborhood": "Other",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "genres": [
-        "latin"
-      ],
-      "moods": [
-        "outdoor"
-      ],
-      "priceText": "USD 36",
-      "priceMin": 36,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "eelke-kleijn-upside-2026-12-13",
-      "artist": "Eelke Kleijn",
-      "artistId": "eelke-kleijn",
-      "title": "SUNDANCE",
-      "venue": "Upside",
-      "neighborhood": null,
-      "date": "2026-12-13",
-      "time": "18:00",
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": "USD 0 TO 20",
-      "priceMin": 0,
-      "isFree": true,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 0
-    },
-    {
-      "id": "kenny-g-au-rene-theater-at-the-broward-center-2026-12-13",
-      "artist": "Kenny G",
-      "artistId": "kenny-g",
-      "title": "The Miracles Holiday and Hits Tour",
-      "venue": "Au-Rene Theater at The Broward Center",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "genres": [
-        "jazz",
-        "pop"
-      ],
-      "moods": [
-        "date-night"
-      ],
-      "priceText": "Ticketed event; prices vary by seating.",
-      "priceMin": 58,
-      "isFree": false,
-      "ticketUrl": "https://www.browardcenter.org/events/detail/kenny-g-2026",
-      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
-      "sourceName": "Partiful Miami live music",
-      "buzz": 2
-    },
-    {
-      "id": "riot-sessions-churchill-s-pub-2026-12-13",
-      "artist": "Riot Sessions",
-      "artistId": "riot-sessions",
-      "title": null,
-      "venue": "Churchill's Pub",
-      "neighborhood": "Little Haiti",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "genres": [
-        "rock"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://shotgun.live/events/riot-sessions-dec-13?utm_medium=widget&utm_term=html_widget",
-      "sourceUrl": "https://www.churchillspub.com",
-      "sourceName": "Churchill's Pub",
-      "buzz": 0
-    },
-    {
-      "id": "jason-bonham-hard-rock-live-2026-12-13",
-      "artist": "Jason Bonham",
-      "artistId": "jason-bonham",
-      "title": "Jason Bonham's Led Zeppelin Evening",
-      "venue": "Hard Rock Live",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "genres": [
-        "rock"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": "From $72",
-      "priceMin": 72,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
-      "buzz": 1
-    },
-    {
-      "id": "ax-and-the-hatchetmen-zeyzey-miami-2026-12-13",
-      "artist": "Ax and the Hatchetmen",
-      "artistId": "ax-and-the-hatchetmen",
-      "title": null,
-      "venue": "ZeyZey Miami",
-      "neighborhood": "Other",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "genres": [
-        "indie",
-        "rock"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
-      "sourceName": "Partiful Miami live music",
-      "buzz": 1
-    },
-    {
-      "id": "matine-cubana-ball-and-chain-2026-12-13",
-      "artist": "Matine Cubana",
-      "artistId": "matine-cubana",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-13",
-      "time": null,
-      "genres": [
-        "cuban",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/Matine-Cubana?eid=EVE-3314T5",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "the-ball-and-chain-trio-ball-and-chain-2026-12-13",
-      "artist": "The Ball & Chain Trio",
-      "artistId": "the-ball-and-chain-trio",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-13",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/The-Ball-%26-Chain-Trio?eid=EVE-R8WZ60",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "salsero-sundays-ball-and-chain-2026-12-13",
-      "artist": "Salsero Sundays",
-      "artistId": "salsero-sundays",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-13",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/Salsero-Sundays?eid=EVE-Q7J22X",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "dalva-floyd-2026-12-13",
-      "artist": "Dalva",
-      "artistId": "dalva",
-      "title": "Thunderpony's Saloon presents All Night Royal Rumble",
-      "venue": "Floyd",
-      "neighborhood": "Downtown",
-      "date": "2026-12-13",
-      "time": null,
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://link.dice.fm/J9ac74e99d5f",
-      "sourceUrl": "https://floydmiami.com",
-      "sourceName": "Floyd",
-      "buzz": 0
-    },
-    {
-      "id": "kenny-g-ftl-war-memorial-auditorium-2026-12-13",
-      "artist": "Kenny G",
-      "artistId": "kenny-g",
-      "title": "Kenny G - The Miracles Holiday And Hits Tour",
-      "venue": "FTL War Memorial Auditorium",
-      "neighborhood": "Fort Lauderdale",
-      "date": "2026-12-13",
-      "time": null,
-      "genres": [
-        "jazz"
-      ],
-      "moods": [
-        "chill"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://fortlauderdaleconcerts.com/buy/kenny-g-in-fort-lauderdale-tickets-dec-13-2026",
-      "sourceUrl": "https://fortlauderdaleconcerts.com/december",
-      "sourceName": "Fort Lauderdale Concerts",
-      "buzz": 0
-    },
-    {
-      "id": "the-ball-and-chain-trio-ball-and-chain-2026-12-14",
-      "artist": "The Ball & Chain Trio",
-      "artistId": "the-ball-and-chain-trio",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-14",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/The-Ball-%26-Chain-Trio?eid=EVE-M1I7X5",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "tal-cohen-ball-and-chain-2026-12-14",
-      "artist": "Tal Cohen",
-      "artistId": "tal-cohen",
-      "title": "Live Jazz with Tal Cohen",
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-14",
-      "time": null,
-      "genres": [
-        "jazz"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/Live-Jazz-with-Tal-Cohen?eid=EVE-TJV2CG",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
-    {
-      "id": "mambo-monday-ball-and-chain-2026-12-14",
-      "artist": "Mambo Monday",
-      "artistId": "mambo-monday",
-      "title": null,
-      "venue": "Ball & Chain",
-      "neighborhood": "Little Havana",
-      "date": "2026-12-14",
-      "time": null,
-      "genres": [
-        "salsa",
-        "latin"
-      ],
-      "moods": [
-        "dance"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/Mambo-Monday?eid=EVE-662BFT",
-      "sourceUrl": "https://www.ballandchainmiami.com/events",
-      "sourceName": "Ball & Chain",
-      "buzz": 0
-    },
     {
       "id": "dr-zachary-bartholomew-dunns-josephine-hotel-2026-12-16",
       "artist": "Dr. Zachary Bartholomew",
@@ -970,7 +20,7 @@
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": "https://stayhappening.com/e/jazz-at-the-dunns-an-intimate-holiday-jazz-experience-featuring-dr-zachary-bartholomew-E2IT04N5RIK",
+      "ticketUrl": null,
       "sourceUrl": "https://stayhappening.com/miami--live-music",
       "sourceName": "Stay Happening",
       "buzz": 0
@@ -994,10 +44,10 @@
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": null,
+      "ticketUrl": "https://miamibeachbandshell.com/event/nicole-henry/",
       "sourceUrl": "https://miamibeachbandshell.com/events/",
       "sourceName": "Miami Beach Bandshell",
-      "buzz": 0
+      "buzz": 1
     },
     {
       "id": "the-french-horn-collective-drakes-2026-12-16",
@@ -1023,6 +73,27 @@
       "buzz": 0
     },
     {
+      "id": "the-soundtrack-of-your-summer-festival-james-l-knight-center-2026-12-16",
+      "artist": "The Soundtrack of Your Summer Festival",
+      "artistId": "the-soundtrack-of-your-summer-festival",
+      "title": null,
+      "venue": "James L. Knight Center",
+      "neighborhood": "Downtown",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "genres": [
+        "other"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://www.miaminewtimes.com/event/the-soundtrack-of-your-summer-festival-40559615/",
+      "sourceUrl": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+14+days",
+      "sourceName": "Miami New Times concert calendar",
+      "buzz": 0
+    },
+    {
       "id": "jodeci-the-fillmore-miami-beach-2026-12-16",
       "artist": "Jodeci",
       "artistId": "jodeci",
@@ -1032,8 +103,7 @@
       "date": "2026-12-16",
       "time": "20:00",
       "genres": [
-        "r&b",
-        "hip-hop"
+        "r&b"
       ],
       "moods": [],
       "priceText": "From $83 (SeatGeek)",
@@ -1042,12 +112,12 @@
       "ticketUrl": "https://www.ticketmaster.com/jodeci-35th-anniversary-tour-of-forever-miami-beach-florida-12-16-2026/event/0D0064F5FAACB717?preferredOfferProvider=LN",
       "sourceUrl": "https://www.fillmoremb.com/shows",
       "sourceName": "The Fillmore Miami Beach",
-      "buzz": 2
+      "buzz": 1
     },
     {
-      "id": "jessy-do-not-sit-on-the-furniture-2026-12-16",
-      "artist": "Jessy",
-      "artistId": "jessy",
+      "id": "jessy-and-friends-do-not-sit-on-the-furniture-2026-12-16",
+      "artist": "Jessy & Friends",
+      "artistId": "jessy-and-friends",
       "title": null,
       "venue": "Do Not Sit On The Furniture",
       "neighborhood": "Miami Beach",
@@ -1058,8 +128,8 @@
         "house"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": "From Free",
       "priceMin": 0,
@@ -1073,17 +143,13 @@
       "id": "wynwood-music-series-panther-coffee-2026-12-17",
       "artist": "Wynwood Music Series",
       "artistId": "wynwood-music-series",
-      "title": null,
+      "title": "Wynwood Music Series at Panther Coffee",
       "venue": "Panther Coffee",
       "neighborhood": "Wynwood",
       "date": "2026-12-17",
       "time": "16:00",
-      "genres": [
-        "other"
-      ],
-      "moods": [
-        "outdoor"
-      ],
+      "genres": [],
+      "moods": [],
       "priceText": null,
       "priceMin": null,
       "isFree": false,
@@ -1096,7 +162,7 @@
       "id": "the-jazz-room-miami-palapa-at-upper-buena-vista-2026-12-17",
       "artist": "The Jazz Room Miami",
       "artistId": "the-jazz-room-miami",
-      "title": null,
+      "title": "The Jazz Room Miami: A Holiday Special",
       "venue": "Palapa at Upper Buena Vista",
       "neighborhood": "Other",
       "date": "2026-12-17",
@@ -1110,22 +176,23 @@
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": "https://stayhappening.com/e/the-jazz-room-miami-a-holiday-special-tickets-E2IT0339ESW",
+      "ticketUrl": null,
       "sourceUrl": "https://stayhappening.com/miami--live-music",
       "sourceName": "Stay Happening",
       "buzz": 0
     },
     {
-      "id": "rubixx-intercontinental-miami-2026-12-17",
+      "id": "rubixx-intercontinental-miami-an-ihg-hotel-2026-12-17",
       "artist": "Rubixx",
       "artistId": "rubixx",
-      "title": "ICON LIVE- Rock the Holidays with Rubixx",
-      "venue": "InterContinental Miami",
+      "title": "ICON LIVE- Rock the Holidays",
+      "venue": "InterContinental Miami, an IHG Hotel",
       "neighborhood": "Downtown",
       "date": "2026-12-17",
       "time": "19:00",
       "genres": [
-        "rock"
+        "rock",
+        "pop"
       ],
       "moods": [],
       "priceText": "FREE",
@@ -1142,7 +209,7 @@
       "artistId": "church-of-the-epiphany-adult-choir",
       "title": "Free Christmas Concert: O Holy Night: Church of the Epiphany Adult Choir, The Lourdes Singers",
       "venue": "Church of the Epiphany",
-      "neighborhood": "Other",
+      "neighborhood": null,
       "date": "2026-12-17",
       "time": "19:30",
       "genres": [
@@ -1161,34 +228,34 @@
       "id": "the-expanding-man-aventura-arts-and-cultural-center-2026-12-17",
       "artist": "The Expanding Man",
       "artistId": "the-expanding-man",
-      "title": null,
+      "title": "A Tribute to Steely Dan",
       "venue": "Aventura Arts & Cultural Center",
       "neighborhood": "Other",
       "date": "2026-12-17",
       "time": "20:00",
       "genres": [
-        "other"
+        "rock"
       ],
       "moods": [],
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": null,
+      "ticketUrl": "https://www.browardcenter.org/events/venue/aventura-arts-cultural-center",
       "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
       "sourceName": "ticketmaster.com",
-      "buzz": 0
+      "buzz": 1
     },
     {
       "id": "tommy-anthony-neme-gastro-bar-2026-12-17",
       "artist": "Tommy Anthony",
       "artistId": "tommy-anthony",
-      "title": "ACOUSTIX: Live at Neme Miami!: Tommy Anthony, Fernando Perdomo",
+      "title": "ACOUSTIX: Tommy Anthony, Fernando Perdomo",
       "venue": "Neme Gastro Bar",
       "neighborhood": null,
       "date": "2026-12-17",
       "time": "20:00",
       "genres": [
-        "folk",
+        "rock",
         "latin"
       ],
       "moods": [
@@ -1217,36 +284,12 @@
       "moods": [
         "dance"
       ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
+      "priceText": "free",
+      "priceMin": 0,
+      "isFree": true,
       "ticketUrl": null,
       "sourceUrl": "https://miamibeachbandshell.com/events/",
       "sourceName": "Miami Beach Bandshell",
-      "buzz": 0
-    },
-    {
-      "id": "trailer-as-33-churchill-s-pub-2026-12-17",
-      "artist": "Trailer As-33",
-      "artistId": "trailer-as-33",
-      "title": "Trailer As-33 Tour",
-      "venue": "Churchill's Pub",
-      "neighborhood": "Little Haiti",
-      "date": "2026-12-17",
-      "time": "21:00",
-      "genres": [
-        "metal",
-        "rock"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://shotgun.live/events/trailer-as-33-tour?utm_medium=widget&utm_term=html_widget",
-      "sourceUrl": "https://www.churchillspub.com",
-      "sourceName": "Churchill's Pub",
       "buzz": 0
     },
     {
@@ -1263,8 +306,8 @@
         "house"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": "From Free",
       "priceMin": 0,
@@ -1299,26 +342,48 @@
       "buzz": 0
     },
     {
-      "id": "candlelight-christmas-movie-soundtracks-trinity-episcopal-cathedral-2026-12-18",
-      "artist": "Candlelight: Christmas Movie Soundtracks",
-      "artistId": "candlelight-christmas-movie-soundtracks",
-      "title": null,
-      "venue": "Trinity Episcopal Cathedral",
-      "neighborhood": null,
-      "date": "2026-12-18",
-      "time": "18:15",
+      "id": "mr-pauer-miami-beach-bandshell-2026-12-17",
+      "artist": "Mr. Pauer",
+      "artistId": "mr-pauer",
+      "title": "North Beach Social",
+      "venue": "Miami Beach Bandshell",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-17",
+      "time": null,
       "genres": [
-        "classical"
+        "electronic"
       ],
       "moods": [
-        "intimate"
+        "outdoor"
       ],
-      "priceText": "USD 36 TO 75",
-      "priceMin": 36,
+      "priceText": null,
+      "priceMin": null,
       "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
+      "ticketUrl": "https://miamibeachbandshell.com/events/month/2026-12/",
+      "sourceUrl": "https://www.sodacitizen.com/miami-events-december-2026",
+      "sourceName": "sodacitizen.com",
+      "buzz": 0
+    },
+    {
+      "id": "yung-bleu-zeyzey-2026-12-17",
+      "artist": "Yung Bleu",
+      "artistId": "yung-bleu",
+      "title": null,
+      "venue": "ZeyZey",
+      "neighborhood": "Other",
+      "date": "2026-12-17",
+      "time": null,
+      "genres": [
+        "hip-hop",
+        "r&b"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://calendar.zeyzeymiami.com/",
+      "sourceUrl": "https://www.sodacitizen.com/miami-events-december-2026",
+      "sourceName": "sodacitizen.com",
       "buzz": 0
     },
     {
@@ -1332,42 +397,18 @@
       "time": "19:00",
       "genres": [
         "rock",
-        "pop",
-        "classical"
+        "classical",
+        "pop"
       ],
       "moods": [
         "loud"
       ],
-      "priceText": "TSO ticketed via SeatGeek — check the listing",
+      "priceText": "From $59 (SeatGeek, fees included)",
       "priceMin": 59,
       "isFree": false,
       "ticketUrl": null,
-      "sourceUrl": "https://www.sflcoolevents.com/blog",
-      "sourceName": "SFL Cool Events",
-      "buzz": 0
-    },
-    {
-      "id": "silver-angel-churchill-s-pub-2026-12-18",
-      "artist": "Silver Angel",
-      "artistId": "silver-angel",
-      "title": "Silver Angel Album Release Show",
-      "venue": "Churchill's Pub",
-      "neighborhood": "Little Haiti",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "genres": [
-        "rock",
-        "indie"
-      ],
-      "moods": [
-        "loud"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://shotgun.live/events/silver-angel-album-release-show?utm_medium=widget&utm_term=html_widget",
-      "sourceUrl": "https://www.churchillspub.com",
-      "sourceName": "Churchill's Pub",
+      "sourceUrl": "https://www.sflcoolevents.com/blog/miami-concerts-this-week-december-13-19-2026",
+      "sourceName": "sflcoolevents.com",
       "buzz": 0
     },
     {
@@ -1376,27 +417,28 @@
       "artistId": "house-of-heavy",
       "title": "House of Heavy in Miami",
       "venue": "Lincoln's Beard",
-      "neighborhood": null,
+      "neighborhood": "Other",
       "date": "2026-12-18",
       "time": "20:00",
       "genres": [
-        "rock",
-        "metal"
+        "metal",
+        "rock"
       ],
       "moods": [
+        "loud",
         "dance"
       ],
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": "https://www.ticketweb.com/event/house-of-heavy-in-miami-lincolns-beard-tickets/14320854",
+      "ticketUrl": "https://ticketmaster.evyy.net/c/7892011/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fhouse-of-heavy-in-miami-lincolns-beard-tickets%2F14320854&utm_medium=affiliate",
       "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
       "sourceName": "ticketmaster.com",
-      "buzz": 1
+      "buzz": 2
     },
     {
       "id": "smerks-and-the-night-mares-tarpon-river-brewing-2026-12-18",
-      "artist": "Smerks and the Night Mares",
+      "artist": "Smerks and The Night Mares",
       "artistId": "smerks-and-the-night-mares",
       "title": "FREE Live Music",
       "venue": "Tarpon River Brewing",
@@ -1407,39 +449,13 @@
         "folk",
         "r&b"
       ],
-      "moods": [
-        "chill"
-      ],
-      "priceText": "FREE",
+      "moods": [],
+      "priceText": "Free Event",
       "priceMin": 0,
       "isFree": true,
       "ticketUrl": null,
       "sourceUrl": "https://www.tarponriverbrewing.com/events",
       "sourceName": "Tarpon River Brewing",
-      "buzz": 0
-    },
-    {
-      "id": "lo-mejor-de-mana-tributo-en-vivo-magic-13-brewing-2026-12-18",
-      "artist": "LO MEJOR DE MANÁ - TRIBUTO EN VIVO",
-      "artistId": "lo-mejor-de-mana-tributo-en-vivo",
-      "title": null,
-      "venue": "MAGIC 13 BREWING",
-      "neighborhood": null,
-      "date": "2026-12-18",
-      "time": "21:00",
-      "genres": [
-        "latin",
-        "rock"
-      ],
-      "moods": [
-        "late-night"
-      ],
-      "priceText": "USD 31 TO 59",
-      "priceMin": 31,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
       "buzz": 0
     },
     {
@@ -1455,45 +471,21 @@
         "pop"
       ],
       "moods": [
-        "dance"
+        "late-night"
       ],
       "priceText": "$23 // $29 // $35.25",
       "priceMin": 23,
       "isFree": false,
-      "ticketUrl": null,
+      "ticketUrl": "https://www.ticketmaster.com/event/0D00654DF166D7C7",
       "sourceUrl": "https://www.jointherevolution.net/concerts",
       "sourceName": "Revolution Live",
-      "buzz": 0
-    },
-    {
-      "id": "fiiin-aire-miami-2026-12-18",
-      "artist": "Fiiin",
-      "artistId": "fiiin",
-      "title": "Misifu by Fiiin",
-      "venue": "AIRE Miami",
-      "neighborhood": null,
-      "date": "2026-12-18",
-      "time": "22:00",
-      "genres": [
-        "electronic"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
       "buzz": 0
     },
     {
       "id": "pippi-ciez-do-not-sit-on-the-furniture-2026-12-18",
       "artist": "Pippi Ciez",
       "artistId": "pippi-ciez",
-      "title": null,
+      "title": "All Day I Dream",
       "venue": "Do Not Sit On The Furniture",
       "neighborhood": "Miami Beach",
       "date": "2026-12-18",
@@ -1503,8 +495,8 @@
         "house"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": "From$18.19",
       "priceMin": 18.19,
@@ -1518,7 +510,7 @@
       "id": "the-resistance-kemistry-2026-12-18",
       "artist": "THE RESISTANCE",
       "artistId": "the-resistance",
-      "title": "THE RESISTANCE with Automhate",
+      "title": "THE RESISTANCE | Live @ Kemistry, Fort Lauderdale: THE RESISTANCE, Automhate",
       "venue": "Kemistry",
       "neighborhood": "Fort Lauderdale",
       "date": "2026-12-18",
@@ -1527,8 +519,8 @@
         "electronic"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": null,
       "priceMin": null,
@@ -1548,8 +540,7 @@
       "date": "2026-12-18",
       "time": "23:00",
       "genres": [
-        "electronic",
-        "house"
+        "electronic"
       ],
       "moods": [
         "dance",
@@ -1567,21 +558,20 @@
       "id": "kloud-studio-60-2026-12-18",
       "artist": "KLOUD",
       "artistId": "kloud",
-      "title": "KLOUD: KLOUD, DomnRob, Franky De Rey, CÛLTÛS VÎS, ADELO, HUNTER STEEL, IN6STINCT, BÄNDÏT, ZETTAFLARE, KRASH KAM",
+      "title": "KLOUD with DomnRob, Franky De Rey, CÛLTÛS VÎS, ADELO, HUNTER STEEL, IN6STINCT, BÄNDÏT, ZETTAFLARE, KRASH KAM",
       "venue": "Studio 60",
       "neighborhood": null,
       "date": "2026-12-18",
       "time": "23:00",
       "genres": [
-        "electronic",
         "techno"
       ],
       "moods": [
         "dance",
         "late-night"
       ],
-      "priceText": null,
-      "priceMin": null,
+      "priceText": "fromUS$25.53",
+      "priceMin": 25.53,
       "isFree": false,
       "ticketUrl": null,
       "sourceUrl": "https://technobeatscloud.com/en/events/genres/techno/december-2026/united-states/miami",
@@ -1589,70 +579,72 @@
       "buzz": 0
     },
     {
-      "id": "kinahau-floyd-2026-12-18",
-      "artist": "Kinahau",
-      "artistId": "kinahau",
-      "title": null,
-      "venue": "Floyd",
-      "neighborhood": "Downtown",
+      "id": "siobhan-cronin-euclid-folly-2026-12-18",
+      "artist": "Siobhán Cronin",
+      "artistId": "siobhan-cronin",
+      "title": "Live on Lincoln Road",
+      "venue": "Euclid Folly",
+      "neighborhood": "Miami Beach",
       "date": "2026-12-18",
       "time": null,
       "genres": [
-        "electronic"
+        "classical",
+        "rock"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "outdoor"
+      ],
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": "https://www.eventbrite.com/e/siobhan-cronin-live-on-lincoln-road-tickets-2005553193590",
+      "sourceUrl": "https://miamibeachdrive.com/live-on-lincoln-road-free-concerts",
+      "sourceName": "miamibeachdrive.com",
+      "buzz": 0
+    },
+    {
+      "id": "i-love-r-and-b-party-zeyzey-2026-12-18",
+      "artist": "I Love R&B Party",
+      "artistId": "i-love-r-and-b-party",
+      "title": null,
+      "venue": "ZeyZey",
+      "neighborhood": "Other",
+      "date": "2026-12-18",
+      "time": null,
+      "genres": [
+        "r&b"
+      ],
+      "moods": [
+        "dance"
       ],
       "priceText": null,
       "priceMin": null,
       "isFree": false,
-      "ticketUrl": "https://link.dice.fm/v9ab12fc1268",
-      "sourceUrl": "https://floydmiami.com",
-      "sourceName": "Floyd",
-      "buzz": 0
-    },
-    {
-      "id": "collins-quartet-pompeii-ballroom-eden-roc-miami-beach-2026-12-19",
-      "artist": "Collins Quartet",
-      "artistId": "collins-quartet",
-      "title": "Candlelight Christmas Concerts at Eden Roc Miami Beach",
-      "venue": "Pompeii Ballroom, Eden Roc Miami Beach",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-19",
-      "time": "16:00",
-      "genres": [
-        "classical"
-      ],
-      "moods": [
-        "intimate"
-      ],
-      "priceText": "From $42.12 including booking fee (zone prices up to $71.82)",
-      "priceMin": 42.12,
-      "isFree": false,
-      "ticketUrl": "https://feverup.com/m/502858?utm_source=rallytakesthetrain.com&utm_medium=referral&utm_campaign=christmas-events-2026&utm_content=candlelight-christmas-concerts-at-eden-roc-miami-beach-fl--event",
-      "sourceUrl": "https://www.rallytakesthetrain.com/christmas-events/candlelight-christmas-concerts-at-eden-roc-miami-beach-fl",
-      "sourceName": "rallytakesthetrain.com",
+      "ticketUrl": "https://calendar.zeyzeymiami.com/",
+      "sourceUrl": "https://www.sodacitizen.com/miami-events-december-2026",
+      "sourceName": "sodacitizen.com",
       "buzz": 0
     },
     {
       "id": "helen-55-lincoln-s-beard-2026-12-19",
       "artist": "Helen 55",
       "artistId": "helen-55",
-      "title": "Helen 55, Sana, and foureyes in Miami",
+      "title": "Helen 55 with Sana, foureyes",
       "venue": "Lincoln's Beard",
-      "neighborhood": null,
+      "neighborhood": "Other",
       "date": "2026-12-19",
       "time": "18:00",
-      "genres": [],
+      "genres": [
+        "indie"
+      ],
       "moods": [],
-      "priceText": null,
-      "priceMin": null,
+      "priceText": "$27.51 – $27.51",
+      "priceMin": 27.51,
       "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
-      "buzz": 0
+      "ticketUrl": "https://www.miaminewtimes.com/event/helen-55-sana-and-foureyes-in-miami-40593839/",
+      "sourceUrl": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+14+days",
+      "sourceName": "Miami New Times concert calendar",
+      "buzz": 1
     },
     {
       "id": "miami-beach-holiday-extravaganza-lummus-park-2026-12-19",
@@ -1679,52 +671,6 @@
       "buzz": 0
     },
     {
-      "id": "miami-beach-classical-music-festival-lummus-park-2026-12-19",
-      "artist": "Miami Beach Classical Music Festival",
-      "artistId": "miami-beach-classical-music-festival",
-      "title": null,
-      "venue": "Lummus Park",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-19",
-      "time": "18:15",
-      "genres": [
-        "classical"
-      ],
-      "moods": [
-        "outdoor"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.facebook.com/cityofmiamibeach/posts/join-the-city-of-miami-beach-for-a-special-holiday-extravaganza-with-drone-shows/1706706984837374",
-      "sourceName": "facebook.com",
-      "buzz": 0
-    },
-    {
-      "id": "the-french-horn-collective-euclid-oval-2026-12-19",
-      "artist": "The French Horn Collective",
-      "artistId": "the-french-horn-collective",
-      "title": "South Beach Jazz Festival",
-      "venue": "Euclid Oval",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "genres": [
-        "jazz"
-      ],
-      "moods": [
-        "outdoor"
-      ],
-      "priceText": "Free show",
-      "priceMin": 0,
-      "isFree": true,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.facebook.com/groups/357839617985801/posts/2667873590315714",
-      "sourceName": "facebook.com",
-      "buzz": 0
-    },
-    {
       "id": "dklimb-revolution-live-2026-12-19",
       "artist": "DKLIMB",
       "artistId": "dklimb",
@@ -1743,49 +689,28 @@
       "priceText": "$23 // $27",
       "priceMin": 23,
       "isFree": false,
-      "ticketUrl": null,
+      "ticketUrl": "https://www.ticketmaster.com/event/0D006556DE1EB82D",
       "sourceUrl": "https://www.jointherevolution.net/concerts",
       "sourceName": "Revolution Live",
-      "buzz": 0
-    },
-    {
-      "id": "buko-boys-churchill-s-pub-2026-12-19",
-      "artist": "Buko Boys",
-      "artistId": "buko-boys",
-      "title": "Buko Boys Floating Around Tour",
-      "venue": "Churchill's Pub",
-      "neighborhood": "Little Haiti",
-      "date": "2026-12-19",
-      "time": "19:30",
-      "genres": [
-        "pop",
-        "rock"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://shotgun.live/events/buko-boys-floating-around-tour-at-lincoln-s-beard-miami-fl?utm_medium=widget&utm_term=html_widget",
-      "sourceUrl": "https://www.churchillspub.com",
-      "sourceName": "Churchill's Pub",
       "buzz": 0
     },
     {
       "id": "matisyahu-miami-beach-bandshell-2026-12-19",
       "artist": "Matisyahu",
       "artistId": "matisyahu",
-      "title": "Festival of Lights",
+      "title": null,
       "venue": "Miami Beach Bandshell",
       "neighborhood": "Miami Beach",
       "date": "2026-12-19",
       "time": "19:30",
       "genres": [
-        "reggae"
+        "reggae",
+        "hip-hop"
       ],
       "moods": [
         "outdoor"
       ],
-      "priceText": null,
+      "priceText": "See the official event page for current tiers",
       "priceMin": null,
       "isFree": false,
       "ticketUrl": null,
@@ -1797,8 +722,8 @@
       "id": "new-world-symphony-soundscape-park-2026-12-19",
       "artist": "New World Symphony",
       "artistId": "new-world-symphony",
-      "title": "Wallcast Concert: Sounds of the Season",
-      "venue": "Soundscape Park",
+      "title": "WALLCAST Sounds of the Season: New World Symphony, Ziwei Ma",
+      "venue": "SoundScape Park",
       "neighborhood": "Miami Beach",
       "date": "2026-12-19",
       "time": "19:30",
@@ -1809,19 +734,19 @@
         "outdoor",
         "family-friendly"
       ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
       "ticketUrl": null,
-      "sourceUrl": "https://www.miaminewtimes.com/music/the-best-free-concerts-happening-in-miami-in-december-40601194",
-      "sourceName": "miaminewtimes.com",
-      "buzz": 0
+      "sourceUrl": "https://www.sflcoolevents.com/blog/south-florida-concerts-december-2026-late-december",
+      "sourceName": "sflcoolevents.com",
+      "buzz": 1
     },
     {
       "id": "matt-stone-and-the-tec-band-aventura-arts-and-cultural-center-2026-12-19",
       "artist": "Matt Stone & The TEC Band",
       "artistId": "matt-stone-and-the-tec-band",
-      "title": "\"ELVIS: In Person\" Starring Matt Stone & The TEC Band",
+      "title": "ELVIS: In Person",
       "venue": "Aventura Arts & Cultural Center",
       "neighborhood": "Other",
       "date": "2026-12-19",
@@ -1839,32 +764,11 @@
       "buzz": 0
     },
     {
-      "id": "matt-stone-aventura-arts-and-cultural-center-2026-12-19",
-      "artist": "Matt Stone",
-      "artistId": "matt-stone",
-      "title": "\"ELVIS: In Person\": Matt Stone, The TEC Band",
-      "venue": "Aventura Arts & Cultural Center",
-      "neighborhood": "Other",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "genres": [
-        "rock"
-      ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
-      "buzz": 0
-    },
-    {
-      "id": "david-bisbal-james-knight-center-2026-12-19",
+      "id": "david-bisbal-james-l-knight-center-2026-12-19",
       "artist": "David Bisbal",
       "artistId": "david-bisbal",
-      "title": "David Bisbal - Tour Eternos 2026",
-      "venue": "James Knight Center",
+      "title": "David Bisbal – Tour Eternos 2026",
+      "venue": "James L. Knight Center",
       "neighborhood": "Downtown",
       "date": "2026-12-19",
       "time": "20:00",
@@ -1872,29 +776,26 @@
         "latin",
         "pop"
       ],
-      "moods": [
-        "dance"
-      ],
+      "moods": [],
       "priceText": "From $68 (SeatGeek)",
       "priceMin": 68,
       "isFree": false,
-      "ticketUrl": "https://www.ticketmaster.com/event/0D0064BCAAC719A6",
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
-      "buzz": 4
+      "ticketUrl": "https://www.miaminewtimes.com/event/david-bisbal-tour-eternos-2026-40559608/",
+      "sourceUrl": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+14+days",
+      "sourceName": "Miami New Times concert calendar",
+      "buzz": 2
     },
     {
-      "id": "dj-icey-kemistry-nightclub-2026-12-19",
-      "artist": "DJ Icey",
-      "artistId": "dj-icey",
-      "title": "CANDYLAND : 30 YEAR ANNIVERSARY: DJ Icey, Dillinja, Danny Daze, Gfunk, RekOne, Gogo, Reign, Danny Bled, DB Cooper",
+      "id": "candyland-kemistry-nightclub-2026-12-19",
+      "artist": "CANDYLAND",
+      "artistId": "candyland",
+      "title": "CANDYLAND : 30 YEAR ANNIVERSARY: CANDYLAND, DJ Icey, Dillinja, Danny Daze, Gfunk, RekOne, Gogo, Reign, Danny Bled, DB Cooper",
       "venue": "Kemistry Nightclub",
       "neighborhood": "Fort Lauderdale",
       "date": "2026-12-19",
       "time": "20:00",
       "genres": [
-        "electronic",
-        "house"
+        "electronic"
       ],
       "moods": [
         "dance"
@@ -1908,24 +809,27 @@
       "buzz": 0
     },
     {
-      "id": "the-music-never-stopped-savage-labs-2026-12-19",
-      "artist": "The Music Never Stopped",
-      "artistId": "the-music-never-stopped",
-      "title": null,
-      "venue": "Savage labs",
-      "neighborhood": null,
+      "id": "nu-deco-ensemble-knight-concert-hall-2026-12-19",
+      "artist": "Nu Deco Ensemble",
+      "artistId": "nu-deco-ensemble",
+      "title": "Nu Deco Ensemble with Michelle Williams",
+      "venue": "Knight Concert Hall",
+      "neighborhood": "Downtown",
       "date": "2026-12-19",
       "time": "20:00",
       "genres": [
-        "other"
+        "classical",
+        "r&b"
       ],
-      "moods": [],
-      "priceText": "USD 13",
-      "priceMin": 13,
+      "moods": [
+        "date-night"
+      ],
+      "priceText": "From $76",
+      "priceMin": 76,
       "isFree": false,
       "ticketUrl": null,
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
+      "sourceUrl": "https://www.sflcoolevents.com/blog/south-florida-concerts-december-2026-late-december",
+      "sourceName": "sflcoolevents.com",
       "buzz": 0
     },
     {
@@ -1941,7 +845,7 @@
         "rock"
       ],
       "moods": [],
-      "priceText": "FREE",
+      "priceText": "Free admission",
       "priceMin": 0,
       "isFree": true,
       "ticketUrl": null,
@@ -1950,62 +854,55 @@
       "buzz": 0
     },
     {
+      "id": "r-and-b-only-live-the-fillmore-miami-beach-2026-12-19",
+      "artist": "R&B Only Live",
+      "artistId": "r-and-b-only-live",
+      "title": "R&B Only Live (18+)",
+      "venue": "The Fillmore Miami Beach",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "genres": [
+        "r&b"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://miami.rnbonly.com/?ref=rbolmiami121926-calendar&utm_source=calendar&utm_medium=site&utm_campaign=RBOL-MIAMI-121926",
+      "sourceUrl": "https://www.fillmoremb.com/shows",
+      "sourceName": "The Fillmore Miami Beach",
+      "buzz": 1
+    },
+    {
       "id": "ryan-castro-kaseya-center-2026-12-19",
       "artist": "Ryan Castro",
       "artistId": "ryan-castro",
-      "title": "RYAN CASTRO PRESENTS: LOS CHORROS CON RICHY TOUR",
+      "title": "Los Chorros Con Richy Tour",
       "venue": "Kaseya Center",
       "neighborhood": "Downtown",
       "date": "2026-12-19",
       "time": "20:30",
       "genres": [
-        "reggaeton",
-        "latin"
+        "latin",
+        "reggaeton"
       ],
-      "moods": [
-        "dance"
-      ],
+      "moods": [],
       "priceText": "From $48 (SeatGeek)",
       "priceMin": 48,
       "isFree": false,
       "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
-      "buzz": 1
+      "sourceUrl": "https://www.sflcoolevents.com/blog/miami-concerts-this-week-december-13-19-2026",
+      "sourceName": "sflcoolevents.com",
+      "buzz": 0
     },
     {
-      "id": "betical-do-not-sit-on-the-furniture-2026-12-19",
-      "artist": "Betical",
-      "artistId": "betical",
-      "title": "Betical with Jessy Nimni",
-      "venue": "Do Not Sit On The Furniture",
-      "neighborhood": "Miami Beach",
-      "date": "2026-12-19",
-      "time": "22:00",
-      "genres": [
-        "electronic",
-        "house",
-        "techno"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": "From$18.19",
-      "priceMin": 18.19,
-      "isFree": false,
-      "ticketUrl": "https://link.dice.fm/ac380cad8894?pid=5abc751c",
-      "sourceUrl": "https://www.donotsitonthefurniture.com",
-      "sourceName": "Do Not Sit On The Furniture",
-      "buzz": 1
-    },
-    {
-      "id": "mano-le-tough-jolene-sound-room-2026-12-19",
-      "artist": "Mano Le Tough",
-      "artistId": "mano-le-tough",
-      "title": "Mano Le Tough with Thunderpony",
-      "venue": "Jolene Sound Room",
-      "neighborhood": null,
+      "id": "steve-aoki-daer-nightclub-2026-12-19",
+      "artist": "Steve Aoki",
+      "artistId": "steve-aoki",
+      "title": null,
+      "venue": "DAER Nightclub",
+      "neighborhood": "Fort Lauderdale",
       "date": "2026-12-19",
       "time": "22:00",
       "genres": [
@@ -2024,20 +921,46 @@
       "buzz": 0
     },
     {
-      "id": "eazybaked-midline-miami-2026-12-19",
-      "artist": "EAZYBAKED",
-      "artistId": "eazybaked",
-      "title": null,
-      "venue": "Midline Miami",
-      "neighborhood": null,
+      "id": "betical-do-not-sit-on-the-furniture-2026-12-19",
+      "artist": "Betical",
+      "artistId": "betical",
+      "title": "Betical [SIAMESE / ROSE AVENUE]: Betical, Jessy Nimni",
+      "venue": "Do Not Sit On The Furniture",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-19",
+      "time": "22:00",
+      "genres": [
+        "electronic",
+        "house",
+        "techno"
+      ],
+      "moods": [
+        "late-night",
+        "dance"
+      ],
+      "priceText": "From$20.39",
+      "priceMin": 20.39,
+      "isFree": false,
+      "ticketUrl": "https://link.dice.fm/ac380cad8894?pid=5abc751c",
+      "sourceUrl": "https://www.donotsitonthefurniture.com",
+      "sourceName": "Do Not Sit On The Furniture",
+      "buzz": 1
+    },
+    {
+      "id": "mano-le-tough-jolene-sound-room-2026-12-19",
+      "artist": "Mano Le Tough",
+      "artistId": "mano-le-tough",
+      "title": "Mano Le Tough | Live @ Jolene Sound Room, Miami: Mano Le Tough, Thunderpony",
+      "venue": "Jolene Sound Room",
+      "neighborhood": "Other",
       "date": "2026-12-19",
       "time": "22:00",
       "genres": [
         "electronic"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": null,
       "priceMin": null,
@@ -2057,8 +980,7 @@
       "date": "2026-12-19",
       "time": "23:00",
       "genres": [
-        "electronic",
-        "techno"
+        "electronic"
       ],
       "moods": [
         "dance",
@@ -2073,12 +995,12 @@
       "buzz": 1
     },
     {
-      "id": "danyelino-floyd-2026-12-19",
-      "artist": "Danyelino",
-      "artistId": "danyelino",
-      "title": "San Pacho: Danyelino, Will Buck",
+      "id": "san-pacho-floyd-2026-12-19",
+      "artist": "San Pacho",
+      "artistId": "san-pacho",
+      "title": "San Pacho with Danyelino, Will Buck",
       "venue": "Floyd",
-      "neighborhood": "Other",
+      "neighborhood": "Downtown",
       "date": "2026-12-19",
       "time": "23:00",
       "genres": [
@@ -2101,19 +1023,18 @@
       "id": "joel-corry-liv-nightclub-miami-2026-12-19",
       "artist": "Joel Corry",
       "artistId": "joel-corry",
-      "title": null,
+      "title": "Joel Corry | Live @ LIV Nightclub Miami, Miami Beach",
       "venue": "LIV Nightclub Miami",
       "neighborhood": "Miami Beach",
       "date": "2026-12-19",
       "time": "23:30",
       "genres": [
         "electronic",
-        "pop",
-        "house"
+        "pop"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": null,
       "priceMin": null,
@@ -2124,49 +1045,75 @@
       "buzz": 1
     },
     {
-      "id": "san-pacho-floyd-2026-12-19",
-      "artist": "San Pacho",
-      "artistId": "san-pacho",
-      "title": "San Pacho with Danyelino, Will Buck",
-      "venue": "Floyd",
-      "neighborhood": "Downtown",
-      "date": "2026-12-19",
-      "time": null,
-      "genres": [
-        "electronic",
-        "house"
-      ],
-      "moods": [
-        "dance",
-        "late-night"
-      ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://link.dice.fm/k4e73a87cef5",
-      "sourceUrl": "https://floydmiami.com",
-      "sourceName": "Floyd",
-      "buzz": 0
-    },
-    {
-      "id": "r-and-b-only-live-the-fillmore-miami-beach-at-jackie-gleason-theater-2026-12-19",
-      "artist": "R&B ONLY LIVE",
-      "artistId": "r-and-b-only-live",
-      "title": null,
-      "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+      "id": "the-french-horn-collective-euclid-folly-2026-12-19",
+      "artist": "The French Horn Collective",
+      "artistId": "the-french-horn-collective",
+      "title": "Live on Lincoln Road",
+      "venue": "Euclid Folly",
       "neighborhood": "Miami Beach",
       "date": "2026-12-19",
       "time": null,
       "genres": [
-        "r&b"
+        "jazz",
+        "latin"
       ],
-      "moods": [],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
+      "moods": [
+        "outdoor"
+      ],
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": "https://www.eventbrite.com/e/the-french-horn-collective-live-on-lincoln-road-tickets-2005555234695",
+      "sourceUrl": "https://miamibeachdrive.com/live-on-lincoln-road-free-concerts",
+      "sourceName": "miamibeachdrive.com",
+      "buzz": 0
+    },
+    {
+      "id": "miami-beach-holiday-festival-of-lights-lummus-park-2026-12-19",
+      "artist": "Miami Beach Holiday Festival of Lights",
+      "artistId": "miami-beach-holiday-festival-of-lights",
+      "title": null,
+      "venue": "Lummus Park",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-19",
+      "time": null,
+      "genres": [
+        "classical"
+      ],
+      "moods": [
+        "outdoor",
+        "family-friendly"
+      ],
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
       "ticketUrl": null,
-      "sourceUrl": "https://www.ticketmaster.com/discover/miami?categoryId=KZFzniwnSyZfZ7v7nJ",
-      "sourceName": "ticketmaster.com",
+      "sourceUrl": "https://www.sflcoolevents.com/blog/miami-beach-holiday-festival-of-lights-2026-guide",
+      "sourceName": "sflcoolevents.com",
+      "buzz": 0
+    },
+    {
+      "id": "edgar-pantoja-the-betsy-hotel-2026-12-20",
+      "artist": "Edgar Pantoja",
+      "artistId": "edgar-pantoja",
+      "title": "Jazz Brunch: Afro Latin Jazz",
+      "venue": "The Betsy Hotel",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "genres": [
+        "latin",
+        "jazz"
+      ],
+      "moods": [
+        "chill"
+      ],
+      "priceText": "No Cover",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.eventbrite.com/e/live-jazz-at-betsy-sunday-december-tickets-2005439976956",
+      "sourceName": "eventbrite.com",
       "buzz": 0
     },
     {
@@ -2196,7 +1143,7 @@
       "artistId": "candlelight-open-air-christmas-carols-on-strings",
       "title": null,
       "venue": "Jungle Island",
-      "neighborhood": null,
+      "neighborhood": "Miami Beach",
       "date": "2026-12-20",
       "time": "18:00",
       "genres": [
@@ -2214,10 +1161,34 @@
       "buzz": 0
     },
     {
+      "id": "miami-beach-holiday-festival-of-lights-lummus-park-2026-12-20",
+      "artist": "Miami Beach Holiday Festival of Lights",
+      "artistId": "miami-beach-holiday-festival-of-lights",
+      "title": null,
+      "venue": "Lummus Park",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "genres": [
+        "classical"
+      ],
+      "moods": [
+        "outdoor",
+        "family-friendly"
+      ],
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.sflcoolevents.com/blog/miami-beach-holiday-festival-of-lights-2026-guide",
+      "sourceName": "sflcoolevents.com",
+      "buzz": 0
+    },
+    {
       "id": "solar-rhythms-deering-estate-visitor-center-theater-2026-12-20",
       "artist": "Solar Rhythms",
       "artistId": "solar-rhythms",
-      "title": "Latin Jazz Concert with Solar Rhythms",
+      "title": "Latin Jazz Concert",
       "venue": "Deering Estate Visitor Center Theater",
       "neighborhood": "Other",
       "date": "2026-12-20",
@@ -2226,9 +1197,7 @@
         "latin",
         "jazz"
       ],
-      "moods": [
-        "intimate"
-      ],
+      "moods": [],
       "priceText": "USD 36",
       "priceMin": 36,
       "isFree": false,
@@ -2238,44 +1207,65 @@
       "buzz": 0
     },
     {
-      "id": "apogeu-sable-2026-12-20",
-      "artist": "Apogeu",
-      "artistId": "apogeu",
-      "title": "Apogeu House Music",
-      "venue": "SABLE",
-      "neighborhood": "Miami Beach",
+      "id": "the-tenors-adrienne-arsht-center-for-the-performing-arts-2026-12-20",
+      "artist": "The Tenors",
+      "artistId": "the-tenors",
+      "title": null,
+      "venue": "Adrienne Arsht Center for the Performing Arts",
+      "neighborhood": "Downtown",
       "date": "2026-12-20",
-      "time": "20:00",
+      "time": "19:30",
       "genres": [
-        "house",
-        "electronic"
+        "classical"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://www.miaminewtimes.com/event/the-tenors-40584152/",
+      "sourceUrl": "https://www.miaminewtimes.com/eventsearch?eventSection=6423590&feature=Concert&narrowByDate=next+14+days",
+      "sourceName": "Miami New Times concert calendar",
+      "buzz": 0
+    },
+    {
+      "id": "the-tenors-knight-concert-hall-2026-12-20",
+      "artist": "The Tenors",
+      "artistId": "the-tenors",
+      "title": null,
+      "venue": "Knight Concert Hall",
+      "neighborhood": "Downtown",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "genres": [
+        "pop",
+        "classical"
       ],
       "moods": [
-        "dance"
+        "date-night"
       ],
-      "priceText": "USD 19 TO 25",
-      "priceMin": 19,
+      "priceText": "See the official event page for current tiers",
+      "priceMin": null,
       "isFree": false,
-      "ticketUrl": "https://stayhappening.com/e/apogeu-house-music-E118SB87BO6OH",
-      "sourceUrl": "https://stayhappening.com/miami--live-music",
-      "sourceName": "Stay Happening",
+      "ticketUrl": null,
+      "sourceUrl": "https://www.sflcoolevents.com/blog/south-florida-concerts-december-2026-late-december",
+      "sourceName": "sflcoolevents.com",
       "buzz": 0
     },
     {
       "id": "jimi-jules-jolene-sound-room-2026-12-20",
       "artist": "Jimi Jules",
       "artistId": "jimi-jules",
-      "title": "Jimi Jules with Max Stern",
+      "title": "Jimi Jules | Live @ Jolene Sound Room, Miami: Jimi Jules, Max Stern",
       "venue": "Jolene Sound Room",
-      "neighborhood": null,
+      "neighborhood": "Other",
       "date": "2026-12-20",
       "time": "22:00",
       "genres": [
         "electronic"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": null,
       "priceMin": null,
@@ -2289,20 +1279,20 @@
       "id": "jimi-jules-unknown-venue-2026-12-20",
       "artist": "Jimi Jules",
       "artistId": "jimi-jules",
-      "title": "Jimi Jules: Jimi Jules, Max Stern",
+      "title": "Jimi Jules with Max Stern",
       "venue": "Unknown Venue",
-      "neighborhood": null,
+      "neighborhood": "Other",
       "date": "2026-12-20",
       "time": "22:00",
       "genres": [
-        "electronic",
-        "house"
+        "electronic"
       ],
       "moods": [
-        "dance"
+        "dance",
+        "late-night"
       ],
-      "priceText": "fromUS$15",
-      "priceMin": 15,
+      "priceText": "fromUS$17.20",
+      "priceMin": 17.2,
       "isFree": false,
       "ticketUrl": null,
       "sourceUrl": "https://technobeatscloud.com/en/events/genres/techno/december-2026/united-states/miami",
@@ -2310,28 +1300,26 @@
       "buzz": 0
     },
     {
-      "id": "yung-omz-floyd-2026-12-20",
-      "artist": "Yung Omz",
-      "artistId": "yung-omz",
-      "title": "Risqué: Yung Omz, Shahar, Dalva, Alezsandro",
-      "venue": "Floyd",
-      "neighborhood": "Downtown",
+      "id": "new-world-symphony-fellows-euclid-folly-2026-12-20",
+      "artist": "New World Symphony Fellows",
+      "artistId": "new-world-symphony-fellows",
+      "title": "Sounds of the Season",
+      "venue": "Euclid Folly",
+      "neighborhood": "Miami Beach",
       "date": "2026-12-20",
       "time": null,
       "genres": [
-        "hip-hop",
-        "electronic"
+        "classical"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "outdoor"
       ],
-      "priceText": null,
-      "priceMin": null,
-      "isFree": false,
-      "ticketUrl": "https://link.dice.fm/Ze663b52b3ef",
-      "sourceUrl": "https://floydmiami.com",
-      "sourceName": "Floyd",
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": "https://www.eventbrite.com/e/sounds-of-the-season-with-new-world-symphony-fellows-tickets-2005555578724",
+      "sourceUrl": "https://miamibeachdrive.com/live-on-lincoln-road-free-concerts",
+      "sourceName": "miamibeachdrive.com",
       "buzz": 0
     },
     {
@@ -2340,7 +1328,7 @@
       "artistId": "johnny-dread",
       "title": null,
       "venue": "ZeyZey",
-      "neighborhood": "Other",
+      "neighborhood": null,
       "date": "2026-12-23",
       "time": "19:00",
       "genres": [
@@ -2356,9 +1344,9 @@
       "buzz": 0
     },
     {
-      "id": "jessy-do-not-sit-on-the-furniture-2026-12-23",
-      "artist": "Jessy",
-      "artistId": "jessy",
+      "id": "jessy-and-friends-do-not-sit-on-the-furniture-2026-12-23",
+      "artist": "Jessy & Friends",
+      "artistId": "jessy-and-friends",
       "title": null,
       "venue": "Do Not Sit On The Furniture",
       "neighborhood": "Miami Beach",
@@ -2369,8 +1357,8 @@
         "house"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": "From Free",
       "priceMin": 0,
@@ -2419,8 +1407,8 @@
         "house"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
       "priceText": "From Free",
       "priceMin": 0,
@@ -2460,7 +1448,7 @@
       "artistId": "the-groove-brothers-band",
       "title": null,
       "venue": "Hollywood Beach Bandshell",
-      "neighborhood": "Other",
+      "neighborhood": "Fort Lauderdale",
       "date": "2026-12-25",
       "time": "19:00",
       "genres": [
@@ -2478,10 +1466,34 @@
       "buzz": 0
     },
     {
+      "id": "ionglitch-13785-nw-7th-ave-2026-12-25",
+      "artist": "ionglitch",
+      "artistId": "ionglitch",
+      "title": "Broward vs dade ionglitch performing live vs Christmas",
+      "venue": "13785 NW 7th Ave",
+      "neighborhood": "Other",
+      "date": "2026-12-25",
+      "time": "22:00",
+      "genres": [
+        "electronic"
+      ],
+      "moods": [
+        "dance",
+        "late-night"
+      ],
+      "priceText": "USD 18 TO 23",
+      "priceMin": 18,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://stayhappening.com/miami--live-music",
+      "sourceName": "Stay Happening",
+      "buzz": 0
+    },
+    {
       "id": "sebastien-leger-do-not-sit-on-the-furniture-2026-12-25",
       "artist": "Sébastien Léger",
       "artistId": "sebastien-leger",
-      "title": null,
+      "title": "Lost Miracle",
       "venue": "Do Not Sit On The Furniture",
       "neighborhood": "Miami Beach",
       "date": "2026-12-25",
@@ -2491,11 +1503,11 @@
         "techno"
       ],
       "moods": [
-        "dance",
-        "late-night"
+        "late-night",
+        "dance"
       ],
-      "priceText": "From$30.31",
-      "priceMin": 30.31,
+      "priceText": "From$32.51",
+      "priceMin": 32.51,
       "isFree": false,
       "ticketUrl": "https://link.dice.fm/rc52df5b2ca4?pid=5abc751c",
       "sourceUrl": "https://www.donotsitonthefurniture.com",
@@ -2545,6 +1557,312 @@
       "ticketUrl": "https://speakeasygo.com/Ball-%26-Chain/Miami-Boheme?eid=EVE-IQO886",
       "sourceUrl": "https://www.ballandchainmiami.com/events",
       "sourceName": "Ball & Chain",
+      "buzz": 0
+    },
+    {
+      "id": "el-padre-flora-of-miami-2026-12-26",
+      "artist": "El Padre",
+      "artistId": "el-padre",
+      "title": "Flora Music Series: El Padre & Friends — Year-End Celebration",
+      "venue": "Flora of Miami",
+      "neighborhood": null,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "genres": [
+        "latin"
+      ],
+      "moods": [
+        "outdoor"
+      ],
+      "priceText": "FREE",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": null,
+      "sourceUrl": "https://stayhappening.com/miami--live-music",
+      "sourceName": "Stay Happening",
+      "buzz": 0
+    },
+    {
+      "id": "bebeshito-kaseya-center-2026-12-26",
+      "artist": "Bebeshito",
+      "artistId": "bebeshito",
+      "title": "BEBESHITO EN CONCIERTO - El Comboy Tour USA",
+      "venue": "Kaseya Center",
+      "neighborhood": "Downtown",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "genres": [
+        "latin",
+        "reggaeton"
+      ],
+      "moods": [
+        "dance",
+        "loud"
+      ],
+      "priceText": "See the official event page for current tiers",
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": "https://ticketmaster.evyy.net/c/7892011/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fbebeshito-en-concierto-el-comboy-tour-miami-florida-12-26-2026%2Fevent%2F0D0065707093193E&utm_medium=affiliate",
+      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
+      "sourceName": "ticketmaster.com",
+      "buzz": 2
+    },
+    {
+      "id": "yacht-lava-tarpon-river-brewing-2026-12-26",
+      "artist": "Yacht Lava",
+      "artistId": "yacht-lava",
+      "title": "FREE Live Music",
+      "venue": "Tarpon River Brewing",
+      "neighborhood": "Fort Lauderdale",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "genres": [
+        "rock",
+        "pop"
+      ],
+      "moods": [],
+      "priceText": "No cover",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.tarponriverbrewing.com/events",
+      "sourceName": "Tarpon River Brewing",
+      "buzz": 0
+    },
+    {
+      "id": "dee-montero-do-not-sit-on-the-furniture-2026-12-26",
+      "artist": "Dee Montero",
+      "artistId": "dee-montero",
+      "title": "Anjunadeep",
+      "venue": "Do Not Sit On The Furniture",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "moods": [
+        "late-night",
+        "dance"
+      ],
+      "priceText": "From$18.19",
+      "priceMin": 18.19,
+      "isFree": false,
+      "ticketUrl": "https://link.dice.fm/Z39a03bcf514?pid=5abc751c",
+      "sourceUrl": "https://www.donotsitonthefurniture.com",
+      "sourceName": "Do Not Sit On The Furniture",
+      "buzz": 0
+    },
+    {
+      "id": "avello-kemistry-2026-12-26",
+      "artist": "AVELLO",
+      "artistId": "avello",
+      "title": null,
+      "venue": "Kemistry",
+      "neighborhood": "Fort Lauderdale",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "genres": [
+        "electronic"
+      ],
+      "moods": [
+        "dance",
+        "late-night"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
+      "sourceName": "Partiful Miami live music",
+      "buzz": 0
+    },
+    {
+      "id": "nic-fanciulli-club-space-2026-12-26",
+      "artist": "Nic Fanciulli",
+      "artistId": "nic-fanciulli",
+      "title": "WHYNOTUS: Nic Fanciulli, Malone Morez, Calussa, Tony Guerra",
+      "venue": "Club Space",
+      "neighborhood": "Downtown",
+      "date": "2026-12-26",
+      "time": "23:00",
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "moods": [
+        "dance",
+        "late-night"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.clubspace.com/shows",
+      "sourceName": "Club Space",
+      "buzz": 1
+    },
+    {
+      "id": "rey-rodriguez-euclid-folly-2026-12-26",
+      "artist": "Rey Rodríguez",
+      "artistId": "rey-rodriguez",
+      "title": "Live on Lincoln Road",
+      "venue": "Euclid Folly",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-26",
+      "time": null,
+      "genres": [
+        "latin",
+        "blues"
+      ],
+      "moods": [
+        "outdoor"
+      ],
+      "priceText": "Free",
+      "priceMin": 0,
+      "isFree": true,
+      "ticketUrl": "https://www.eventbrite.com/e/rey-rodriguez-live-on-lincoln-road-tickets-2005555441313",
+      "sourceUrl": "https://miamibeachdrive.com/live-on-lincoln-road-free-concerts",
+      "sourceName": "miamibeachdrive.com",
+      "buzz": 0
+    },
+    {
+      "id": "sara-landry-club-space-2026-12-27",
+      "artist": "Sara Landry",
+      "artistId": "sara-landry",
+      "title": "Sara Landry with ØTTA",
+      "venue": "Club Space",
+      "neighborhood": "Downtown",
+      "date": "2026-12-27",
+      "time": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "moods": [
+        "dance"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.clubspace.com/shows",
+      "sourceName": "Club Space",
+      "buzz": 0
+    },
+    {
+      "id": "m-ensemble-sandrell-rivers-theater-2026-12-28",
+      "artist": "M Ensemble",
+      "artistId": "m-ensemble",
+      "title": "M Ensemble's Kwanzaa Celebration 2026: A Fundraiser Honoring Ujima",
+      "venue": "Sandrell Rivers Theater",
+      "neighborhood": "Downtown",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "genres": [
+        "other"
+      ],
+      "moods": [],
+      "priceText": "USD 31",
+      "priceMin": 31,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://stayhappening.com/miami--live-music",
+      "sourceName": "Stay Happening",
+      "buzz": 0
+    },
+    {
+      "id": "maroon-5-hard-rock-live-2026-12-28",
+      "artist": "Maroon 5",
+      "artistId": "maroon-5",
+      "title": null,
+      "venue": "Hard Rock Live",
+      "neighborhood": "Other",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "genres": [
+        "pop",
+        "rock"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
+      "sourceName": "ticketmaster.com",
+      "buzz": 0
+    },
+    {
+      "id": "maroon-5-hard-rock-live-2026-12-29",
+      "artist": "Maroon 5",
+      "artistId": "maroon-5",
+      "title": null,
+      "venue": "Hard Rock Live",
+      "neighborhood": "Other",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "genres": [
+        "pop",
+        "rock"
+      ],
+      "moods": [],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.ticketmaster.com/discover/miami?date=thismonth&categoryId=KZFzniwnSyZfZ7v7nJ",
+      "sourceName": "ticketmaster.com",
+      "buzz": 0
+    },
+    {
+      "id": "tiesto-liv-nightclub-miami-2026-12-29",
+      "artist": "Tiësto",
+      "artistId": "tiesto",
+      "title": null,
+      "venue": "LIV Nightclub Miami",
+      "neighborhood": "Miami Beach",
+      "date": "2026-12-29",
+      "time": "23:30",
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "moods": [
+        "dance",
+        "late-night"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://partiful.com/explore/l/mia/live-music",
+      "sourceName": "Partiful Miami live music",
+      "buzz": 1
+    },
+    {
+      "id": "polo-and-pan-club-space-2026-12-29",
+      "artist": "Polo & Pan",
+      "artistId": "polo-and-pan",
+      "title": null,
+      "venue": "Club Space",
+      "neighborhood": "Downtown",
+      "date": "2026-12-29",
+      "time": null,
+      "genres": [
+        "electronic",
+        "house"
+      ],
+      "moods": [
+        "dance"
+      ],
+      "priceText": null,
+      "priceMin": null,
+      "isFree": false,
+      "ticketUrl": null,
+      "sourceUrl": "https://www.clubspace.com/shows",
+      "sourceName": "Club Space",
       "buzz": 0
     }
   ]
