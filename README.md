@@ -1,5 +1,8 @@
 # Gigly
 
+> [!IMPORTANT]
+> **Archived.** This project is no longer maintained, and the weekly Wednesday data refresh has been turned off. The listings on the live site are from the last run on December 16, 2026 and will not be updated.
+
 ![Gigly on desktop: a grid of upcoming shows with click-to-play videos](docs/images/screenshot-desktop.jpg)
 
 <p align="center">
